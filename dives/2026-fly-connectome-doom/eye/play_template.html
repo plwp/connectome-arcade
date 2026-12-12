@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doom played through a simulated fly's eyes</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#00e5ff;--accent2:#7c4dff;--bg:#050510;--back:#00e5ff;--front:#ffab00;--up:#69f0ae;--down:#ff4081;--dim:#ffffff;
+  --font-main:'Helvetica Neue',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font-display:'Space Grotesk','Helvetica Neue',-apple-system,sans-serif;--font-mono:'IBM Plex Mono','SF Mono','Menlo',monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:#fff}
+body{font:16px/1.5 var(--font-main);overflow-x:hidden;min-height:100vh}
+.wrap{max-width:1240px;margin:0 auto;padding:1.25rem 16px 2rem}
+@media (min-width:821px){.wrap{padding:2rem 2.25rem 2.5rem}}
+.id-name{font-family:var(--font-display);font-weight:300;font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.92)}
+.id-rule{height:1px;width:72px;margin:.6rem 0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.id-role,.eyebrow,.lab,h3,.cap,.keys,button.ch,.axis{font-family:var(--font-mono);font-weight:300;letter-spacing:.2em;text-transform:uppercase}
+.id-role{font-size:.58rem;color:rgba(0,229,255,.75)}
+.eyebrow{font-size:.62rem;color:rgba(0,229,255,.8);margin-top:1.6rem}
+h1{font-family:var(--font-display);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;margin:.5rem 0 .9rem}
+.dek{max-width:66ch;color:rgba(255,255,255,.82);margin-bottom:1.4rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:1rem}
+.lab{font-size:.6rem;color:rgba(255,255,255,.5);margin-right:.6rem}
+button.ch{font-size:.62rem;color:rgba(255,255,255,.75);background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:.6rem .8rem;cursor:pointer}
+button.ch[aria-pressed=true]{color:var(--accent);border-color:rgba(0,229,255,.6);box-shadow:0 0 18px rgba(0,229,255,.12)}
+button.ch:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.panel{background:rgba(10,14,30,.75);border:1px solid rgba(0,229,255,.14);border-radius:14px;padding:14px}
+.panel h2{font-family:var(--font-display);font-weight:400;font-size:1rem;margin-bottom:.2rem}
+.cap{font-size:.56rem;color:rgba(255,255,255,.5);margin-bottom:.6rem;letter-spacing:.12em}
+canvas{display:block;width:100%;background:#02020a;border-radius:10px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font:300 .68rem var(--font-mono);color:rgba(255,255,255,.7);margin-top:.6rem}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.trace{margin-top:14px}
+.trace h3{font-size:.6rem;color:rgba(255,255,255,.7);margin:.7rem 0 .25rem;letter-spacing:.14em}
+.trace h3 span{color:rgba(255,255,255,.45);text-transform:none;letter-spacing:0}
+table{border-collapse:collapse;width:100%;font:300 .78rem var(--font-mono);margin-top:.4rem}
+th,td{text-align:right;padding:.3rem .5rem;border-bottom:1px solid rgba(255,255,255,.08)}
+th:first-child,td:first-child{text-align:left}
+th{color:rgba(255,255,255,.55);font-weight:300}
+td.hi{color:var(--accent)}
+.controls{display:flex;gap:12px;align-items:center;margin-top:14px}
+input[type=range]{flex:1;accent-color:var(--accent)}
+.time{font:300 .8rem var(--font-mono);color:rgba(255,255,255,.75);min-width:7ch;text-align:right}
+.notes{max-width:74ch;margin-top:1.6rem;color:rgba(255,255,255,.8)}
+.notes h2{font-family:var(--font-display);font-weight:400;font-size:1.05rem;margin:1.2rem 0 .3rem}
+.notes p{margin-bottom:.7rem}
+.warn{border-left:2px solid var(--down);padding-left:.9rem}
+.screen{max-width:520px;margin:0 auto}
+.screen canvas{image-rendering:pixelated}
+.two{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:900px){.two{grid-template-columns:minmax(260px,1fr) 2fr}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:700px){.pair{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="id-name">Pat Prendergast</div><div class="id-rule"></div>
+  <div class="id-role">Fly connectome &middot; data dive &middot; exploration</div>
+  <div class="eyebrow">A recording of a simulation, replayed</div>
+  <h1>Doom played through a simulated fly's eyes</h1>
+  <p class="dek">Here the fly model is playing. Each fireball in the room is cast onto its two eyes as a dark ball on a bright ground, each dot of the eye
+    panel one of the <span id="ncol"></span> columns the eyes are built of, placed where it looks. Software fires two kinds of cell at each column: motion cells
+    where the picture moves, and dimming cells where it darkens. Everything after that is the wiring, and the step the player takes is read from
+    escape neurons deep in the brain. This is one game of fifty (seed <span id="seed"></span>), the one it survived longest: <span id="survived"></span> tics, against
+    <span id="still"></span> standing still in the same game. Over all fifty it averaged <span id="mean"></span> against <span id="stillmean"></span>.
+    No living fly, and not a registered result.</p>
+
+  <div class="two">
+    <section class="panel"><h2>The game</h2><div class="cap">the game's screen, at its own speed: 28 ms a frame &middot; the model is not shown this picture</div>
+      <div class="screen"><canvas id="game" width="320" height="240"></canvas></div>
+      <div class="cap" style="margin-top:.6rem" id="state"></div></section>
+    <section class="panel"><h2>What each column sees</h2><div class="cap">both eyes as one panorama: straight ahead in the middle, the left eye's field to the left &middot; only the fireballs are drawn: the bright ground in blue, a column a fireball darkens in orange</div>
+      <canvas id="seen" width="1000" height="420"></canvas></section>
+  </div>
+  <section class="panel" style="margin-top:14px"><h2>The whole brain</h2><div class="cap"><span id="ndrawn"></span> of the model's <span id="nbrain"></span> neurons, each a dot at its place in the FlyWire map, lit in the frame it fires &middot; the fly's left on the left &middot; drag to turn, double click to face it again</div>
+    <canvas id="brain" width="1180" height="520" style="touch-action:pan-y;cursor:grab" aria-label="Neurons of the fly brain model at their places, lit as they fire"></canvas>
+    <div class="legend"><span><i style="background:#8cbfff"></i>motion cells (T4 and T5), fired by the software</span><span><i style="background:#e6e6e6"></i>dimming cells, fired by the software</span>
+      <span><i style="background:#b388ff"></i>looming detectors (LPLC2, LC4)</span><span><i style="background:#ffab00"></i>escape neurons, read as the step, and the giant fibre (DNp01)</span>
+      <span><i style="background:#4b5a9a"></i>other neurons: the ones that fired, and a sample of the rest</span></div>
+    <div class="cap" style="margin-top:.6rem" id="brainnote"></div></section>
+
+  <section class="panel trace"><h2>What the wiring does with it</h2><div class="cap">spikes in each frame, cells further into the brain, left side and right; nothing here is driven by the software. More escape spikes on one side over four frames is a step to the other.</div>
+    <div id="traces" class="pair"></div>
+    <div class="controls"><button class="ch" id="play" aria-pressed="false">Play</button><input type="range" id="seek" min="0" value="0" aria-label="Time"><span class="time" id="time"></span></div>
+  </section>
+
+  <section class="panel trace"><h2>The whole game</h2><div class="cap">spikes over all <span id="nframes"></span> frames</div>
+    <table id="totals"></table></section>
+
+  <div class="notes">
+    <h2>What to look for</h2>
+    <p>When a fireball closes on one side, that eye's columns darken, the dimming cells there fire, and the looming detector LC4 on that side fires
+      behind them. Often that is all. Sometimes the escape neurons on that side fire too, and then the player steps the other way; in this game
+      the escape neurons never fired on both sides in the same frame. None of the cells past the eye is touched by the software.</p>
+    <p>The whole brain shows every neuron that fired, the cells the software fires and the named cells, and a random <span id="nsampled"></span> of the
+      <span id="nrest"></span> that did nothing, for the brain's shape (drawing them all was slow). Each is where the FlyWire annotation
+      table puts it. The two optic lobes are at the sides.</p>
+    <h2>What this is not</h2>
+    <p>The model is not shown Doom's screen. The game reports where each fireball is, and that is drawn onto the eyes as a dark ball of its real
+      size; there are no walls, floor or monsters in what it sees. The software also does the eye's first steps, deciding where the picture
+      moves and where it darkens, because light put in at the photoreceptors goes nowhere in this model (see the bar-and-disc page).</p>
+    <p>It is not looming detection either. The cells that carry this answer fire as hard for a dark bar going past as for a disc growing.
+      The player steps away from the side that got darker.</p>
+    <p class="warn">This game is the best of fifty, picked to be watched. In <span id="equal"></span> of the fifty the model did no better than standing still.
+      One network, input strengths settled on ten other games, and connections that do not change: letting them learn from reward
+      made it worse, and so did reward that had nothing to do with its play. The write-up has all of it. The replay stops at the frame
+      before the hit that ended the game, then starts again.</p>
+  </div>
+</div>
+<script>
+(function(){
+var D=/*DATA*/null;
+var $=function(id){return document.getElementById(id)};
+var COL=['#00e5ff','#ffab00','#69f0ae','#ff4081','#ffffff'], K=COL.length, SIDES=['left','right'], STEP={'-1':'steps left','0':'stands','1':'steps right'};
+function unpack(b64){var bin=atob(b64),bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer().then(function(b){return new Uint8Array(b)})}
+var N=D.frames, E={}, total=0;
+SIDES.forEach(function(s){total+=D.eyes[s].columns});
+$('ncol').textContent=total; $('nframes').textContent=N; $('seek').max=N-1;
+$('seed').textContent=D.seed; $('survived').textContent=D.survived; $('still').textContent=D.fifty.still_this; $('mean').textContent=D.fifty.mean; $('stillmean').textContent=D.fifty.still; $('equal').textContent=D.fifty.equal;
+var SPAN=180;
+function place(s,W,H,pad){var e=D.eyes[s],n=e.columns,px=new Float32Array(n),py=new Float32Array(n);
+  for(var i=0;i<n;i++){px[i]=W/2+e.azimuth[i]/SPAN*(W/2-pad); py[i]=H/2-e.elevation[i]/90*(H/2-pad)} return {px:px,py:py}}
+var GROUPS=D.groups.map(function(g){return {name:g.name,note:g.note,col:g.col,L:D.watched.indexOf(g.id+' left'),R:D.watched.indexOf(g.id+' right')}});
+var t=0, playing=false, last=0, owed=0, ready=false, sheets=[], glow={};
+function traces(){
+  var box=$('traces');
+  GROUPS.forEach(function(g,k){ ['L','R'].forEach(function(side){
+    var h=document.createElement('h3'); h.textContent=g.name+', '+(side==='L'?'left':'right')+' '; var sp=document.createElement('span'); sp.textContent='· '+g.note; h.appendChild(sp);
+    var c=document.createElement('canvas'); c.width=580; c.height=60; c.id='tr'+k+side; var w=document.createElement('div'); w.appendChild(h); w.appendChild(c); box.appendChild(w); }); });
+  ['L','R'].forEach(function(side){ var h=document.createElement('h3'); h.textContent='Steps the player took, '+(side==='L'?'left':'right')+' ';
+    var sp=document.createElement('span'); sp.textContent='· away from the side whose escape neurons fired'; h.appendChild(sp);
+    var c=document.createElement('canvas'); c.width=580; c.height=60; c.id='sw'+side; var w=document.createElement('div'); w.appendChild(h); w.appendChild(c); box.appendChild(w); });
+}
+function bars(id,line,peak,col){ var c=$(id).getContext('2d'), w=580, h=60; c.clearRect(0,0,w,h); c.fillStyle=col;
+  for(var i=0;i<line.length;i++){var bh=line[i]/peak*(h-6); if(bh>0){c.globalAlpha=i<=t?1:.3; c.fillRect(i/line.length*w,h-bh,Math.max(1,w/line.length-.4),bh)}}
+  c.globalAlpha=1; c.fillStyle='rgba(255,255,255,.8)'; c.fillRect(t/line.length*w,0,1.5,h) }
+function column(j){return D.counts.map(function(r){return r[j]})}
+var LINES=GROUPS.map(function(g){return {L:column(g.L),R:column(g.R)}});
+var WENT={left:D.steps.map(function(a){return a<0?1:0}),right:D.steps.map(function(a){return a>0?1:0})};
+function drawTraces(){
+  GROUPS.forEach(function(g,k){ var peak=Math.max(1,Math.max.apply(null,LINES[k].L),Math.max.apply(null,LINES[k].R));
+    bars('tr'+k+'L',LINES[k].L,peak,g.col); bars('tr'+k+'R',LINES[k].R,peak,g.col) });
+  bars('swL',WENT.left,1,'#9e9e9e'); bars('swR',WENT.right,1,'#9e9e9e');
+}
+function drawGame(){
+  var per=D.sheet[1], k=Math.floor(t/per), i=t%per, cols=D.sheet[0], img=sheets[k], g=$('game').getContext('2d');
+  if(img&&img.complete) g.drawImage(img,(i%cols)*320,Math.floor(i/cols)*240,320,240,0,0,320,240);
+  $('state').textContent='health '+D.health[t]+' · '+D.balls[t]+' fireball'+(D.balls[t]===1?'':'s')+' in the air · the player '+STEP[D.steps[t]];
+}
+function draw(){
+  if(!ready) return;
+  var a=$('seen').getContext('2d');
+  a.clearRect(0,0,1000,420);
+  SIDES.forEach(function(s){ var e=E[s], n=D.eyes[s].columns, base=t*n;
+    for(var i=0;i<n;i++){var k=1-e.saw[base+i]/255; a.fillStyle=k>.02?'rgb(255,'+Math.round(171-90*k)+',0)':'rgb(74,84,120)'; a.beginPath(); a.arc(e.a.px[i],e.a.py[i],k>.02?3.4+3*k:2.6,0,6.3); a.fill()}
+  });
+  [[a,1000]].forEach(function(x){var c=x[0],W=x[1]; c.fillStyle='rgba(255,255,255,.45)'; c.font='300 11px IBM Plex Mono, monospace';
+    c.fillText('behind, left',8,412); c.fillText('straight ahead',W/2-44,412); c.fillText('behind, right',W-92,412);});
+  if(B){ brainTo(t); drawBrain() } drawGame(); $('seek').value=t; $('time').textContent=(t*D.tick_ms/1000).toFixed(2)+' s'; drawTraces();
+}
+/* ---- the whole brain: each neuron drawn is a point, drawn by the graphics card */
+var B=null, lit=null, brainAt=-1, yaw=0, pitch=0, gl=null, G={};
+var PAINT={other:[.30,.36,.62,.3,2], motion:[.55,.75,1,.26,2], dimming:[.9,.9,.9,.22,2], LPLC2:[.7,.53,1,.5,2.6], LC4:[.7,.53,1,.5,2.6], escape:[1,.67,0,.95,8], DNp01:[1,.67,0,.7,6]};
+function lightBrain(tick){ var s=B.start, w=B.who; for(var i=0;i<lit.length;i++) lit[i]*=.55; for(var k=s[tick];k<s[tick+1];k++) lit[w[k]]=1 }
+function brainTo(x){ if(x===brainAt) return; var from=brainAt+1; if(x<brainAt||x-brainAt>8){ lit.fill(0); from=Math.max(0,x-5) } for(var k=from;k<=x;k++) lightBrain(k); brainAt=x }
+function initBrain(){
+  var c=$('brain'), n=B.group.length, i; gl=c.getContext('webgl',{alpha:false,antialias:true});
+  $('nbrain').textContent=D.brain.neurons.toLocaleString('en-AU'); $('ndrawn').textContent=n.toLocaleString('en-AU'); $('nsampled').textContent=D.brain.sampled.toLocaleString('en-AU'); $('nrest').textContent=D.brain.rest.toLocaleString('en-AU');
+  $('brainnote').textContent=D.brain.fired.toLocaleString('en-AU')+' of the '+D.brain.neurons.toLocaleString('en-AU')+' fired at least once in this game: '+D.brain.spikes.toLocaleString('en-AU')+' spikes, '+
+    D.row.pulses.toLocaleString('en-AU')+' of them fired by the software';
+  if(!gl){ $('brainnote').textContent+=' · WebGL is not available in this browser, so the brain is not drawn'; return }
+  var P=new Float32Array(3*n), C=new Float32Array(3*n), Z=new Float32Array(n), R=new Float32Array(n);
+  for(i=0;i<n;i++){ var q=PAINT[D.brain.paint[B.group[i]]]; P[3*i]=B.place[3*i]/10; P[3*i+1]=B.place[3*i+1]/10; P[3*i+2]=B.place[3*i+2]/10; C[3*i]=q[0]; C[3*i+1]=q[1]; C[3*i+2]=q[2]; R[i]=q[3]; Z[i]=q[4] }
+  function sh(kind,src){ var s=gl.createShader(kind); gl.shaderSource(s,src); gl.compileShader(s); return s }
+  var pr=gl.createProgram();
+  gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec3 aPos;attribute vec3 aCol;attribute float aSize;attribute float aRest;attribute float aLit;uniform mat3 uRot;uniform vec2 uScale;uniform float uPx;varying vec3 vC;varying float vA;'+
+    'void main(){vec3 p=uRot*aPos;gl_Position=vec4(p.x*uScale.x,p.y*uScale.y,0.,1.);float l=clamp(aLit,0.,1.);gl_PointSize=max(1.,(aSize+4.*l)*uPx);vC=mix(aCol,vec3(1.),l*.75);vA=mix(aRest,1.,l);}'));
+  gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision mediump float;varying vec3 vC;varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,.1,d)*vA;gl_FragColor=vec4(vC*a,1.);}'));
+  gl.linkProgram(pr); if(!gl.getProgramParameter(pr,gl.LINK_STATUS)) throw new Error('the graphics program did not build'); gl.useProgram(pr);
+  c.addEventListener('webglcontextlost',function(){ gl=null; $('brainnote').textContent+=' · the browser took the graphics away: reload to see the brain' });
+  function attr(name,data,size,dynamic){ var b=gl.createBuffer(), at=gl.getAttribLocation(pr,name); gl.bindBuffer(gl.ARRAY_BUFFER,b); gl.bufferData(gl.ARRAY_BUFFER,data,dynamic?gl.DYNAMIC_DRAW:gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(at); gl.vertexAttribPointer(at,size,gl.FLOAT,false,0,0); return b }
+  attr('aPos',P,3); attr('aCol',C,3); attr('aSize',Z,1); attr('aRest',R,1); G.lit=attr('aLit',lit,1,true);
+  G.rot=gl.getUniformLocation(pr,'uRot'); G.scale=gl.getUniformLocation(pr,'uScale'); G.px=gl.getUniformLocation(pr,'uPx'); G.n=n;
+  gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE,gl.ONE); gl.clearColor(.008,.008,.04,1);
+  var dpr=Math.min(2,window.devicePixelRatio||1); c.width=1180*dpr; c.height=520*dpr; G.dpr=dpr;
+  var drag=null;
+  c.addEventListener('pointerdown',function(e){ drag={x:e.clientX,y:e.clientY,yaw:yaw,pitch:pitch,touch:e.pointerType==='touch'}; c.style.cursor='grabbing' });
+  window.addEventListener('pointermove',function(e){ if(!drag) return; yaw=drag.yaw+(e.clientX-drag.x)*.008; if(!drag.touch) pitch=Math.max(-1.3,Math.min(1.3,drag.pitch+(e.clientY-drag.y)*.008)); drawBrain() });
+  ['pointerup','pointercancel'].forEach(function(k){ window.addEventListener(k,function(){ drag=null; c.style.cursor='grab' }) });
+  c.addEventListener('dblclick',function(){ yaw=0; pitch=0; drawBrain() });
+}
+/* the turn: about the upright axis by yaw, then tipped by pitch; columns first, as the graphics card reads them */
+function turn(yaw,pitch){ var cy=Math.cos(yaw), sy=Math.sin(yaw), cp=Math.cos(pitch), sp=Math.sin(pitch); return [cy,sp*sy,-cp*sy, 0,cp,sp, sy,-sp*cy,cp*cy] }
+function drawBrain(){ if(!gl) return; var c=$('brain'), W=c.width, H=c.height, s=Math.min(W/2/445,H/2/255);
+  gl.viewport(0,0,W,H); gl.clear(gl.COLOR_BUFFER_BIT); gl.uniformMatrix3fv(G.rot,false,turn(yaw,pitch)); gl.uniform2f(G.scale,s/(W/2),s/(H/2)); gl.uniform1f(G.px,G.dpr*1.25);
+  gl.bindBuffer(gl.ARRAY_BUFFER,G.lit); gl.bufferSubData(gl.ARRAY_BUFFER,0,lit); gl.drawArrays(gl.POINTS,0,G.n) }
+function light(tick){ SIDES.forEach(function(s){ var n=D.eyes[s].columns, base=tick*K*n, g=glow[s], m=E[s].motion; for(var j=0;j<K*n;j++){ g[j]=Math.max(g[j]*.55, m[base+j]/2) } }) }
+function seek(x){ t=Math.max(0,Math.min(N-1,x|0)); SIDES.forEach(function(s){glow[s].fill(0)}); for(var k=Math.max(0,t-5);k<=t;k++) light(k); draw() }
+/* one frame of the game every D.tick_ms of the clock, however often the browser asks */
+function advance(ms){ var k=0; owed+=ms; while(owed>=D.tick_ms&&k<8){ owed-=D.tick_ms; k++; if(t>=N-1){t=0; SIDES.forEach(function(s){glow[s].fill(0)})} else t++; light(t) } if(k===8) owed=0; return k }
+function frame(now){ var ms=now-last; last=now; if(playing&&ready){ if(advance(Math.min(ms,250))) draw() } else owed=0; requestAnimationFrame(frame) }
+$('play').onclick=function(){playing=!playing; this.textContent=playing?'Pause':'Play'; this.setAttribute('aria-pressed',playing)};
+$('seek').oninput=function(){playing=false; $('play').textContent='Play'; $('play').setAttribute('aria-pressed',false); seek(+this.value)};
+/* totals */
+var tb=$('totals'), head=document.createElement('tr'); ['','cells a side','left','right'].forEach(function(x){var th=document.createElement('th'); th.textContent=x; head.appendChild(th)}); tb.appendChild(head);
+GROUPS.forEach(function(g,k){ var tr=document.createElement('tr'); var l=LINES[k].L.reduce(function(a,b){return a+b},0), r=LINES[k].R.reduce(function(a,b){return a+b},0);
+  [g.name, D.cells[D.watched[g.L]]+' and '+D.cells[D.watched[g.R]], l, r].forEach(function(x,i){var td=document.createElement('td'); td.textContent=x; if(i>1&&x>0&&x===Math.max(l,r)) td.className='hi'; tr.appendChild(td)}); tb.appendChild(tr) });
+[['Motion cells (T4 and T5), which the software fires',D.motion],['Dimming cells, which the software fires',D.dimming]].forEach(function(m){ var mrow=document.createElement('tr'); [m[0],'', m[1].left, m[1].right].forEach(function(x){var td=document.createElement('td'); td.textContent=x; mrow.appendChild(td)}); tb.appendChild(mrow) });
+var srow=document.createElement('tr'); ['Steps the player took','', D.row.left, D.row.right].forEach(function(x){var td=document.createElement('td'); td.textContent=x; srow.appendChild(td)}); tb.appendChild(srow);
+traces();
+D.sheets.forEach(function(src,k){var im=new Image(); im.onload=function(){if(ready) drawGame()}; im.src=src; sheets[k]=im});
+var brainIn=Promise.all([unpack(D.brain.place),unpack(D.brain.group),unpack(D.brain.start),unpack(D.brain.who)]).then(function(x){
+  B={place:new Int16Array(x[0].buffer),group:x[1],start:new Uint32Array(x[2].buffer),who:new Uint32Array(x[3].buffer)}; lit=new Float32Array(B.group.length); try{ initBrain() }catch(err){ gl=null; $('brainnote').textContent='The brain could not be drawn in this browser ('+err.message+')' } });
+Promise.all(SIDES.map(function(s){return Promise.all([unpack(D.eyes[s].saw),unpack(D.eyes[s].motion)]).then(function(x){
+  E[s]={saw:x[0],motion:x[1],a:place(s,1000,420,20),b:place(s,1180,420,20)}; glow[s]=new Float32Array(K*D.eyes[s].columns)})}).concat([brainIn])).then(function(){
+  ready=true; seek(0); playing=true; $('play').textContent='Pause'; $('play').setAttribute('aria-pressed',true)});
+window.EYE_PLAY={advance:advance,seek:function(x){seek(x)},state:function(){return {t:t,ready:ready,playing:playing,brainAt:brainAt,lit:lit?Array.prototype.reduce.call(lit,function(a,v){return a+(v>.5?1:0)},0):null,gl:!!gl}}};
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

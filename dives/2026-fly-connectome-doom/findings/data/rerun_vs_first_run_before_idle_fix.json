@@ -1,0 +1,95 @@
+{
+ "what": "Amendment 6, exploratory: each arm's rerun on the published rules against the same arm of the first run, seed by seed (rerun minus first run), with analyse.paired.",
+ "arms": {
+  "still": {
+   "mean_difference": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 50,
+   "seeds_identical": 50
+  },
+  "random": {
+   "mean_difference": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 50,
+   "seeds_identical": 50
+  },
+  "reflex": {
+   "mean_difference": -11.6,
+   "ci_low": -29.2,
+   "ci_high": 0.8,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 1,
+   "seeds_equal": 46,
+   "seeds_identical": 46
+  },
+  "cl_random": {
+   "mean_difference": -30.1,
+   "ci_low": -58.3,
+   "ci_high": -2.2,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 17,
+   "seeds_equal": 1,
+   "seeds_identical": 1
+  },
+  "fly": {
+   "mean_difference": -24.3,
+   "ci_low": -46.9,
+   "ci_high": -2.8,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 8,
+   "seeds_equal": 17,
+   "seeds_identical": 17
+  },
+  "fly_steer4": {
+   "mean_difference": -8.8,
+   "ci_low": -41.6,
+   "ci_high": 27.2,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 8,
+   "seeds_equal": 20,
+   "seeds_identical": 20
+  },
+  "fly_mirror": {
+   "mean_difference": 3.1,
+   "ci_low": -9.7,
+   "ci_high": 19.5,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 11,
+   "seeds_equal": 27,
+   "seeds_identical": 27
+  },
+  "fly_shuffled": {
+   "mean_difference": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 50,
+   "seeds_identical": 50
+  },
+  "fly_lateral": {
+   "mean_difference": 10.1,
+   "ci_low": 3.0,
+   "ci_high": 18.5,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 19,
+   "seeds_equal": 26,
+   "seeds_identical": 26
+  }
+ }
+}

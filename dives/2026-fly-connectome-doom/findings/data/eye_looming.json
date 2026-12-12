@@ -1,0 +1,505 @@
+{
+ "side": "right",
+ "settings": {
+  "motion_150": {
+   "motion_hz": 150.0,
+   "dimming_hz": 0.0,
+   "dimming_gain": 0.0
+  },
+  "motion_400": {
+   "motion_hz": 400.0,
+   "dimming_hz": 0.0,
+   "dimming_gain": 0.0
+  },
+  "motion_1000": {
+   "motion_hz": 1000.0,
+   "dimming_hz": 0.0,
+   "dimming_gain": 0.0
+  },
+  "dimming_200": {
+   "motion_hz": 0.0,
+   "dimming_hz": 200.0,
+   "dimming_gain": 4.0
+  },
+  "game": {
+   "motion_hz": 400.0,
+   "dimming_hz": 400.0,
+   "dimming_gain": 12.0
+  }
+ },
+ "layout": {
+  "LPLC2": {
+   "cells": 102,
+   "counted": 102,
+   "synapses_in": 995.5,
+   "from_motion_cells": 309.5,
+   "excitatory": 0.976,
+   "offsets": {
+    "a": {
+     "cells": 100,
+     "back": 20.52,
+     "up": -7.67
+    },
+    "b": {
+     "cells": 101,
+     "back": -14.81,
+     "up": -3.48
+    },
+    "c": {
+     "cells": 102,
+     "back": 3.8,
+     "up": 18.24
+    },
+    "d": {
+     "cells": 98,
+     "back": -0.59,
+     "up": -22.04
+    }
+   }
+  },
+  "LC4": {
+   "cells": 50,
+   "counted": 42,
+   "synapses_in": 1381.5,
+   "from_motion_cells": 39.0,
+   "excitatory": 0.992,
+   "offsets": {
+    "a": {
+     "cells": 34,
+     "back": 1.87,
+     "up": -1.63
+    },
+    "b": {
+     "cells": 41,
+     "back": 0.36,
+     "up": -0.16
+    },
+    "c": {
+     "cells": 42,
+     "back": -1.23,
+     "up": 0.56
+    },
+    "d": {
+     "cells": 1,
+     "back": -6.0,
+     "up": -6.39
+    }
+   }
+  },
+  "LPLC1": {
+   "cells": 72,
+   "counted": 71,
+   "synapses_in": 1818.0,
+   "from_motion_cells": 240.0,
+   "excitatory": 0.969,
+   "offsets": {
+    "a": {
+     "cells": 21,
+     "back": 8.3,
+     "up": -1.92
+    },
+    "b": {
+     "cells": 71,
+     "back": -1.9,
+     "up": -1.98
+    },
+    "c": {
+     "cells": 71,
+     "back": 2.16,
+     "up": 4.17
+    },
+    "d": {
+     "cells": 70,
+     "back": -0.13,
+     "up": -3.11
+    }
+   }
+  }
+ },
+ "givers": {
+  "LPLC2": [
+   [
+    "",
+    8274
+   ],
+   [
+    "LPLC2",
+    7364
+   ],
+   [
+    "Tm5Y",
+    6790
+   ],
+   [
+    "T5c",
+    5625
+   ],
+   [
+    "T4c",
+    5316
+   ],
+   [
+    "T5b",
+    5278
+   ],
+   [
+    "PVLP011",
+    4768
+   ],
+   [
+    "T5d",
+    4759
+   ]
+  ],
+  "LC4": [
+   [
+    "T2",
+    11065
+   ],
+   [
+    "TmY3",
+    9671
+   ],
+   [
+    "Tm4",
+    7057
+   ],
+   [
+    "Tm2",
+    6133
+   ],
+   [
+    "Tm3",
+    3354
+   ],
+   [
+    "Li2",
+    2923
+   ],
+   [
+    "",
+    2828
+   ],
+   [
+    "CB3824",
+    1584
+   ]
+  ]
+ },
+ "showings": {
+  "motion_150:loom": {
+   "fired_motion": 6266,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 1,
+    "HSN right": 9,
+    "HSE right": 13
+   }
+  },
+  "motion_150:recede": {
+   "fired_motion": 6905,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC1 right": 1,
+    "HSN right": 36,
+    "HSE right": 18
+   }
+  },
+  "motion_150:bar_back": {
+   "fired_motion": 13956,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 1,
+    "HSN right": 93,
+    "HSE right": 103,
+    "DNa02 right": 5
+   }
+  },
+  "motion_150:bar_front": {
+   "fired_motion": 13468,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 5,
+    "HSN right": 7,
+    "HSE right": 2,
+    "DNa02 right": 8
+   }
+  },
+  "motion_150:bar_up": {
+   "fired_motion": 13836,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 30,
+    "LPLC1 right": 1,
+    "HSN right": 21,
+    "HSE right": 22,
+    "DNa02 right": 1
+   }
+  },
+  "motion_400:loom": {
+   "fired_motion": 16787,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 130,
+    "LPLC1 right": 8,
+    "HSN right": 41,
+    "HSE right": 59,
+    "DNp01 left": 5,
+    "DNp01 right": 6,
+    "DNa02 left": 4
+   }
+  },
+  "motion_400:recede": {
+   "fired_motion": 18215,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 17,
+    "LPLC1 right": 27,
+    "HSN right": 86,
+    "HSE right": 53
+   }
+  },
+  "motion_400:bar_back": {
+   "fired_motion": 37069,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 26,
+    "LPLC1 right": 4,
+    "HSN right": 155,
+    "HSE right": 157,
+    "DNa02 left": 4,
+    "DNa02 right": 17
+   }
+  },
+  "motion_400:bar_front": {
+   "fired_motion": 36205,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 91,
+    "LPLC1 right": 2,
+    "HSE right": 2,
+    "DNa02 left": 1,
+    "DNa02 right": 19
+   }
+  },
+  "motion_400:bar_up": {
+   "fired_motion": 36466,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 345,
+    "LC4 right": 1,
+    "LPLC1 right": 42,
+    "HSN right": 58,
+    "HSE right": 60,
+    "DNp01 left": 3,
+    "DNp01 right": 8,
+    "DNa02 left": 10
+   }
+  },
+  "motion_1000:loom": {
+   "fired_motion": 33912,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 380,
+    "LPLC1 right": 29,
+    "HSN right": 48,
+    "HSE right": 63,
+    "DNp01 left": 9,
+    "DNp01 right": 18,
+    "DNa02 left": 10,
+    "DNa02 right": 3
+   }
+  },
+  "motion_1000:recede": {
+   "fired_motion": 37217,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 66,
+    "LPLC1 right": 69,
+    "HSN right": 119,
+    "HSE right": 92,
+    "DNa02 left": 2,
+    "DNa02 right": 18
+   }
+  },
+  "motion_1000:bar_back": {
+   "fired_motion": 76386,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 150,
+    "LC4 right": 1,
+    "LPLC1 right": 16,
+    "HSN right": 200,
+    "HSE right": 225,
+    "DNa02 left": 20,
+    "DNa02 right": 39
+   }
+  },
+  "motion_1000:bar_front": {
+   "fired_motion": 74462,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 446,
+    "LPLC1 right": 28,
+    "DNa02 left": 1,
+    "DNa02 right": 20
+   }
+  },
+  "motion_1000:bar_up": {
+   "fired_motion": 73697,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 816,
+    "LC4 right": 30,
+    "LPLC1 right": 195,
+    "HSN right": 87,
+    "HSE right": 103,
+    "DNp01 left": 10,
+    "DNp01 right": 18,
+    "DNp04 right": 14,
+    "DNa02 left": 9,
+    "DNa02 right": 12
+   }
+  },
+  "dimming_200:loom": {
+   "fired_motion": 0,
+   "fired_dimming": 26027,
+   "spikes": {
+    "LC4 right": 588,
+    "LPLC1 right": 33,
+    "DNp02 right": 11,
+    "DNp04 right": 34,
+    "DNa02 left": 3
+   }
+  },
+  "dimming_200:recede": {
+   "fired_motion": 0,
+   "fired_dimming": 0,
+   "spikes": {}
+  },
+  "dimming_200:bar_back": {
+   "fired_motion": 0,
+   "fired_dimming": 34182,
+   "spikes": {
+    "LC4 right": 771,
+    "LPLC1 right": 96,
+    "DNp02 right": 17,
+    "DNp04 right": 45,
+    "DNp05 right": 5,
+    "DNa02 left": 2,
+    "DNa02 right": 2
+   }
+  },
+  "dimming_200:bar_front": {
+   "fired_motion": 0,
+   "fired_dimming": 35251,
+   "spikes": {
+    "LC4 right": 781,
+    "LPLC1 right": 100,
+    "DNp02 right": 19,
+    "DNp04 right": 45,
+    "DNp05 right": 5,
+    "DNp11 right": 1,
+    "DNa02 left": 4,
+    "DNa02 right": 3
+   }
+  },
+  "dimming_200:bar_up": {
+   "fired_motion": 0,
+   "fired_dimming": 33897,
+   "spikes": {
+    "LC4 right": 837,
+    "LPLC1 right": 87,
+    "DNp02 right": 19,
+    "DNp04 right": 48,
+    "DNp05 right": 8,
+    "DNp11 right": 11,
+    "DNa02 left": 6,
+    "DNa02 right": 1
+   }
+  },
+  "game:loom": {
+   "fired_motion": 16787,
+   "fired_dimming": 75983,
+   "spikes": {
+    "LPLC2 right": 151,
+    "LC4 right": 1661,
+    "LPLC1 right": 301,
+    "HSN right": 44,
+    "HSE right": 56,
+    "DNp01 left": 2,
+    "DNp01 right": 3,
+    "DNp02 right": 48,
+    "DNp04 right": 78,
+    "DNp05 right": 27,
+    "DNp11 right": 4,
+    "DNa02 left": 11,
+    "DNa02 right": 7
+   }
+  },
+  "game:recede": {
+   "fired_motion": 18215,
+   "fired_dimming": 0,
+   "spikes": {
+    "LPLC2 right": 17,
+    "LPLC1 right": 27,
+    "HSN right": 86,
+    "HSE right": 53
+   }
+  },
+  "game:bar_back": {
+   "fired_motion": 37069,
+   "fired_dimming": 75413,
+   "spikes": {
+    "LPLC2 right": 49,
+    "LC4 right": 1524,
+    "LPLC1 right": 263,
+    "HSN right": 155,
+    "HSE right": 157,
+    "DNp02 right": 39,
+    "DNp04 right": 73,
+    "DNp05 right": 34,
+    "DNp11 right": 6,
+    "DNa02 left": 14,
+    "DNa02 right": 21
+   }
+  },
+  "game:bar_front": {
+   "fired_motion": 36205,
+   "fired_dimming": 76701,
+   "spikes": {
+    "LPLC2 right": 108,
+    "LC4 right": 1401,
+    "LPLC1 right": 246,
+    "HSN right": 2,
+    "HSE right": 4,
+    "DNp02 right": 34,
+    "DNp04 right": 72,
+    "DNp05 right": 18,
+    "DNp11 right": 5,
+    "DNa02 left": 9,
+    "DNa02 right": 16
+   }
+  },
+  "game:bar_up": {
+   "fired_motion": 36466,
+   "fired_dimming": 74522,
+   "spikes": {
+    "LPLC2 right": 392,
+    "LC4 right": 1571,
+    "LPLC1 right": 311,
+    "HSN right": 58,
+    "HSE right": 55,
+    "DNp01 left": 1,
+    "DNp01 right": 10,
+    "DNp02 right": 40,
+    "DNp04 right": 82,
+    "DNp05 right": 26,
+    "DNp11 right": 25,
+    "DNa02 left": 13,
+    "DNa02 right": 3
+   }
+  }
+ },
+ "dimming_cells": 3415
+}

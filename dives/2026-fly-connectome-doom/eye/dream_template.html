@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Can a simulated fly be made to dream?</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#00e5ff;--accent2:#7c4dff;--bg:#050510;--back:#00e5ff;--front:#ffab00;--up:#69f0ae;--down:#ff4081;
+  --font-main:'Helvetica Neue',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font-display:'Space Grotesk','Helvetica Neue',-apple-system,sans-serif;--font-mono:'IBM Plex Mono','SF Mono','Menlo',monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:#fff}
+body{font:16px/1.5 var(--font-main);overflow-x:hidden;min-height:100vh}
+.wrap{max-width:1240px;margin:0 auto;padding:1.25rem 16px 2rem}
+@media (min-width:821px){.wrap{padding:2rem 2.25rem 2.5rem}}
+.id-name{font-family:var(--font-display);font-weight:300;font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.92)}
+.id-rule{height:1px;width:72px;margin:.6rem 0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.id-role,.eyebrow,.lab,h3,.cap,.keys,button.ch,.axis{font-family:var(--font-mono);font-weight:300;letter-spacing:.2em;text-transform:uppercase}
+.id-role{font-size:.58rem;color:rgba(0,229,255,.75)}
+.eyebrow{font-size:.62rem;color:rgba(0,229,255,.8);margin-top:1.6rem}
+h1{font-family:var(--font-display);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;margin:.5rem 0 .9rem}
+.dek{max-width:66ch;color:rgba(255,255,255,.82);margin-bottom:1.4rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:1rem}
+.lab{font-size:.6rem;color:rgba(255,255,255,.5);margin-right:.6rem}
+button.ch{font-size:.62rem;color:rgba(255,255,255,.75);background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:.6rem .8rem;cursor:pointer}
+button.ch[aria-pressed=true]{color:var(--accent);border-color:rgba(0,229,255,.6);box-shadow:0 0 18px rgba(0,229,255,.12)}
+button.ch:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.panel{background:rgba(10,14,30,.75);border:1px solid rgba(0,229,255,.14);border-radius:14px;padding:14px}
+.panel h2{font-family:var(--font-display);font-weight:400;font-size:1rem;margin-bottom:.2rem}
+.cap{font-size:.56rem;color:rgba(255,255,255,.5);margin-bottom:.6rem;letter-spacing:.12em}
+canvas{display:block;width:100%;background:#02020a;border-radius:10px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font:300 .68rem var(--font-mono);color:rgba(255,255,255,.7);margin-top:.6rem}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.trace{margin-top:14px}
+.trace h3{font-size:.6rem;color:rgba(255,255,255,.7);margin:.7rem 0 .25rem;letter-spacing:.14em}
+.trace h3 span{color:rgba(255,255,255,.45);text-transform:none;letter-spacing:0}
+table{border-collapse:collapse;width:100%;font:300 .78rem var(--font-mono);margin-top:.4rem}
+th,td{text-align:right;padding:.3rem .5rem;border-bottom:1px solid rgba(255,255,255,.08)}
+th:first-child,td:first-child{text-align:left}
+th{color:rgba(255,255,255,.55);font-weight:300}
+td.hi{color:var(--accent)}
+.controls{display:flex;gap:12px;align-items:center;margin-top:14px}
+input[type=range]{flex:1;accent-color:var(--accent)}
+.time{font:300 .8rem var(--font-mono);color:rgba(255,255,255,.75);min-width:7ch;text-align:right}
+.notes{max-width:74ch;margin-top:1.6rem;color:rgba(255,255,255,.8)}
+.notes h2{font-family:var(--font-display);font-weight:400;font-size:1.05rem;margin:1.2rem 0 .3rem}
+.notes p{margin-bottom:.7rem}
+.warn{border-left:2px solid var(--down);padding-left:.9rem}
+.screen{max-width:520px;margin:0 auto}
+.screen canvas{image-rendering:pixelated}
+.two{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:900px){.two{grid-template-columns:minmax(260px,1fr) 2fr}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:700px){.pair{grid-template-columns:1fr}}
+.stage{position:relative}
+.big{font:300 .8rem var(--font-mono);color:rgba(255,255,255,.75)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="id-name">Pat Prendergast</div><div class="id-rule"></div>
+  <div class="id-role">Fly connectome &middot; data dive &middot; exploration</div>
+  <div class="eyebrow">A recording of a simulation, replayed in slow motion</div>
+  <h1>Can a simulated fly be made to dream?</h1>
+  <p class="dek">The eyes are shown nothing. Instead the <span id="nback"></span> neurons that carry signals from the brain back into the eyes are fired by
+    software, and we watch what reaches the eyes. Each dot in the brain is a neuron at its place in the FlyWire map; each dot in the lower panel is
+    one of the <span id="ncol"></span> eye columns, placed where it looks, lit once its cell fires. No living fly, and not a registered result.</p>
+
+  <div class="row"><span class="lab">What is fired</span><span id="buttons"></span></div>
+  <section class="panel"><h2>The whole brain</h2><div class="cap"><span id="ndrawn"></span> of the model's <span id="nbrain"></span> neurons &middot; the fly's left on the left &middot; drag to turn, double click to face it and let it turn again</div>
+    <div class="stage"><canvas id="brain" width="1180" height="620" style="touch-action:pan-y;cursor:grab" aria-label="Neurons of the fly brain model at their places, lit as they fire"></canvas></div>
+    <div class="legend"><span><i style="background:#ff4081"></i>feedback neurons, fired by the software (not in &ldquo;the four alone&rdquo;)</span><span><i style="background:#ffab00"></i>the four that light the eyes (type OA-AL2b2)</span>
+      <span><i style="background:#00e5ff"></i>the eye columns' cells (Mi1): the picture, if there is one</span><span><i style="background:#4b5a9a"></i>other neurons: the ones that fired, and a sample of the rest</span></div>
+    <div class="cap" style="margin-top:.6rem" id="note"></div><div class="cap" id="glnote"></div>
+    <div class="controls"><button class="ch" id="play" aria-pressed="false">Play</button><input type="range" id="seek" min="0" value="0" aria-label="Time"><span class="time" id="time"></span></div>
+  </section>
+
+  <section class="panel" style="margin-top:14px"><h2>What reached the eyes</h2><div class="cap">both eyes as one panorama: straight ahead in the middle, the left eye's field to the left &middot; a column stays lit once its cell has fired</div>
+    <canvas id="seen" width="1180" height="420"></canvas>
+    <div class="row" style="margin-top:.8rem;margin-bottom:0"><button class="ch" id="sheep" aria-pressed="false">Show the sheep it was asked for</button><span class="big" id="score"></span></div>
+  </section>
+
+  <div class="notes">
+    <h2>What to look for</h2>
+    <p><b>Fired gently</b>, the feedback neurons set well over a thousand other neurons going and almost nothing reaches the eye columns.
+      <b>Fired hard</b>, about three columns in eight light, scattered over both eyes. <b>The four alone</b> light more: every lit column
+      traces back to those four cells, and the other feedback neurons hold some of it back.</p>
+    <p>There is no picture in it. Much the same columns lit on a second try, and with four cells to choose from the model has fifteen
+      possible "dreams". Asked for a sheep, the nearest of the fifteen scored <span id="like"></span>, where 1 would be the sheep; a plain oval
+      scored <span id="oval"></span>, and columns scattered at random reach <span id="chance"></span>.</p>
+    <h2>What this is not</h2>
+    <p class="warn">The model has no activity of its own, no sleep and no chemistry: it is silent until something is fired. The four cells are of
+      a type named for octopamine, a slow signal that changes how cells respond; the wiring table predicts a fast transmitter for them and the
+      model treats them that way. So the lit columns may be where that signal lands, not anything seen. The replay is slowed about
+      <span id="slow"></span> times: each frame is 2 ms of the model's time.</p>
+  </div>
+</div>
+<script>
+(function(){
+var D=/*DATA*/null;
+var $=function(id){return document.getElementById(id)};
+var SIDES=['left','right'], NEVER=65535, FRAME_MS=40, SPAN=180;
+var NAMES={gentle:'Every feedback neuron, gently',hard:'Every feedback neuron, hard',four:'The four alone, hard'};
+function unpack(b64){var bin=atob(b64),bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer().then(function(b){return new Uint8Array(b)})}
+var total=0; SIDES.forEach(function(s){total+=D.eyes[s].columns});
+$('ncol').textContent=total.toLocaleString('en-AU'); $('nback').textContent=D.feedback; $('nbrain').textContent=D.neurons.toLocaleString('en-AU'); $('ndrawn').textContent=D.drawn.toLocaleString('en-AU');
+$('like').textContent=D.sheep.likeness; $('oval').textContent=D.sheep.oval; $('chance').textContent=D.sheep.chance_most; $('slow').textContent=FRAME_MS/D.step_ms;
+var S={}, cur=null, N=0, t=0, playing=false, last=0, owed=0, ready=false, showSheep=false;
+var place=null, group=null, lit=null, brainAt=-1, yaw=0, pitch=0.15, spin=true, gl=null, G={};
+var PAINT={other:[.30,.36,.62,.3,2], feedback:[1,.25,.5,.55,3.4], four:[1,.67,0,1,11], column:[0,.9,1,.3,2.4]};
+function lightBrain(tick){ var s=cur.start, w=cur.who; for(var i=0;i<lit.length;i++) lit[i]*=.6; for(var k=s[tick];k<s[tick+1];k++) lit[w[k]]=1 }
+function brainTo(x){ if(x===brainAt) return; var from=brainAt+1; if(x<brainAt||x-brainAt>8){ lit.fill(0); from=Math.max(0,x-5) } for(var k=from;k<=x;k++) lightBrain(k); brainAt=x }
+/* the turn: about the upright axis by yaw, then tipped by pitch; columns first, as the graphics card reads them */
+function turn(yaw,pitch){ var cy=Math.cos(yaw), sy=Math.sin(yaw), cp=Math.cos(pitch), sp=Math.sin(pitch); return [cy,sp*sy,-cp*sy, 0,cp,sp, sy,-sp*cy,cp*cy] }
+function initBrain(){
+  var c=$('brain'), n=group.length, i; gl=c.getContext('webgl',{alpha:false,antialias:true});
+  if(!gl){ $('glnote').textContent='WebGL is not available in this browser, so the brain is not drawn'; return }
+  var P=new Float32Array(3*n), C=new Float32Array(3*n), Z=new Float32Array(n), R=new Float32Array(n);
+  for(i=0;i<n;i++){ var q=PAINT[D.paint[group[i]]]; P[3*i]=place[3*i]/10; P[3*i+1]=place[3*i+1]/10; P[3*i+2]=place[3*i+2]/10; C[3*i]=q[0]; C[3*i+1]=q[1]; C[3*i+2]=q[2]; R[i]=q[3]; Z[i]=q[4] }
+  function sh(kind,src){ var s=gl.createShader(kind); gl.shaderSource(s,src); gl.compileShader(s); return s }
+  var pr=gl.createProgram();
+  /* nearer points are drawn larger and brighter: a little perspective, so the turning reads as depth */
+  gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec3 aPos;attribute vec3 aCol;attribute float aSize;attribute float aRest;attribute float aLit;uniform mat3 uRot;uniform vec2 uScale;uniform float uPx;varying vec3 vC;varying float vA;'+
+    'void main(){vec3 p=uRot*aPos;float d=1.+p.z/900.;gl_Position=vec4(p.x*uScale.x*d,p.y*uScale.y*d,0.,1.);float l=clamp(aLit,0.,1.);gl_PointSize=max(1.,(aSize+5.*l)*uPx*d);vC=mix(aCol,vec3(1.),l*.7);vA=mix(aRest*clamp(d,.55,1.3),1.,l);}'));
+  gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision mediump float;varying vec3 vC;varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,.1,d)*vA;gl_FragColor=vec4(vC*a,1.);}'));
+  gl.linkProgram(pr); if(!gl.getProgramParameter(pr,gl.LINK_STATUS)) throw new Error('the graphics program did not build'); gl.useProgram(pr);
+  c.addEventListener('webglcontextlost',function(){ gl=null; $('glnote').textContent='The browser took the graphics away: reload to see the brain' });
+  function attr(name,data,size,dynamic){ var b=gl.createBuffer(), at=gl.getAttribLocation(pr,name); gl.bindBuffer(gl.ARRAY_BUFFER,b); gl.bufferData(gl.ARRAY_BUFFER,data,dynamic?gl.DYNAMIC_DRAW:gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(at); gl.vertexAttribPointer(at,size,gl.FLOAT,false,0,0); return b }
+  attr('aPos',P,3); attr('aCol',C,3); attr('aSize',Z,1); attr('aRest',R,1); G.lit=attr('aLit',lit,1,true);
+  G.rot=gl.getUniformLocation(pr,'uRot'); G.scale=gl.getUniformLocation(pr,'uScale'); G.px=gl.getUniformLocation(pr,'uPx'); G.n=n;
+  gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE,gl.ONE); gl.clearColor(.008,.008,.04,1);
+  var dpr=Math.min(2,window.devicePixelRatio||1); c.width=1180*dpr; c.height=620*dpr; G.dpr=dpr;
+  var drag=null;
+  c.addEventListener('pointerdown',function(e){ spin=false; drag={x:e.clientX,y:e.clientY,yaw:yaw,pitch:pitch,touch:e.pointerType==='touch'}; c.style.cursor='grabbing' });
+  window.addEventListener('pointermove',function(e){ if(!drag) return; yaw=drag.yaw+(e.clientX-drag.x)*.008; if(!drag.touch) pitch=Math.max(-1.3,Math.min(1.3,drag.pitch+(e.clientY-drag.y)*.008)); drawBrain() });
+  ['pointerup','pointercancel'].forEach(function(k){ window.addEventListener(k,function(){ drag=null; c.style.cursor='grab' }) });
+  c.addEventListener('dblclick',function(){ yaw=0; pitch=.15; spin=true; drawBrain() });
+}
+function drawBrain(){ if(!gl) return; var c=$('brain'), W=c.width, H=c.height, s=Math.min(W/2/470,H/2/290);
+  gl.viewport(0,0,W,H); gl.clear(gl.COLOR_BUFFER_BIT); gl.uniformMatrix3fv(G.rot,false,turn(yaw,pitch)); gl.uniform2f(G.scale,s/(W/2),s/(H/2)); gl.uniform1f(G.px,G.dpr*1.25);
+  gl.bindBuffer(gl.ARRAY_BUFFER,G.lit); gl.bufferSubData(gl.ARRAY_BUFFER,0,lit); gl.drawArrays(gl.POINTS,0,G.n) }
+var EYE={};
+function drawSeen(){ var a=$('seen').getContext('2d'), W=1180, H=420, pad=20, count=0; a.clearRect(0,0,W,H);
+  SIDES.forEach(function(s){ var e=D.eyes[s], first=cur.lit[s], sheep=EYE[s].sheep;
+    for(var i=0;i<e.columns;i++){ var x=W/2+e.azimuth[i]/SPAN*(W/2-pad), y=H/2-e.elevation[i]/90*(H/2-pad), on=first[i]<=t;
+      if(showSheep&&sheep[i]){ a.fillStyle='rgba(255,171,0,.28)'; a.beginPath(); a.arc(x,y,6.5,0,6.3); a.fill() }
+      if(on) count++; a.fillStyle=on?'#00e5ff':'rgb(42,49,80)'; a.beginPath(); a.arc(x,y,on?3.6:2,0,6.3); a.fill() } });
+  a.fillStyle='rgba(255,255,255,.45)'; a.font='300 11px IBM Plex Mono, monospace'; a.fillText('behind, left',8,412); a.fillText('straight ahead',W/2-44,412); a.fillText('behind, right',W-92,412);
+  $('score').textContent=count+' of '+total.toLocaleString('en-AU')+' columns lit so far'+(showSheep?' · the nearest any of the fifteen sets came to this sheep, two of the four fired together: '+D.sheep.likeness+' (1 would be the sheep)':''); }
+function draw(){ if(!ready) return; brainTo(t); drawBrain(); drawSeen(); $('seek').value=t; $('time').textContent=(t*D.step_ms)+' ms' }
+function seek(x){ t=Math.max(0,Math.min(N-1,x|0)); draw() }
+/* one frame of the model every FRAME_MS of the clock, however often the browser asks */
+function advance(ms){ var k=0; owed+=ms; while(owed>=FRAME_MS&&k<8){ owed-=FRAME_MS; k++; if(t>=N-1) t=0; else t++ } if(k===8) owed=0; return k }
+function frame(now){ var ms=now-last, moved=false; last=now; if(playing&&ready){ if(advance(Math.min(ms,250))) moved=true } else owed=0;
+  if(spin&&ready){ yaw+=Math.min(ms,250)*.00012; moved=true } if(moved) draw(); requestAnimationFrame(frame) }
+function choose(name){ cur=S[name]; N=cur.frames; $('seek').max=N-1; brainAt=-1; lit.fill(0);
+  Array.prototype.forEach.call($('buttons').children,function(b){ b.setAttribute('aria-pressed',b.dataset.name===name) });
+  $('note').textContent=cur.fired+' neurons fired by the software at '+cur.hz+' spikes a second for '+cur.ms+' ms · '+cur.neurons_firing.toLocaleString('en-AU')+' neurons fired in all, '+
+    cur.spikes.toLocaleString('en-AU')+' spikes · eye columns lit: '+cur.columns.left+' left, '+cur.columns.right+' right';
+  seek(0) }
+$('play').onclick=function(){playing=!playing; this.textContent=playing?'Pause':'Play'; this.setAttribute('aria-pressed',playing)};
+$('seek').oninput=function(){playing=false; $('play').textContent='Play'; $('play').setAttribute('aria-pressed',false); seek(+this.value)};
+$('sheep').onclick=function(){showSheep=!showSheep; this.setAttribute('aria-pressed',showSheep); drawSeen()};
+D.order.forEach(function(name){ var b=document.createElement('button'); b.className='ch'; b.textContent=NAMES[name]; b.dataset.name=name; b.onclick=function(){choose(name)}; $('buttons').appendChild(b); $('buttons').appendChild(document.createTextNode(' ')) });
+SIDES.forEach(function(s){ var m=new Uint8Array(D.eyes[s].columns); D.eyes[s].sheep.forEach(function(i){m[i]=1}); EYE[s]={sheep:m} });
+var jobs=[unpack(D.place),unpack(D.group)];
+D.order.forEach(function(name){ var x=D.showings[name]; jobs.push(unpack(x.start),unpack(x.who),unpack(x.lit.left),unpack(x.lit.right)) });
+Promise.all(jobs).then(function(x){
+  place=new Int16Array(x[0].buffer); group=x[1]; lit=new Float32Array(group.length);
+  D.order.forEach(function(name,k){ var o=D.showings[name], b=2+4*k;
+    S[name]={frames:o.frames,hz:o.hz,ms:o.ms,fired:o.fired,spikes:o.spikes,neurons_firing:o.neurons_firing,columns:o.columns,
+      start:new Uint32Array(x[b].buffer),who:new Uint32Array(x[b+1].buffer),lit:{left:new Uint16Array(x[b+2].buffer),right:new Uint16Array(x[b+3].buffer)}} });
+  try{ initBrain() }catch(err){ gl=null; $('glnote').textContent='The brain could not be drawn in this browser ('+err.message+')' }
+  ready=true; choose('hard'); playing=true; $('play').textContent='Pause'; $('play').setAttribute('aria-pressed',true) })
+  .catch(function(err){ $('glnote').textContent='This page could not be opened in this browser ('+err.message+')' });
+window.EYE_DREAM={advance:advance,seek:function(x){seek(x)},choose:function(n){choose(n)},state:function(){return {t:t,N:N,ready:ready,playing:playing,gl:!!gl,
+  lit:lit?Array.prototype.reduce.call(lit,function(a,v){return a+(v>.5?1:0)},0):null,on:cur?SIDES.reduce(function(a,s){return a+Array.prototype.reduce.call(cur.lit[s],function(q,v){return q+(v<=t?1:0)},0)},0):null}}};
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

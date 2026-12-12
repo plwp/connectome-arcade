@@ -1,0 +1,434 @@
+# Source register for the fly connectome and Doom dive. Written 4 December 2026 at pre-registration.
+# Data files sit under data/2026-fly-connectome-doom/ and never enter git;
+# sha256 values were taken from the files on disk that day. Packages sit in the project's virtual
+# environment (the `fly` extra in pyproject.toml, pinned by uv.lock) and are not copied into git either.
+# This register is for readers; it is not loaded by dives.forecast_audit.sources (its licence tags are
+# wider than that loader's). licence_tag here: cc-by, permissive (MIT or BSD), non-commercial, read-only
+# (a page read and cited, nothing stored or reused).
+# The numbers in `cited_as` are the README's source numbers.
+
+- id: shiu_brain_model
+  cited_as: [5]
+  title: Drosophila_brain_model (code and the FlyWire v783 connection table as the model uses it)
+  publisher: Philip Shiu and Nico Spiller
+  url: https://github.com/philshiu/Drosophila_brain_model
+  commit: 91bdd1e7dcf193f3e7ca5a8933497fcef63b7960
+  licence: MIT
+  licence_tag: permissive
+  licence_quote: 'LICENSE, read 4 December 2026: "MIT License. Copyright (c) 2023 Philip Shiu and Nico Spiller".'
+  fetched: '2026-12-04'
+  fetch: curl -sL -o <file> https://raw.githubusercontent.com/philshiu/Drosophila_brain_model/main/<file>
+  files:
+  - path: raw/shiu/Connectivity_783.parquet
+    sha256: efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347
+  - path: raw/shiu/Completeness_783.csv
+    sha256: bbb847a4cc2caaa7a16349722d220c087317b946d148d4d592d94d250617a311
+  - path: raw/shiu/model.py
+    sha256: fc45837d7122c6ce2a7f3f2f23c515992e4b232aadb919efabb72337fac88e4e
+  - path: raw/shiu/LICENSE
+    sha256: 3621f6d6476189190e2960fa43f11b275ba4eca848fdac50a1ba2925de6223e8
+  - path: raw/shiu/Readme.md
+    sha256: 0654ac53f9af85000b50f6a5d2297aade8602c507a44e811f8aff602629c2625
+  notes: >
+    Counted from the files: 138,639 neurons, 15,091,983 connected pairs, 54,492,922 synapses, no synapse-count
+    threshold. Parameters and equations quoted in the README are from model.py (default_params). The
+    repository's example neuron ids are for release 630; 20 of its 21 sugar-sensing ids and the MN9 id
+    720575940660219265 exist in release 783. The connection table derives from FlyWire (see flywire_zenodo).
+
+- id: schlegel_2024_supplementary_data_1
+  cited_as: [2]
+  title: Whole-brain annotation and multi-connectome cell typing of Drosophila, Supplementary Data 1 (neuron annotations)
+  publisher: Schlegel et al., Nature (2024)
+  url: https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07686-5/MediaObjects/41586_2024_7686_MOESM5_ESM.tsv
+  doi: 10.1038/s41586-024-07686-5
+  licence: CC BY 4.0 (the article's licence)
+  licence_tag: cc-by
+  licence_quote: 'Article page, read 4 December 2026: "Open Access This article is licensed under a Creative Commons
+    Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in
+    any medium or format, as long as you give appropriate credit".'
+  fetched: '2026-12-04'
+  fetch: curl -sL -A '<generic browser UA>' -o 41586_2024_7686_MOESM5_ESM.tsv '<url above>'
+  files:
+  - path: raw/schlegel-nature/41586_2024_7686_MOESM5_ESM.tsv
+    sha256: 30be6c73975a70c56d930e27911f36455d3886e15abf383b78edd2a5d679e0b6
+  notes: >
+    139,255 rows; columns used: root_id, cell_type, hemibrain_type, side, super_class. All 138,639 model
+    neurons are in it. The maintained copy at github.com/flyconnectome/flywire_annotations has no licence
+    file and has changed since publication, so it is not used.
+
+- id: dorkenwald_2024
+  cited_as: [1]
+  title: Neuronal wiring diagram of an adult brain
+  publisher: Dorkenwald et al., Nature 634, 124 to 138 (2024)
+  url: https://doi.org/10.1038/s41586-024-07558-y
+  licence: CC BY 4.0
+  licence_tag: cc-by
+  licence_quote: '"Our reconstruction of an entire adult brain contains 139,255 neurons ... and 54.5 million synapses
+    between these neurons." "the analysis presented here is from version 783".'
+  fetched: '2026-12-04'
+  files: []
+
+- id: flywire_zenodo
+  cited_as: [3]
+  title: FlyWire connectivity data, version 783
+  publisher: FlyWire consortium, Zenodo record 10676866
+  url: https://zenodo.org/records/10676866
+  licence: CC BY 4.0
+  licence_tag: cc-by
+  licence_quote: 'Zenodo API metadata, read 4 December 2026: license cc-by-4.0, access_right open. "This repository
+    contains the connectivity data for the FlyWire Connectome release. Currently, the latest release is version 783".'
+  fetched: '2026-12-04'
+  files: []
+  notes: Not downloaded; listed as the open primary copy of the data the Shiu table derives from.
+
+- id: flywire_codex
+  cited_as: [4]
+  title: FlyWire Codex download page
+  publisher: FlyWire
+  url: https://codex.flywire.ai/api/download
+  licence: not stated to an unsigned visitor
+  licence_tag: read-only
+  licence_quote: 'Sign-in wall, seen 4 December 2026: "access to its apps requires signing in with a Google account."'
+  fetched: '2026-12-04'
+  files: []
+  notes: Not used. No account was created. The optic lobe column maps that a retinotopic input would need sit here.
+
+- id: shiu_2024_paper
+  cited_as: [6]
+  title: A Drosophila computational brain model reveals sensorimotor processing
+  publisher: Shiu et al., Nature (2024)
+  url: https://doi.org/10.1038/s41586-024-07763-9
+  licence: CC BY 4.0
+  licence_tag: cc-by
+  licence_quote: '"Across 164 predictions we were able to test empirically, 91% were consistent with our empirical
+    results". "we treat each neuron identically as a spiking neuron and ignore neural morphology as well as different
+    neurotransmitter receptor dynamics. Furthermore, the model does not account for gap junctions, non-spiking neurons,
+    internal state or long-range neuropeptides, and assumes that the basal firing of each neuron is zero".'
+  fetched: '2026-12-04'
+  files: []
+
+- id: lappalainen_2024
+  cited_as: [7]
+  title: Connectome-constrained networks predict neural activity across the fly visual system
+  publisher: Lappalainen et al., Nature (2024); code github.com/TuragaLab/flyvis (MIT)
+  url: https://doi.org/10.1038/s41586-024-07939-3
+  licence: CC BY 4.0 (paper); MIT (code)
+  licence_tag: read-only
+  licence_quote: '"free parameters are task-optimized by training the model to perform optic flow estimation". "The
+    original data stem from focused ion beam scanning electron microscopy datasets from the FlyEM project at Janelia
+    Research Campus. The FIB-25 dataset ... and the FIB-19 dataset".'
+  fetched: '2026-12-04'
+  files: []
+
+- id: eon_2026
+  cited_as: [8]
+  title: Eon Systems update on its embodied brain emulation
+  publisher: Eon Systems
+  url: https://eon.systems/updates/embodied-brain-emulation
+  licence: all rights reserved (quoted briefly)
+  licence_tag: read-only
+  licence_quote: '"We do think it is the first embodied fly upload". "the main starting point is the model from Shiu
+    et al." "The behaviors shown lean heavily on the body model''s existing controllers, many of the mappings between
+    brain and body were chosen by hand rather than derived from the connectome".'
+  fetched: '2026-12-04'
+  files: []
+
+- id: eon_critics
+  cited_as: [9]
+  title: Two critiques of the Eon claim
+  publisher: Carboncopies Foundation; Preserving Hope
+  url: https://carboncopies.org/Blog/Posts/FruitFlyNotUploaded/Post/
+  url_2: https://preservinghope.substack.com/p/no-we-havent-uploaded-a-fly-yet
+  licence: all rights reserved (quoted briefly)
+  licence_tag: read-only
+  licence_quote: 'Carboncopies: "The connectome is not "generating" the walk; it is being used as a switch to trigger
+    those pre-programmed scripts." Preserving Hope: "It activates a few descending neurons - oDN1 for forward velocity,
+    DNa01/DNa02 for steering - and hands that signal off to a locomotion controller within NeuroMechFly".'
+  fetched: '2026-12-04'
+  files: []
+
+- id: cl_api_docs
+  cited_as: [10]
+  title: CL API documentation
+  publisher: Cortical Labs
+  url: https://docs.corticallabs.com/cl.html
+  licence: not stated on the pages read
+  licence_tag: read-only
+  licence_quote: '"The Neurons.loop() method provides a low latency time-driven way to interact with BNNs, up to
+    maximum iteration frequency of 25 kHz." "current_uA must be less than or equal to 3.0 uA in absolute terms".
+    "Total charge must not exceed 3.0 nanocoulombs (nC)." "burst_hz must not exceed 200 Hz." "Because it generates
+    non-learning control data that does not respond to stimulation, it should be used solely for establishing baseline
+    controls and must not be relied upon for experimental purposes."'
+  fetched: '2026-12-04'
+  files: []
+
+- id: cl_sdk
+  cited_as: [11]
+  title: cl-sdk 1.0.0, simulator for the Cortical Labs cl API
+  publisher: Cortical Labs Pte Ltd
+  url: https://pypi.org/project/cl-sdk/1.0.0/
+  url_2: https://github.com/Cortical-Labs/cl-sdk
+  licence: CC BY-NC 4.0
+  licence_tag: non-commercial
+  licence_quote: 'Package metadata: "License: CC BY-NC 4.0". README: "Spikes and samples are simulated by replaying
+    recordings as set by the `CL_SDK_REPLAY_PATH` environment variable in the `.env` file. If this is omitted, randomly
+    generated samples and spikes are produced on the fly that are based on a Poisson distribution". Source,
+    src/cl/neurons.py: "_NON_STIMMABLE_CHANNELS = ChannelSet(0, 7, 56, 63)"; _mea_layout.py:
+    "_COMMON_REFERENCE_CHANNELS: list[int] = [4]". src/cl/sim/__init__.py: a data source "may react to committed
+    stimulation events, so closed-loop tests can model stim-to-spike responses".'
+  fetched: '2026-12-04'
+  fetch: uv add --optional fly 'cl-sdk>=1.0'  (installed from PyPI, no account or key)
+  files: []
+  notes: >
+    Installed and imported, not copied or modified. Non-commercial licence: see the README, section 7,
+    question 2. Uploaded to PyPI 11 June 2026; needs Python 3.12 or later.
+
+- id: cl_press_pricing
+  cited_as: [12]
+  title: IEEE Spectrum article on the CL1 going on sale, 3 June 2025
+  publisher: IEEE Spectrum
+  url: https://spectrum.ieee.org/biological-computer-for-sale
+  licence: all rights reserved (figures cited)
+  licence_tag: read-only
+  licence_quote: '"$35,000 each, or $20,000 when purchased in 30-unit server racks". The same article gives $300 a
+    unit a week for remote access (wording read through a summarising fetch; re-check before quoting verbatim).'
+  fetched: '2026-12-04'
+  files: []
+
+- id: cl_company_pages
+  cited_as: [13]
+  title: Cortical Labs CL1 and Cortical Cloud pages
+  publisher: Cortical Labs
+  url: https://corticallabs.com/cl1
+  url_2: https://corticallabs.com/cloud
+  licence: all rights reserved (quoted briefly)
+  licence_tag: read-only
+  licence_quote: '"A robust environment keeps neurons alive for up to 6 months." "No installation required - get
+    started from your browser with familiar data science tools such as Jupyter notebooks." No price on either page
+    or on corticallabs.com/purchase, read 4 December 2026.'
+  fetched: '2026-12-04'
+  files: []
+
+- id: register_cortical_cloud
+  cited_as: [14]
+  title: The Register on the Cortical Cloud, 14 March 2026
+  publisher: The Register
+  url: https://www.theregister.com/2026/03/14/cortical_labs_biological_cloud/
+  licence: all rights reserved (quoted briefly)
+  licence_tag: read-only
+  licence_quote: '"racked and stacked 120 CL1 units"; "it takes Cortical Labs around a week to prep its machines for
+    each job"; "Users pay for the cloud with a credit card." (read through a summarising fetch; re-check before
+    quoting verbatim).'
+  fetched: '2026-12-04'
+  files: []
+
+- id: dishbrain_2022
+  cited_as: [15]
+  title: In vitro neurons learn and exhibit sentience when embodied in a simulated game-world
+  publisher: Kagan et al., Neuron (2022)
+  url: https://doi.org/10.1016/j.neuron.2022.09.001
+  url_2: https://pmc.ncbi.nlm.nih.gov/articles/PMC9747182/
+  licence: CC BY 4.0
+  licence_tag: cc-by
+  licence_quote: '"delivering inputs to a predefined sensory area of 8 electrodes". "place coding was combined with a
+    rate coding that delivered stimuli at 4 Hz when the ball was closest to the opposing wall and increased in a
+    linear fashion to a max of 40 Hz as the ball reached the paddle wall." "a predictable stimulus was delivered
+    across all electrodes simultaneously at 100Hz for 100ms". "an unpredictable stimulus was delivered (150mV voltage
+    at 5Hz for 4 seconds".'
+  fetched: '2026-12-04'
+  files: []
+
+- id: doom_neuron
+  cited_as: [16]
+  title: doom-neuron (README), and Popular Science, 2 March 2026
+  publisher: Sean Cole; Popular Science
+  url: https://github.com/SeanCole02/doom-neuron
+  url_2: https://www.popsci.com/technology/human-brain-cell-computer-plays-doom/
+  licence: GPL-3.0 (code, not used or copied here)
+  licence_tag: read-only
+  licence_quote: '"We train an encoder in our PPO policy that dictates the stimulation pattern (frequency, amplitude,
+    pulses, and even which channels to stimulate)". "the action selected is a linear function of the output spikes
+    from the CL1". "both random and 0 spikes result in zero learning".'
+  fetched: '2026-12-04'
+  files: []
+
+- id: braindoom
+  cited_as: [17]
+  title: braindoom (README)
+  publisher: Michael Ayles
+  url: https://github.com/MichaelAyles/braindoom
+  licence: MIT (not used or copied here)
+  licence_tag: read-only
+  licence_quote: '"132-parameter feedforward neural network".'
+  fetched: '2026-12-04'
+  files: []
+
+- id: dxx_rebirth
+  cited_as: [18]
+  title: DXX-Rebirth source and documents; Descent shareware readme
+  publisher: DXX-Rebirth contributors; Parallax Software and Interplay
+  url: https://github.com/dxx-rebirth/dxx-rebirth
+  url_2: https://discmaster.textfiles.com/view/6089/BestOfTheBestVol3.iso/games/disk566/readme.txt
+  licence: GPLv3 with the Parallax source licence; shareware data freely distributable unmodified and free of charge
+  licence_tag: read-only
+  licence_quote: 'COPYING.txt: "IN NO EVENT SHALL THE END-USER USE THE COMPUTER CODE CONTAINED HEREIN FOR
+    REVENUE-BEARING PURPOSES." SConstruct: "Rebirth does not support SDL2 without OpenGL.  Set opengl=1 or sdl2=0."
+    building.md, Mac: "only SDL 2 is currently supported". Shareware readme (v1.0), section 10: "Shareware Descent is
+    freely distributable to anyone and everyone so long as it is distributed in UNMODIFIED FORM and no fees are
+    charged."'
+  fetched: '2026-12-04'
+  files: []
+  notes: Read only. Nothing was built or downloaded. The v1.4 shareware readme's wording was not checked.
+
+- id: vizdoom
+  cited_as: [19]
+  title: ViZDoom 1.3.3, with its bundled scenarios
+  publisher: Farama Foundation
+  url: https://github.com/Farama-Foundation/ViZDoom
+  url_2: https://vizdoom.farama.org/environments/default/
+  licence: MIT for the code original to ViZDoom; ZDoom parts under their own licences
+  licence_tag: permissive
+  licence_quote: 'README: "The code original to ViZDoom is under MIT license. ZDoom uses code from several sources
+    with varying licensing schemes". Scenario page, take_cover: "The player can only move left/right." "+1 for every
+    tic the agent is alive".'
+  fetched: '2026-12-04'
+  fetch: uv add --optional fly 'vizdoom>=1.2'  (PyPI wheel for macOS arm64)
+  files:
+  - path: (in the virtual environment) vizdoom/scenarios/take_cover.wad
+    sha256: 6fcd3c50c7f303628a9c36f1af68dd5b683c56a81302cd1118f569dbb6637990
+  - path: (in the virtual environment) vizdoom/scenarios/take_cover.cfg
+    sha256: 9dd89baabf83eac8dfa8dc37afffbd5a94c653e9de196b4086eeb9605c62eab2
+  notes: No separate licence was found for the scenario files; they ship inside the package.
+
+- id: freedoom
+  cited_as: [20]
+  title: Freedoom (freedoom2.wad as bundled with ViZDoom 1.3.3)
+  publisher: The Freedoom project
+  url: https://github.com/freedoom/freedoom/blob/master/COPYING.adoc
+  licence: BSD 3-clause
+  licence_tag: permissive
+  licence_quote: '"Redistribution and use in source and binary forms, with or without modification, are permitted
+    provided that the following conditions are met".'
+  fetched: '2026-12-04'
+  files:
+  - path: (in the virtual environment) vizdoom/freedoom2.wad
+    sha256: a8772e088847032510d97ba2312406a6998f21cbab44d4ff10696faa9c0ecd4b
+
+- id: circuit_literature
+  cited_as: [21, 22, 23, 24, 25, 26, 27]
+  title: Papers behind the choice of input and output neurons
+  publisher: various
+  url: https://doi.org/10.1038/nature24626
+  licence: cited, short quotes only
+  licence_tag: read-only
+  licence_quote: '[21] Klapoetke 2017: "LPLC2 neurons densely cover visual space and terminate onto the giant fibre
+    descending neurons". [22] Ache 2019: "LPLC2 and LC4 synapse directly onto the GF". [23] Rayshubskiy 2025: "the
+    fly''s turning velocity is linearly related to the right-left difference in DNa02 activity"; "Both cells are
+    depolarized just before the fly steers in the ipsilateral direction". [24] Yang 2024: "Four of these five cell
+    types were correlated with ipsiversive steering ... (DNa01, DNa02, DNb05, and DNg13". [25] Gruntman 2018:
+    "directional selectivity originates from simple integration of spatially offset fast excitatory and slow
+    inhibitory inputs". [26] Groschner 2022: "multiplication-like nonlinearity arises from the coincidence of
+    cholinergic excitation and release from glutamatergic inhibition". [27] Tammero 2004: "Flies exhibit powerful
+    avoidance responses to visual expansion centered laterally."'
+  fetched: '2026-12-04'
+  files: []
+  notes: DOIs for each are in the README's source list.
+
+- id: openworm_connectome_toolbox
+  cited_as: [28, 29]
+  title: C. elegans hermaphrodite wiring table (White et al. 1986 as completed by Varshney et al. 2011), as shipped in
+    OpenWorm's ConnectomeToolbox
+  publisher: OpenWorm
+  url: https://github.com/openworm/ConnectomeToolbox/blob/main/cect/data/aconnectome_white_1986_whole.csv
+  licence: MIT (repository licence, "Copyright (c) 2026 OpenWorm")
+  licence_tag: permissive
+  licence_quote: '"Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+    associated documentation files (the "Software"), to deal in the Software without restriction".'
+  fetched: '2026-12-04'
+  commit: ffe570268b7cffb9329cd009a1bb37d60db2d465
+  files:
+  - path: raw/openworm/aconnectome_white_1986_whole.csv
+    sha256: c8aac78756b71f6337629951e5f4211448e85d148f6db9b367b2cd0450bb403a
+  - path: raw/openworm/LICENSE
+    sha256: d830e66085a78c912478f0d54867911ded95b37ce35f88a7a2a9513596da31e0
+  notes: 'Licence caveat, checked 4 December 2026. The MIT licence is the repository''s and is the only explicit
+    licence found on any machine-readable copy of the worm wiring. The table itself was compiled by others:
+    Varshney et al. 2011 is a CC BY paper that says "The collected data is available from the WormAtlas", and
+    WormAtlas states no terms for its file. Refused for having no stated licence at all: WormWiring''s adjacency
+    matrices (Cook et al. 2019; the site shows only "Emmons Lab Copyright (c) 2020"), WormAtlas''s own
+    NeuronConnect.xls, and Witvliet et al. 2021''s GitHub data (no licence file). The file is kept in the local
+    archive, not in git. 2,960 rows; 300 neuron names and 9 non-neuron entries; 299 neurons remain connected to
+    another neuron.'
+
+- id: worm_literature
+  cited_as: [30, 31, 32, 33, 34, 35, 36, 37]
+  title: Papers behind the worm approximation and the choice of worm neurons
+  publisher: various
+  url: https://doi.org/10.1016/S0896-6273(00)81014-4
+  licence: cited, short quotes only
+  licence_tag: read-only
+  licence_quote: '[30] Goodman 1998: "ASER is nearly isopotential and fails to generate classical Na+ action
+    potentials." [31] Lockery and Goodman 2009: "probably rendering codes that are based on classical, all-or-none
+    action potentials unworkable." [32] Liu 2018: "Neurons in Caenorhabditis elegans and other nematodes have been
+    thought to lack classical action potentials." [33] Gendrel 2016: "The previously reported set of GABAergic
+    neurons (six neuron classes: RME, AVL, RIS, DVB, DD, VD". [34] Kaplan and Horvitz 1993: "this neuron might be
+    functionally analogous to vertebrate nociceptors"; Hilliard 2002: "C. elegans avoids toxic chemicals by
+    reversing its movement, and this behavior is mediated by sensory neurons of the amphid, particularly, the ASH
+    neurons."; Troemel 1997: "The repulsive odorant 2-nonanone is detected by the AWB olfactory neurons.";
+    Sambongi 1999: "avoidance from Cd2+ and Cu2+ are mediated through multiple neural pathways including ADL, ASE,
+    and ASH neurons." [35] Gray 2005: "SMD motor neurons help encode the steep amplitude of omega turns"; Yeon
+    2018: "the SMDD neurons, which are required and sufficient for head bending". [36] Gleeson 2018: "parameters A
+    (comprising LIF cells; spike triggered synaptic transmission for all connections)". [37] Kunert 2013: "single
+    neuron dynamics do not appear to be characterized by standard spiking neuron models."'
+  fetched: '2026-12-04'
+  files: []
+  notes: 'Quotes are from abstracts or open full text read through Europe PMC on 4 December 2026. Two statements in
+    the README rest on an extracted full text of Gray et al. 2005 that was not checked against the publisher''s
+    copy: that worms without AVA "were unable to generate long reversals", and that RMD is a head motor class
+    studied beside SMD. Not verified at all, and so not claimed: a sentence stating that AVA, AVD and AVE drive
+    backward movement and AVB and PVC forward.'
+
+- id: learning_literature
+  cited_as: [38, 39]
+  title: Papers behind the learning rule and the simulated culture
+  publisher: various
+  url: https://doi.org/10.1093/cercor/bhl152
+  licence: cited, short quotes only
+  licence_tag: read-only
+  licence_quote: '[39] Izhikevich 2007: "This variable decays to c = 0 exponentially with the time constant τc = 1 s";
+    Frémaux and Gerstner 2016: "Synaptic "eligibility traces" arise from theoretical considerations and effectively
+    bridge the temporal gap between the neural activity and the reward signal." [38] Wagenaar 2006: "Burst
+    patterns were extremely varied, with inter-burst intervals between 1 and 300 s"; "After two weeks, the network
+    activity was dominated by population bursts in most cultures."; Tsodyks 2000: "action potential activity
+    spontaneously self-organized to produce highly synchronous bursts involving virtually the entire network.";
+    Masquelier and Deco 2013: "two fatigue mechanisms: one with a short timescale, presumably short-term synaptic
+    depression, and another one with a longer timescale, presumably cellular adaptation".'
+  fetched: '2026-12-04'
+  files: []
+  notes: The Izhikevich quote is from the author's PDF, where the symbol for the time constant is garbled.
+
+- id: kagan_2022_protocol
+  cited_as: [15]
+  title: DishBrain protocol details used by the DishBrain training mode (Kagan et al. 2022, STAR Methods)
+  publisher: Neuron (Cell Press)
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9747182/fullTextXML
+  licence: CC BY 4.0
+  licence_tag: open
+  licence_quote: '"This is an open access article under the CC BY license". Protocol quotes, by section. Input
+    configuration: "Stimulation is delivered at a given Hz and voltage as appropriate for the required input type
+    across 8 predefined electrodes in a sensory area". Sensory stimulus: "place coding was combined with a rate
+    coding that delivered stimuli at 4 Hz when the ball was closest to the opposing wall and increased in a linear
+    fashion to a max of 40 Hz as the ball reached the paddle wall". Predictable stimulus: "This was delivered at
+    75mV at 100Hz over 100ms"; "replaced other sensory information for the 100ms period"; "across all 8 stimulation
+    electrodes simultaneously". Unpredictable stimulus: "set at 150 mV voltage and 5 Hz. This stimulation occurred
+    at random sites at a random timescale over the 8 predefined input electrodes, for a period of four seconds,
+    followed by a configurable rest period of four seconds where stimulation is paused, followed then by the next
+    rally." Output configuration: "Activity in motor region 1 moved the paddle ''up'' and activity in motor region
+    2 moved the paddle ''down''". Figure 5: "time point 1 (T1; 0–5 min) and time point 2 (T2; 6–20 min)". Plating:
+    about 10^6 cells on a MaxOne array, "26,000 platinum electrodes".'
+  fetched: '2026-12-04'
+  files: []
+  notes: 'Read from the Europe PMC full-text XML (main text and STAR Methods); the supplementary figures were not
+    read. Not found in the text, so not taken from it: the pulse width, the random process of the unpredictable
+    stimulus, the gain formula, the play-area size, ball speed and paddle size.'
+

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+.env
+_vizdoom.ini
+# Downloaded source data and run outputs: other people's files, never committed.
+/data/
+/runs/
+# Two of worm-sim's files are fetched by tools/fetch_data.py, not passed on from here (THIRD_PARTY.md).
+/dives/2026-dishbrain-pong/viewer/vendor/worm-sim/constants.js
+/dives/2026-dishbrain-pong/viewer/vendor/worm-sim/connectome.js
+/dives/2026-dishbrain-pong/viewer/vendor/worm-sim/*.part

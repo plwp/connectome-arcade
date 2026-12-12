@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A picture shown to a simulated fly's eye</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#00e5ff;--accent2:#7c4dff;--bg:#050510;--back:#00e5ff;--front:#ffab00;--up:#69f0ae;--down:#ff4081;
+  --font-main:'Helvetica Neue',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font-display:'Space Grotesk','Helvetica Neue',-apple-system,sans-serif;--font-mono:'IBM Plex Mono','SF Mono','Menlo',monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:#fff}
+body{font:16px/1.5 var(--font-main);overflow-x:hidden;min-height:100vh}
+.wrap{max-width:1240px;margin:0 auto;padding:1.25rem 16px 2rem}
+@media (min-width:821px){.wrap{padding:2rem 2.25rem 2.5rem}}
+.id-name{font-family:var(--font-display);font-weight:300;font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.92)}
+.id-rule{height:1px;width:72px;margin:.6rem 0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.id-role,.eyebrow,.lab,h3,.cap,.keys,button.ch,.axis{font-family:var(--font-mono);font-weight:300;letter-spacing:.2em;text-transform:uppercase}
+.id-role{font-size:.58rem;color:rgba(0,229,255,.75)}
+.eyebrow{font-size:.62rem;color:rgba(0,229,255,.8);margin-top:1.6rem}
+h1{font-family:var(--font-display);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;margin:.5rem 0 .9rem}
+.dek{max-width:66ch;color:rgba(255,255,255,.82);margin-bottom:1.4rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:1rem}
+.lab{font-size:.6rem;color:rgba(255,255,255,.5);margin-right:.6rem}
+button.ch{font-size:.62rem;color:rgba(255,255,255,.75);background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:.6rem .8rem;cursor:pointer}
+button.ch[aria-pressed=true]{color:var(--accent);border-color:rgba(0,229,255,.6);box-shadow:0 0 18px rgba(0,229,255,.12)}
+button.ch:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.panel{background:rgba(10,14,30,.75);border:1px solid rgba(0,229,255,.14);border-radius:14px;padding:14px}
+.panel h2{font-family:var(--font-display);font-weight:400;font-size:1rem;margin-bottom:.2rem}
+.cap{font-size:.56rem;color:rgba(255,255,255,.5);margin-bottom:.6rem;letter-spacing:.12em}
+canvas{display:block;width:100%;background:#02020a;border-radius:10px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font:300 .68rem var(--font-mono);color:rgba(255,255,255,.7);margin-top:.6rem}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.trace{margin-top:14px}
+.trace h3{font-size:.6rem;color:rgba(255,255,255,.7);margin:.7rem 0 .25rem;letter-spacing:.14em}
+.trace h3 span{color:rgba(255,255,255,.45);text-transform:none;letter-spacing:0}
+table{border-collapse:collapse;width:100%;font:300 .78rem var(--font-mono);margin-top:.4rem}
+th,td{text-align:right;padding:.3rem .5rem;border-bottom:1px solid rgba(255,255,255,.08)}
+th:first-child,td:first-child{text-align:left}
+th{color:rgba(255,255,255,.55);font-weight:300}
+td.hi{color:var(--accent)}
+.controls{display:flex;gap:12px;align-items:center;margin-top:14px}
+input[type=range]{flex:1;accent-color:var(--accent)}
+.time{font:300 .8rem var(--font-mono);color:rgba(255,255,255,.75);min-width:7ch;text-align:right}
+.notes{max-width:74ch;margin-top:1.6rem;color:rgba(255,255,255,.8)}
+.notes h2{font-family:var(--font-display);font-weight:400;font-size:1.05rem;margin:1.2rem 0 .3rem}
+.notes p{margin-bottom:.7rem}
+.warn{border-left:2px solid var(--down);padding-left:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="id-name">Pat Prendergast</div><div class="id-rule"></div>
+  <div class="id-role">Fly connectome &middot; data dive &middot; exploration</div>
+  <div class="eyebrow">A recording of a simulation, replayed</div>
+  <h1>A picture shown to a simulated fly's eye</h1>
+  <p class="dek">Each dot is one of the <span id="ncol"></span> columns of the fly's right eye, placed where it looks. The map from picture to
+    columns was recovered from the fly's wiring diagram. Software works out which way the picture is moving at each column and fires that
+    column's motion cells; everything after that is the wiring. No living fly, and not a registered result.</p>
+
+  <div class="row"><span class="lab">Shown to the eye</span><span id="stims"></span></div>
+
+  <div class="grid">
+    <section class="panel"><h2>What each column sees</h2><div class="cap">front of the eye at the left, back at the right</div>
+      <canvas id="seen" width="760" height="520"></canvas></section>
+    <section class="panel"><h2>Motion cells firing</h2><div class="cap">coloured by the direction each cell prefers</div>
+      <canvas id="moved" width="760" height="520"></canvas>
+      <div class="legend"><span><i style="background:var(--back)"></i>front to back</span><span><i style="background:var(--front)"></i>back to front</span>
+        <span><i style="background:var(--up)"></i>upward</span><span><i style="background:var(--down)"></i>downward</span></div></section>
+  </div>
+
+  <section class="panel trace"><h2>What the wiring does with it</h2><div class="cap">spikes in each 10 ms, cells further into the brain; nothing here is driven by the software</div>
+    <div id="traces"></div>
+    <div class="controls"><button class="ch" id="play" aria-pressed="false">Play</button><input type="range" id="seek" min="0" value="0" aria-label="Time"><span class="time" id="time"></span></div>
+  </section>
+
+  <section class="panel trace"><h2>The whole second, all six pictures</h2><div class="cap">spikes while the picture moved, summed over five repeats (the replay above is the first)</div>
+    <table id="totals"></table></section>
+
+  <div class="notes">
+    <h2>What to look for</h2>
+    <p>The three horizontal-motion cells (HS) fire hard when the bar sweeps front to back and hardly at all when the same bar sweeps
+      back to front. That is the preference these cells are known for in real flies, and nothing in the software tells them: it comes
+      from which motion cells they are wired to.</p>
+    <p>The looming detectors (LPLC2) do next to nothing with the growing disc. They are the cells the registered Doom runs
+      fired directly, so in this model they do not get there by themselves.</p>
+    <h2>How the picture gets in</h2>
+    <p>Shown to the photoreceptors, the picture goes nowhere in this model. Shown to the first cells behind them, half the motion
+      cells fire, but with no preference for direction. So the "implant" sits one stage deeper, at the motion cells (T4 and T5). Software measures the motion at each column from the brightness
+      of its neighbours and fires the cells of that column that prefer that direction.</p>
+    <p class="warn">The directions the columns look in rest on two assumptions: the dome the columns sit on is treated as the sphere
+      of directions, and the eye's middle is taken to look 70 degrees to the side. Stimuli were one second each; the model has no chance in it here, so repeats differ only in which input spikes were drawn.</p>
+  </div>
+</div>
+<script>
+(function(){
+var D=/*DATA*/null;
+var $=function(id){return document.getElementById(id)};
+var NAMES={bar_back:'Bar, front to back',bar_front:'Bar, back to front',bar_up:'Bar, upward',bar_down:'Bar, downward',loom:'Growing disc',recede:'Shrinking disc'};
+var COL=['#00e5ff','#ffab00','#69f0ae','#ff4081'];
+var GROUPS=[{name:'Horizontal-motion cells (HS)',note:'3 cells: prefer front to back in real flies',ids:['HSN','HSE','HSS'],col:'#00e5ff'},
+            {name:'Looming detectors (LPLC2)',note:D.cells.LPLC2+' cells',ids:['LPLC2'],col:'#b388ff'},
+            {name:'Steering neuron (DNa02)',note:'1 cell',ids:['DNa02'],col:'#ffab00'}];
+function unpack(b64){var bin=atob(b64),bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer().then(function(b){return new Uint8Array(b)})}
+$('ncol').textContent=D.columns;
+var n=D.columns, az=D.azimuth, el=D.elevation, lo=Math.min.apply(null,az), hi=Math.max.apply(null,az);
+var W=760,H=520,pad=26, px=new Float32Array(n), py=new Float32Array(n);
+for(var i=0;i<n;i++){px[i]=pad+(az[i]-lo)/(hi-lo)*(W-2*pad); py[i]=H/2-el[i]/90*(H/2-pad)}
+var S=null, t=0, playing=false, asked=0, glow=new Float32Array(4*n), last=0;
+function series(st,ids){return st.counts.map(function(row){var s=0;ids.forEach(function(id){s+=row[D.watched.indexOf(id)]});return s})}
+function open(name){
+  var mine=++asked, st=D.stimuli[name];
+  [].forEach.call(document.querySelectorAll('#stims button'),function(b){b.setAttribute('aria-pressed',b.dataset.name===name)});
+  return Promise.all([unpack(st.saw),unpack(st.motion)]).then(function(a){
+    if(mine!==asked) return false;
+    S={name:name,ticks:st.ticks,saw:a[0],motion:a[1],lines:GROUPS.map(function(g){return series(st,g.ids)})};
+    t=0; glow.fill(0); $('seek').max=st.ticks-1; traces(); draw(); return true;
+  });
+}
+function traces(){
+  var box=$('traces'); box.textContent='';
+  GROUPS.forEach(function(g,k){
+    var h=document.createElement('h3'); h.textContent=g.name+' '; var sp=document.createElement('span'); sp.textContent='· '+g.note; h.appendChild(sp); box.appendChild(h);
+    var c=document.createElement('canvas'); c.width=1180; c.height=70; c.id='tr'+k; box.appendChild(c);
+  });
+}
+function drawTraces(){
+  var top=1; Object.keys(D.stimuli).forEach(function(s){GROUPS.forEach(function(g){top=Math.max(top,Math.max.apply(null,series(D.stimuli[s],g.ids)))})});
+  GROUPS.forEach(function(g,k){
+    var c=$('tr'+k).getContext('2d'), w=1180, h=70, line=S.lines[k]; c.clearRect(0,0,w,h);
+    var peak=Math.max(1,Math.max.apply(null,GROUPS.map(function(_,j){return j===k?Math.max.apply(null,Object.keys(D.stimuli).map(function(s){return Math.max.apply(null,series(D.stimuli[s],g.ids))})):0})));
+    c.fillStyle=g.col; for(var i=0;i<line.length;i++){var bh=line[i]/peak*(h-8); c.globalAlpha=i<=t?1:.28; c.fillRect(i/line.length*w,h-bh,w/line.length-1,bh)}
+    c.globalAlpha=1; c.fillStyle='rgba(255,255,255,.8)'; c.fillRect(t/line.length*w,0,1.5,h);
+  });
+}
+function draw(){
+  if(!S) return;
+  var a=$('seen').getContext('2d'), b=$('moved').getContext('2d'), base=t*n;
+  a.clearRect(0,0,W,H); b.clearRect(0,0,W,H);
+  for(var i=0;i<n;i++){var v=S.saw[base+i]; a.fillStyle='rgb('+v+','+v+','+v+')'; a.beginPath(); a.arc(px[i],py[i],5.2,0,6.3); a.fill()}
+  b.fillStyle='rgba(255,255,255,.07)'; for(var i=0;i<n;i++){b.beginPath(); b.arc(px[i],py[i],2,0,6.3); b.fill()}
+  for(var d=0;d<4;d++){b.fillStyle=COL[d]; for(var i=0;i<n;i++){var g=glow[d*n+i]; if(g>.04){b.globalAlpha=Math.min(1,g); b.beginPath(); b.arc(px[i],py[i],2.5+3.5*Math.min(1,g),0,6.3); b.fill()}}}
+  b.globalAlpha=1;
+  [a,b].forEach(function(c){c.fillStyle='rgba(255,255,255,.45)'; c.font='300 11px IBM Plex Mono, monospace'; c.fillText('front',8,H-8); c.fillText('back',W-40,H-8); c.fillText('up',W/2-8,14)});
+  $('seek').value=t; $('time').textContent=(t*10)+' ms'; drawTraces();
+}
+function light(tick){ var base=tick*4*n; for(var j=0;j<4*n;j++){ glow[j]=Math.max(glow[j]*.6, S.motion[base+j]/2) } }
+function seek(x){ t=Math.max(0,Math.min(S.ticks-1,x|0)); glow.fill(0); for(var k=Math.max(0,t-5);k<=t;k++) light(k); draw() }
+function frame(now){ if(playing&&S&&now-last>70){ last=now; if(t>=S.ticks-1){t=0;glow.fill(0)} else t++; light(t); draw() } requestAnimationFrame(frame) }
+Object.keys(D.stimuli).forEach(function(s){var b=document.createElement('button'); b.className='ch'; b.dataset.name=s; b.textContent=NAMES[s]; b.setAttribute('aria-pressed','false'); b.onclick=function(){open(s)}; $('stims').appendChild(b)});
+$('play').onclick=function(){playing=!playing; this.textContent=playing?'Pause':'Play'; this.setAttribute('aria-pressed',playing)};
+$('seek').oninput=function(){playing=false; $('play').textContent='Play'; seek(+this.value)};
+/* totals */
+var rows=[['Horizontal-motion cells (HS), 3',['HSN','HSE','HSS']],['Looming detectors (LPLC2), '+D.cells.LPLC2,['LPLC2']],['Steering neuron (DNa02), 1',['DNa02']],['Giant fibre (DNp01), 1',['DNp01']]];
+var keys=Object.keys(D.stimuli), tb=$('totals'), head=document.createElement('tr');
+head.appendChild(document.createElement('th')); keys.forEach(function(s){var th=document.createElement('th'); th.textContent=NAMES[s]; head.appendChild(th)}); tb.appendChild(head);
+rows.forEach(function(r){var tr=document.createElement('tr'), td=document.createElement('td'); td.textContent=r[0]; tr.appendChild(td);
+  var vals=keys.map(function(s){var sum=0; r[1].forEach(function(id){sum+=D.summary.watched[id].spikes[s]}); return sum}), top=Math.max.apply(null,vals);
+  vals.forEach(function(v){var c=document.createElement('td'); c.textContent=v; if(v===top&&v>0) c.className='hi'; tr.appendChild(c)}); tb.appendChild(tr)});
+window.EYE_VIEW={open:open,seek:function(x){seek(x)},state:function(){return {t:t,name:S&&S.name}}};
+open('bar_back').then(function(){playing=true; $('play').textContent='Pause'; $('play').setAttribute('aria-pressed',true)});
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

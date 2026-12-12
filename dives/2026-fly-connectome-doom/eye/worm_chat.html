@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poke the worm and a language model speaks for it</title>
+<meta name="robots" content="noindex">
+<!-- Hosted: the address of the worm's server, e.g. https://example.modal.run/ . Empty: the page talks to the server it came from. -->
+<meta name="worm-api" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#00e5ff;--accent2:#7c4dff;--bg:#050510;--back:#ffab00;--on:#69f0ae;--poke:#ff4081;
+  --font-main:'Helvetica Neue',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font-display:'Space Grotesk','Helvetica Neue',-apple-system,sans-serif;--font-mono:'IBM Plex Mono','SF Mono','Menlo',monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:#fff}
+body{font:16px/1.5 var(--font-main);overflow-x:hidden;min-height:100vh;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:1240px;margin:0 auto;padding:1.25rem 16px 2rem}
+@media (min-width:821px){.wrap{padding:2rem 2.25rem 2.5rem}}
+.id-name{font-family:var(--font-display);font-weight:300;font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.92)}
+.id-rule{height:1px;width:72px;margin:.6rem 0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.id-role,.eyebrow,.lab,.cap,button.ch,.step b{font-family:var(--font-mono);font-weight:300;letter-spacing:.2em;text-transform:uppercase}
+.id-role{font-size:.58rem;color:rgba(0,229,255,.75)}
+.eyebrow{font-size:.62rem;color:rgba(0,229,255,.8);margin-top:1.6rem}
+h1{font-family:var(--font-display);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;margin:.5rem 0 .9rem}
+.dek{max-width:66ch;color:rgba(255,255,255,.82);margin-bottom:1.4rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:.8rem}
+.lab{font-size:.6rem;color:rgba(255,255,255,.5);margin-right:.4rem}
+button.ch{font-size:.62rem;color:rgba(255,255,255,.75);background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:.6rem .8rem;cursor:pointer}
+button.ch[aria-pressed=true]{color:var(--accent);border-color:rgba(0,229,255,.6);box-shadow:0 0 18px rgba(0,229,255,.12)}
+button.ch:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.ch:disabled{opacity:.4;cursor:default}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:980px){.grid{grid-template-columns:1.15fr 1fr}}
+.panel{background:rgba(10,14,30,.75);border:1px solid rgba(0,229,255,.14);border-radius:14px;padding:14px}
+.panel h2{font-family:var(--font-display);font-weight:400;font-size:1rem;margin-bottom:.2rem}
+.cap{font-size:.56rem;color:rgba(255,255,255,.5);margin-bottom:.6rem;letter-spacing:.12em;line-height:1.7}
+canvas{display:block;width:100%;background:#02020a;border-radius:10px;touch-action:manipulation;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font:300 .68rem var(--font-mono);color:rgba(255,255,255,.7);margin-top:.6rem}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.says{font-family:var(--font-display);font-weight:300;font-size:clamp(1.15rem,2.4vw,1.5rem);line-height:1.3;min-height:2.6em;margin:.9rem 0 .3rem}
+.plain{font:300 .8rem var(--font-mono);color:rgba(255,255,255,.55)}
+.step{display:grid;grid-template-columns:2.2rem 1fr;gap:0 .6rem;padding:.7rem 0;border-top:1px solid rgba(255,255,255,.08)}
+.cap+.step{border-top:0}
+.step .n{font:300 1.3rem var(--font-display);color:var(--accent)}
+.step b{display:block;font-size:.6rem;color:rgba(255,255,255,.85)}
+.step p{font-size:.86rem;color:rgba(255,255,255,.78);margin-top:.15rem}
+.step .live{font:300 .78rem var(--font-mono);color:#fff;margin-top:.35rem;white-space:pre-wrap;word-break:break-word}
+.step .mine{color:rgba(255,255,255,.45);font-size:.74rem;margin-top:.25rem}
+.bar{display:inline-block;height:8px;border-radius:4px;vertical-align:middle;margin-left:8px}
+.layers{display:flex;gap:2px;margin-top:.5rem;align-items:flex-end;height:34px}
+.layers i{flex:1;height:14px;background:rgba(255,255,255,.14);border-radius:2px}
+.layers i.hit{height:34px;background:linear-gradient(180deg,var(--back),var(--accent2));box-shadow:0 0 12px rgba(255,171,0,.5)}
+.hidden{font:300 .74rem var(--font-mono);color:rgba(255,255,255,.7);border-left:2px solid var(--accent2);padding-left:.7rem;margin-top:.45rem}
+table{border-collapse:collapse;width:100%;font:300 .76rem var(--font-mono);margin-top:.4rem}
+th,td{text-align:left;padding:.35rem .5rem;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+th{color:rgba(255,255,255,.55);font-weight:300}td.num{text-align:right;white-space:nowrap}
+.notes{max-width:74ch;margin-top:1.6rem;color:rgba(255,255,255,.8)}
+.notes h2{font-family:var(--font-display);font-weight:400;font-size:1.05rem;margin:1.2rem 0 .3rem}
+.notes p{margin-bottom:.7rem}.warn{border-left:2px solid var(--poke);padding-left:.9rem}
+.waking{max-width:66ch;border-left:2px solid var(--accent);padding:.2rem 0 .2rem .9rem;margin-bottom:1.4rem;color:rgba(255,255,255,.82)}
+.waking p{margin-bottom:.7rem}.waking .state{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="id-name">Pat Prendergast</div><div class="id-rule"></div>
+  <div class="id-role">Worm connectome &middot; data dive &middot; exploration &middot; live</div>
+  <div class="eyebrow">A simulation running now, with a language model bolted on</div>
+  <h1>Poke the worm and a language model speaks for it</h1>
+  <p class="dek">He is a model of the <span id="nn">299</span> wired neurons of a one-millimetre worm. Touch him, or give him something to sense.
+    His neurons fire, and three numbers read from him are pushed into a small language model while it writes a line. The language model
+    is never told what you did. Every word is the language model's. No living worm, and not a registered result.</p>
+
+  <div class="waking" id="waking" hidden>
+    <p class="state" id="wakestate" aria-live="polite">The worm is asleep. Move the mouse, or touch the page, and he starts to wake.</p>
+    <p>He runs on a rented computer that switches off when nobody is here, and it takes about <span id="wakes">40</span> seconds to start. While you wait, here is what this is.</p>
+    <p>On one side, a model of the wired neurons of a one-millimetre worm. On the other, a small language model. When you poke him, his model
+      neurons fire for half a second. Three numbers are read from them: how hard his muscles are being told to back away, how busy the cells
+      behind his nose are, and how busy the cells behind his touch neurons are. Those three numbers are pushed into the language model
+      while it writes one line. It is never told what you did.</p>
+    <p>The line is the language model's and is not a report of what he feels. There is no living worm here.</p>
+  </div>
+
+  <div class="grid">
+    <section class="panel"><h2>The enclosure</h2>
+      <div class="cap">tap his nose, his front half or his back half to touch him there &middot; each dot is one of his neurons at its place along his body, lit when it fires</div>
+      <canvas id="dish" width="900" height="640" aria-label="The worm crawling in a dish, with his neurons drawn inside him"></canvas>
+      <div class="legend"><span><i style="background:#ff4081"></i>the sensors you poked</span><span><i style="background:#ffab00"></i>motor neurons that drive him backwards (A type)</span>
+        <span><i style="background:#69f0ae"></i>motor neurons that drive him forwards (B type)</span><span><i style="background:#00e5ff"></i>other neurons firing</span></div>
+      <div class="row"><span class="lab">Or give him</span><span id="pokes"></span></div>
+      <div class="says" id="says" aria-live="polite">&nbsp;</div><div class="plain" id="plain"></div>
+    </section>
+
+    <section class="panel"><h2>How he is rigged to the language model</h2>
+      <div class="cap">the five steps between your finger and the sentence &middot; the numbers are from the last thing you did</div>
+      <div class="step"><div class="n">1</div><div><b>You poke one sense</b>
+        <p>Software fires the sensory neurons for that sense (left and right where there are two) at random for half a second. Each sense is poked as hard as it takes for him to answer at all: 100 spikes a second, or 200 for the ones he ignores at 100.</p>
+        <div class="live" id="s1">nothing yet</div></div></div>
+      <div class="step"><div class="n">2</div><div><b>His wiring does the rest</b>
+        <p>The spikes run through the worm's own wiring table. Which cell talks to which is the worm's. How a model neuron fires, and how strong one connection is, are ours and the same for every cell. Every poke starts him from rest.</p>
+        <div class="live" id="s2"></div></div></div>
+      <div class="step"><div class="n">3</div><div><b>We read him in three places</b>
+        <p><b>His muscles' orders.</b> Two groups of body motor neurons are counted: the A type, which drive a worm backwards, and the B type, which drive it forwards.
+          Kept: A's rate less B's, over <span id="full">100</span>.<br>
+          <b>Inside, behind his nose.</b> The eight interneurons that his smell, taste and temperature neurons connect to first (AIA, AIB, AIY, AIZ). Kept: their rate over 100.<br>
+          <b>Inside, behind his touch neurons.</b> The cells his touch neurons connect to, weighed by how many connections each gets (mostly <span id="tc"></span>). Kept: their rate over 100, at most 1.</p>
+        <div class="live" id="s3"></div>
+        <div class="mine">Ours: that A means &ldquo;back&rdquo;, that the first is about food and the second about touch. Those are the cells' places in the animal's wiring. He keeps touch apart from smell and taste; he does not keep smell, salt and warmth apart from each other.</div></div></div>
+      <div class="step"><div class="n">4</div><div><b>Each number is pushed into the language model</b>
+        <p><span id="model"></span> has <span id="nl"></span> layers. At layer <span id="layer"></span> (counting from 0) we add three directions to its activity, each scaled by
+          its number. <b>Back:</b> the model's activity for &ldquo;<span id="fr"></span> <i>retreat</i>&rdquo; less &ldquo;&hellip; <i>advance</i>&rdquo;,
+          averaged over <span id="pairs"></span> such pairs. <b>Food:</b> its activity over its own sentences that mention smelling, sensing or searching, less over those that do not.
+          <b>Touch:</b> its activity while it wrote about an animal being touched, less while it wrote about eight other things; pushed at half size.</p>
+        <div class="layers" id="layers"></div>
+        <div class="live" id="s4"></div>
+        <div class="hidden" id="hidden"></div>
+        <div class="mine">Ours: the directions, the layer, how hard to push, and the two lines above that the model is shown every time.</div></div></div>
+      <div class="step"><div class="n">5</div><div><b>The language model writes one line</b>
+        <p>If any number is not 0 it writes twice with the same dice: once with the push, once without. The second is what it would have said with no worm
+          (it has still read its own earlier lines).</p>
+        <div class="live" id="s5"></div></div></div>
+    </section>
+  </div>
+
+  <section class="panel" style="margin-top:14px"><h2>What he has said</h2>
+    <div class="cap">newest first</div>
+    <table><thead><tr><th>you did</th><th>with the worm</th><th>without the worm</th><th>back</th><th>food</th><th>touch</th></tr></thead><tbody id="log"></tbody></table>
+  </section>
+
+  <div class="notes">
+    <h2>What to keep in mind</h2>
+    <p>Between pokes he crawls about by himself. <b>That idle crawl is drawn, not simulated</b>: the model is silent at rest. When you poke him,
+      the half second of firing is replayed slowly, and for that stretch he moves by the difference of his two motor rates: backwards when
+      the A type wins.</p>
+    <p>You do not choose how hard to poke. Touch on his back half, a bad smell, warmth and carbon dioxide are poked twice as hard as the rest, because at the
+      ordinary rate he hands over next to nothing for them.</p>
+    <p>In the measured runs, from rest: touch reached his muscles and put backing away and touch into the text, and a good smell and salt stopped inside him,
+      short of his muscles, and put looking for food into the text. No worm with shuffled wiring did either as far. A bad smell and warmth barely register.
+      Carbon dioxide runs into the same cells as touch, so he answers it as a touch. The three pushes were each measured with others, not as this set of three.
+      Every poke here starts him from rest, as the measured runs did. Left running, this model never settles after a touch: it goes on backing away for good.</p>
+    <p class="warn">The sentence is not a report of what he feels. The language model is told to speak as a worm and would write the same
+      for the same numbers from anywhere. He has two things to say, &ldquo;back&rdquo; and &ldquo;food&rdquo;. &ldquo;Touch&rdquo; is &ldquo;back&rdquo; again: in him the two numbers rise and fall together.</p>
+  </div>
+</div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const OTHER=[["Just listen",""],["Harsh touch on the nose","harsh touch (ASH)"],["Harsh touch on the body","harsh touch on the body (PVD)"],["A good smell","a good smell (AWA, AWC)"],
+  ["A bad smell","a bad smell (AWB)"],["Salt","salt (ASE)"],["Warmth","warmth (AFD)"],["Carbon dioxide","carbon dioxide (BAG)"]];
+const TOUCH=[["touch on his nose","touch on the nose (FLP)"],["touch on his front half","gentle touch at the front (ALM, AVM)"],["touch on his back half","gentle touch at the back (PLM)"]];
+let RIG=null,busy=false;
+let API=document.querySelector('meta[name="worm-api"]').content;if(API&&!API.endsWith("/"))API+="/";
+const WAKE_S=40;                                   // about how long a sleeping server takes to answer; the text in front is cut to it
+const STALE_MS=45000;                             // a hosted server sleeps a minute after it was last asked anything
+let awake=!API,waking=null,heard=0,WHO=null;
+if(API){WHO="v-"+Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,"0")).join("");   // this visitor's own conversation
+  try{const kept=sessionStorage.getItem("worm-who");if(kept)WHO=kept;else sessionStorage.setItem("worm-who",WHO)}catch(e){}}
+const cv=$("dish"),g=cv.getContext("2d"),W=900,H=640,CX=W/2,CY=H/2,R=Math.min(W,H)/2-26;let S=1;
+function fit(){const dpr=Math.min(2,window.devicePixelRatio||1),w=cv.clientWidth||W;       // sharp, but no more pixels than a phone can fill each frame
+  const cw=Math.round(w*dpr),ch=Math.round(w*H/W*dpr);if(cv.width!==cw||cv.height!==ch){cv.width=cw;cv.height=ch}S=cv.width/W}   // a phone fires resize as its address bar slides; only rebuild on a real change
+fit();addEventListener("resize",fit);
+// His spine is a trail of N+2 points, SEG apart. He lies on N of them; `carry` says how far between two points he has slid,
+// so he moves a little every frame, and a new point is laid only when he has slid a whole SEG.
+const N=120,SEG=3.2,K=SEG/6.4;
+let pts=[],phase=0,replay=null,glow=null,poked=new Set(),ring=null,carry=0,vel=16,last=performance.now();
+for(let i=0;i<N+2;i++){const a=-i*SEG/150;pts.push([CX+150*Math.cos(a),CY+150*Math.sin(a)])}   // curled on a circle, inside the dish
+function lead(p,q,sign){                                  // the next point for whichever end leads, kept inside the dish
+  let a=Math.atan2(p[1]-q[1],p[0]-q[0]);phase+=sign*0.085*K;
+  const out=Math.hypot(p[0]-CX,p[1]-CY)/R,want=Math.atan2(CY-p[1],CX-p[0]);let turn=(Math.sin(phase)*0.17+Math.sin(phase*0.13)*0.02)*K;
+  if(out>0.6){const dd=Math.atan2(Math.sin(want-a),Math.cos(want-a));turn+=Math.sign(dd)*Math.min(0.4,(out-0.6)*1.2)*K*2}
+  a+=turn;let x=p[0]+Math.cos(a)*SEG,y=p[1]+Math.sin(a)*SEG;const d=Math.hypot(x-CX,y-CY),lim=R-10;
+  if(d>lim){x=CX+(x-CX)*lim/d;y=CY+(y-CY)*lim/d}return [x,y]}
+function forward(){pts.unshift(lead(pts[0],pts[4],1));pts.pop()}
+function backward(){pts.push(lead(pts[N+1],pts[N-3],-1));pts.shift()}
+function at(u){const f=Math.max(0,Math.min(N+0.999,1-carry/SEG+u*(N-1))),i=Math.floor(f),k=f-i,a=pts[i],b=pts[i+1];   // u: 0 his head, 1 his tail
+  const x=a[0]+(b[0]-a[0])*k,y=a[1]+(b[1]-a[1])*k,dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1;return [x,y,-dy/l,dx/l]}
+function width(u){return 0.6+15*Math.sin(Math.PI*Math.min(1,Math.max(0,0.03+u*0.95)))**0.55}   // widest in the middle, narrow at both ends
+const PAINT=[["rgba(140,160,220,.28)",1.5],["rgba(255,171,0,.4)",1.5],["rgba(105,240,174,.4)",1.5],["#00e5ff",3.2],["#ffab00",3.2],["#69f0ae",3.2],["#ff4081",3.6]];
+const HALO=["rgba(0,229,255,.16)","rgba(255,171,0,.18)","rgba(105,240,174,.18)","rgba(255,64,129,.2)"];
+function frame(now){const dt=Math.min(0.05,Math.max(0,(now-last)/1000));last=now;
+  let v=16;                                                   // idle crawl, drawn only
+  if(replay){const t=(now-replay.t0)/replay.len;if(t>=1){replay=null}else{const b=replay.bins[Math.max(0,Math.min(replay.bins.length-1,Math.floor(t*replay.bins.length)))];
+      v=(b.on_hz-b.back_hz)*0.9;glow=new Set(b.who)}}
+  if(!replay&&glow&&!busy)glow=null;
+  vel+=(v-vel)*Math.min(1,dt*7);                              // he eases into a change of speed
+  carry+=vel*dt;while(carry>=SEG){forward();carry-=SEG}while(carry<=-SEG){backward();carry+=SEG}
+  g.setTransform(S,0,0,S,0,0);g.clearRect(0,0,W,H);
+  g.beginPath();g.arc(CX,CY,R+14,0,7);g.fillStyle="#070a18";g.fill();g.lineWidth=2;g.strokeStyle="rgba(0,229,255,.28)";g.stroke();
+  g.beginPath();g.arc(CX,CY,R+6,0,7);g.strokeStyle="rgba(124,77,255,.18)";g.lineWidth=1;g.stroke();
+  const M=48,left=[],right=[];                               // his outline: one smooth shape
+  for(let i=0;i<=M;i++){const u=i/M,q=at(u),w=width(u);left.push([q[0]+q[2]*w,q[1]+q[3]*w]);right.push([q[0]-q[2]*w,q[1]-q[3]*w])}
+  const edge=left.concat(right.reverse());g.beginPath();
+  for(let i=0;i<=edge.length;i++){const a=edge[i%edge.length],b=edge[(i+1)%edge.length],mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;
+    if(i===0)g.moveTo(mx,my);else g.quadraticCurveTo(a[0],a[1],mx,my)}
+  g.closePath();g.fillStyle="rgba(120,150,230,.2)";g.fill();g.lineWidth=1;g.strokeStyle="rgba(150,180,255,.38)";g.stroke();
+  if(ring){const t=(now-ring.t0)/700;if(t<1){const p=at(ring.u);g.beginPath();g.arc(p[0],p[1],8+t*34,0,7);g.strokeStyle="rgba(255,64,129,"+(1-t)+")";g.lineWidth=2;g.stroke()}else ring=null}
+  if(RIG){const back=RIG.backSet,on=RIG.onSet,lots=PAINT.map(()=>[]);     // every dot of one colour in one stroke of the brush; no blur
+    for(let i=0;i<RIG.places.length;i++){const p=RIG.places[i];if(!p)continue;
+      const u=0.03+p[0]*0.94,q=at(u),w=width(u)*0.72,lit=glow&&glow.has(i),hit=replay&&poked.has(i),kind=back.has(i)?1:on.has(i)?2:0;
+      lots[hit?6:lit?3+kind:kind].push(q[0]+q[2]*p[1]*w,q[1]+q[3]*p[1]*w)}
+    for(let k=3;k<7;k++){const xy=lots[k];if(!xy.length)continue;g.beginPath();for(let i=0;i<xy.length;i+=2){g.moveTo(xy[i]+8,xy[i+1]);g.arc(xy[i],xy[i+1],8,0,7)}g.fillStyle=HALO[k-3];g.fill()}
+    for(let k=0;k<7;k++){const xy=lots[k],r=PAINT[k][1];if(!xy.length)continue;g.beginPath();for(let i=0;i<xy.length;i+=2){g.moveTo(xy[i]+r,xy[i+1]);g.arc(xy[i],xy[i+1],r,0,7)}g.fillStyle=PAINT[k][0];g.fill()}}
+  const hd=at(0);g.beginPath();g.arc(hd[0],hd[1],2.2,0,7);g.fillStyle="rgba(255,255,255,.7)";g.fill();
+  requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+cv.addEventListener("pointerdown",e=>{const b=cv.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width,y=(e.clientY-b.top)*H/b.height;
+  let best=1e9,u=0;for(let i=0;i<=60;i++){const q=at(i/60),d=Math.hypot(q[0]-x,q[1]-y);if(d<best){best=d;u=i/60}}
+  if(best>54)return;const k=u<0.14?0:u<0.5?1:2;go(TOUCH[k][1],TOUCH[k][0],u)});
+function el(tag,text,cls){const d=document.createElement(tag);if(text!==undefined)d.textContent=text;if(cls)d.className=cls;return d}
+OTHER.forEach(([name,poke])=>{const b=el("button",name,"ch");b.onclick=()=>go(poke,name.toLowerCase(),null);$("pokes").appendChild(b);$("pokes").append(" ")});
+function bar(hz,c){const b=el("span","","bar");b.style.width=Math.min(150,hz)+"px";b.style.background=c;return b}
+async function go(poke,name,u){if(busy||!RIG||!awake)return;busy=true;
+  if(API&&performance.now()-heard>STALE_MS){awake=false;$("says").textContent="He had gone back to sleep. Waking him: about "+WAKE_S+" seconds.";await wake();if(!awake){busy=false;return}}      // he has gone back to sleep: wake him first, and say so
+  document.querySelectorAll("#pokes button").forEach(b=>b.disabled=true);
+  if(u!==null)ring={u,t0:performance.now()};
+  const how=poke?name:"nothing: just listened";
+  $("says").textContent="…";$("plain").textContent="";
+  try{$("s1").textContent=poke?how+"\n"+RIG.pokes[poke].map(i=>RIG.names[i]).join(" ")+" fired at "+RIG.poke_hz[poke]+" spikes a second each":"nothing fired by software";
+    const res=await fetch(API+"say",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({poke,who:WHO})});
+    if(res.status===503){const b=await res.json().catch(()=>({}));$("says").textContent=b.error||"The worm is busy. Try again in a moment.";throw null}
+    if(!res.ok&&res.status!==500&&res.status!==400)throw new Error("the server answered "+res.status);
+    const r=await res.json();if(r.error)throw new Error(r.error);const s=r.worm;heard=performance.now();
+
+    poked=new Set(poke?RIG.pokes[poke]:[]);if(s.bins.length)replay={bins:s.bins,t0:performance.now(),len:4200};
+    $("s2").textContent=s.fired+" of "+RIG.names.length+" neurons fired"+(s.loud.length?"\nloudest: "+s.loud.map(x=>x[0]).join(" "):"");
+    const s3=$("s3");s3.textContent="";s3.append("A type (back) "+s.back_hz.toFixed(1).padStart(6)+" Hz");s3.appendChild(bar(s.back_hz,"#ffab00"));
+    s3.append("\nB type (on)   "+s.on_hz.toFixed(1).padStart(6)+" Hz");s3.appendChild(bar(s.on_hz,"#69f0ae"));
+    const lean=(s.lean>0?"+":"")+s.lean.toFixed(2);
+    s3.append("\nback:  ("+s.back_hz.toFixed(1)+" − "+s.on_hz.toFixed(1)+") / "+RIG.full_hz+" = "+lean);
+    s3.append("\nbehind his nose   "+s.inside_hz.toFixed(1).padStart(6)+" Hz");s3.appendChild(bar(s.inside_hz,"#00e5ff"));
+    s3.append("\nfood:  "+s.inside_hz.toFixed(1)+" / "+RIG.full_hz+" = "+s.food.toFixed(2));
+    s3.append("\nbehind his touch  "+s.touch_hz.toFixed(1).padStart(6)+" Hz");s3.appendChild(bar(s.touch_hz,"#ff4081"));
+    s3.append("\ntouch: "+s.touch_hz.toFixed(1)+" / "+RIG.full_hz+", at most 1 = "+s.touch.toFixed(2));
+    $("s4").textContent=!s.pushed?"all three numbers are 0: nothing is added":"added at layer "+RIG.layer+":\n(back × "+lean+" + food × "+s.food.toFixed(2)+" + touch × "+s.touch.toFixed(2)+" × "+RIG.touch_gain+") × "+RIG.strength+" × "+RIG.size+"\n(the last is how large the model's own activity is there)";
+    $("s5").textContent="with the worm:    "+r.reply+"\nwithout the worm: "+(!s.pushed?"the same; nothing was added":r.plain);
+    $("says").textContent=r.reply;$("plain").textContent=!s.pushed?"He handed over nothing, so this is the language model alone.":"Without the worm: "+r.plain;
+    const tr=el("tr");[how,r.reply,!s.pushed?"(same)":r.plain].forEach(x=>tr.appendChild(el("td",x)));
+    [lean,s.food.toFixed(2),s.touch.toFixed(2)].forEach(x=>tr.appendChild(el("td",x,"num")));$("log").prepend(tr);
+  }catch(err){if(err)$("says").textContent="Something went wrong: "+err.message}
+  busy=false;document.querySelectorAll("#pokes button").forEach(b=>b.disabled=false)}
+fetch(API?"worm_rig.json":"rig").then(r=>r.json()).then(r=>{RIG=r;r.backSet=new Set(r.back);r.onSet=new Set(r.on);
+  $("nn").textContent=r.names.length;$("full").textContent=r.full_hz;$("model").textContent=r.model.split("/").pop();$("nl").textContent=r.layers;
+  $("layer").textContent=r.layer;$("tc").textContent=r.touch.slice(0,4).map(x=>x[0]).join(", ");$("fr").textContent=r.frames[0];$("pairs").textContent=r.pairs;
+  for(let i=0;i<r.layers;i++){const b=document.createElement("i");if(i===r.layer)b.className="hit";$("layers").appendChild(b)}
+  $("hidden").textContent="What the model is shown, every time (plus its own last few lines).\nTold: "+r.role+"\nAsked: "+r.ask;$("hidden").style.whiteSpace="pre-wrap";
+  $("s2").textContent="waiting";$("s3").textContent="waiting";$("s4").textContent="waiting";$("s5").textContent="waiting"})
+  .catch(err=>{$("says").textContent="The worm is not answering: "+err.message});
+// A hosted worm sleeps until someone is here. A person moving wakes it; a page load alone (a crawler, a link preview) makes no call.
+const SIGNS=["pointermove","pointerdown","keydown","touchstart"];
+function wake(){if(awake)return Promise.resolve();if(waking)return waking;const t0=performance.now();
+  const lock=on=>document.querySelectorAll("#pokes button").forEach(b=>b.disabled=on);lock(true);
+  const tell=()=>{const s=Math.round((performance.now()-t0)/1000);$("wakestate").textContent="Waking the worm: "+s+" seconds so far, of about "+WAKE_S+"."};
+  tell();const tick=setInterval(tell,1000);
+  waking=new Promise(done=>{const ask=()=>fetch(API+"wake").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+    .then(()=>{awake=true;heard=performance.now();$("wakestate").textContent="He is awake. Touch him, or give him something to sense.";lock(false);done()})
+    .catch(()=>{if(performance.now()-t0<180000)setTimeout(ask,3000);
+      else{$("wakestate").textContent="The worm did not wake. Move again to try once more.";done()}});
+    ask()}).then(()=>{clearInterval(tick);waking=null});
+  return waking}
+if(API){$("waking").hidden=false;$("wakes").textContent=WAKE_S;document.querySelectorAll("#pokes button").forEach(b=>b.disabled=true);
+  SIGNS.forEach(sign=>addEventListener(sign,()=>{if(!awake)wake()},{passive:true}))}
+</script>
+</body>
+</html>

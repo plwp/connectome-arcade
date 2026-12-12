@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connectome Arcade: demos</title>
+<style>
+  body{margin:0;padding:32px 18px 56px;background:#05060f;color:#dfe6ff;font-family:system-ui,sans-serif;line-height:1.55}
+  main{max-width:720px;margin:0 auto}
+  h1{font-size:1.6rem;margin:0 0 8px}
+  h2{font-size:1.05rem;margin:28px 0 8px;color:#8f9ac0;font-weight:600}
+  p{margin:0 0 14px;color:#8f9ac0;max-width:64ch}
+  ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  li{background:#0b0f22;border:1px solid #232b4d;border-radius:12px;padding:12px 14px}
+  a{color:#00e5ff;font-weight:600;text-decoration:none}
+  a:hover{text-decoration:underline}
+  span{display:block;color:#8f9ac0;font-size:.92rem;margin-top:3px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:#10162f;border:1px solid #232b4d;border-radius:5px;padding:1px 5px}
+</style>
+</head>
+<body>
+<main>
+<h1>Connectome Arcade: demos</h1>
+<p>Recordings of simulations, and one that runs live in the page. No living neurons anywhere. Serve this repository with <code>python3 -m http.server 8000</code> from its top folder so the links below resolve.</p>
+
+<h2>Pong</h2>
+<ul>
+  <li><a href="../dives/2026-dishbrain-pong/viewer/index.html">Pong replays</a><span>Scored sessions of the simulated culture and the worm, the game beside the neurons. The last session lets the worm loose on the page (run tools/fetch_data.py --worm once for that).</span></li>
+  <li><a href="../dives/2026-dishbrain-pong/play/index.html">Play Pong against the worm</a><span>The 299-neuron worm model computed in your browser, moving the left paddle.</span></li>
+</ul>
+
+<h2>Doom</h2>
+<ul>
+  <li><a href="../dives/2026-fly-connectome-doom/viewer/index.html">Doom replays</a><span>The fly model dodging fireballs, with its sides scrambled, and the software reflex, tic by tic.</span></li>
+  <li><a href="../dives/2026-fly-connectome-doom/eye/index.html">The fly's eye</a><span>A moving bar and a looming disc shown to the model's eye columns.</span></li>
+  <li><a href="../dives/2026-fly-connectome-doom/eye/doom.html">Doom shown to the fly's eyes</a><span>Recorded game footage cast onto both eyes.</span></li>
+  <li><a href="../dives/2026-fly-connectome-doom/eye/play.html">Doom played through the fly's eyes</a><span>One game of fifty, the one it survived longest.</span></li>
+  <li><a href="../dives/2026-fly-connectome-doom/eye/dream.html">The dream</a><span>The eyes shown nothing; the neurons that run back into them fired by software.</span></li>
+</ul>
+
+<h2>The talking worm</h2>
+<ul>
+  <li><span>This one needs a small server and a language model, so it is not a link. See <code>docs/DEMOS.md</code>.</span></li>
+</ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,1436 @@
+{
+ "worm_sim": [
+  {
+   "worm_sim": true,
+   "seed": 0,
+   "part": "worm_sim",
+   "seconds": 30.0,
+   "forward_bl_s": 0.21572738017039894,
+   "net_bl_s": 0.21480768138033993,
+   "bend_rms": 0.1082780453154522,
+   "spikes_per_s": 0.0,
+   "freq_hz": 0.6333333333333333,
+   "peak_share": 0.760053635751014,
+   "wavelength_bl": 1.0969201472385763,
+   "travelling": 0.8354027146416937,
+   "phase_span": 5.391081735849415,
+   "extent": 0.9393939393939394,
+   "travels": "head_to_tail",
+   "crawls": true,
+   "reversing_share": 0.0
+  },
+  {
+   "worm_sim": true,
+   "seed": 1,
+   "part": "worm_sim",
+   "seconds": 30.0,
+   "forward_bl_s": 0.20025754868593093,
+   "net_bl_s": 0.19036679587411146,
+   "bend_rms": 0.10406102210285623,
+   "spikes_per_s": 0.0,
+   "freq_hz": 0.6333333333333333,
+   "peak_share": 0.7210215191788191,
+   "wavelength_bl": 1.13524184550015,
+   "travelling": 0.8391924936338839,
+   "phase_span": 5.209098127331457,
+   "extent": 0.9393939393939394,
+   "travels": "head_to_tail",
+   "crawls": true,
+   "reversing_share": 0.0
+  },
+  {
+   "worm_sim": true,
+   "seed": 2,
+   "part": "worm_sim",
+   "seconds": 30.0,
+   "forward_bl_s": 0.09020325362604477,
+   "net_bl_s": 0.09548176455103548,
+   "bend_rms": 0.12353047106175867,
+   "spikes_per_s": 0.0,
+   "freq_hz": 0.6333333333333333,
+   "peak_share": 0.4656605121871775,
+   "wavelength_bl": 1.983305948715208,
+   "travelling": 0.35248933823663264,
+   "phase_span": 2.9816812556297627,
+   "extent": 0.9090909090909091,
+   "travels": "standing",
+   "crawls": false,
+   "reversing_share": 0.1738888888888889
+  },
+  {
+   "worm_sim": true,
+   "seed": 3,
+   "part": "worm_sim",
+   "seconds": 30.0,
+   "forward_bl_s": 0.21803381994525559,
+   "net_bl_s": 0.2152684193959345,
+   "bend_rms": 0.10936080395678219,
+   "spikes_per_s": 0.0,
+   "freq_hz": 0.6333333333333333,
+   "peak_share": 0.7201871968705615,
+   "wavelength_bl": 1.1378875921502678,
+   "travelling": 0.8130277274767774,
+   "phase_span": 5.196986250889886,
+   "extent": 0.9393939393939394,
+   "travels": "head_to_tail",
+   "crawls": true,
+   "reversing_share": 0.0
+  },
+  {
+   "worm_sim": true,
+   "seed": 4,
+   "part": "worm_sim",
+   "seconds": 30.0,
+   "forward_bl_s": 0.11500091938281563,
+   "net_bl_s": 0.08000671705300849,
+   "bend_rms": 0.11493032903063027,
+   "spikes_per_s": 0.0,
+   "freq_hz": 0.6,
+   "peak_share": 0.4552476766432994,
+   "wavelength_bl": 1.780237639425571,
+   "travelling": 0.5642905527042994,
+   "phase_span": 3.3217959448218815,
+   "extent": 0.8484848484848485,
+   "travels": "head_to_tail",
+   "crawls": true,
+   "reversing_share": 0.11666666666666667
+  }
+ ],
+ "b": {
+  "worm.straight.stim.s201": {
+   "real": {
+    "forward_bl_s": -9.343194484365708e-05,
+    "freq_hz": 0.056066945606694556,
+    "travels": "standing",
+    "wavelength_bl": 4.491221941860663,
+    "travelling": 0.11568777805395491,
+    "crawls": false,
+    "windows": 39,
+    "windows_crawling": 0,
+    "windows_head_to_tail": 0,
+    "window_forward_max": 0.004492777563617118,
+    "spikes_per_s": 1526.4510460251047,
+    "bend_rms": 0.07327035102205232
+   },
+   "relabeled_crawl": 0,
+   "relabeled": 49,
+   "relabeled_windows_crawling": 0,
+   "relabeled_windows": 1911,
+   "relabeled_forward_p95": 0.0009144060870141821
+  },
+  "worm.headsensors.stim.s9700": {
+   "real": {
+    "forward_bl_s": -0.00023852360181893147,
+    "freq_hz": 0.06359832635983263,
+    "travels": "standing",
+    "wavelength_bl": 8.947909148729845,
+    "travelling": 0.1164723460986008,
+    "crawls": false,
+    "windows": 39,
+    "windows_crawling": 0,
+    "windows_head_to_tail": 0,
+    "window_forward_max": 0.004589089097550864,
+    "spikes_per_s": 2285.7673640167363,
+    "bend_rms": 0.06284402413585215
+   },
+   "relabeled_crawl": 0,
+   "relabeled": 49,
+   "relabeled_windows_crawling": 0,
+   "relabeled_windows": 1911,
+   "relabeled_forward_p95": 0.0005129663540133523
+  },
+  "worm.headsensors.frozen.s9700": {
+   "real": {
+    "forward_bl_s": 0.00018465806150654818,
+    "freq_hz": 0.1606694560669456,
+    "travels": "local",
+    "wavelength_bl": 2.6167505258347505,
+    "travelling": 0.21261980805510794,
+    "crawls": false,
+    "windows": 39,
+    "windows_crawling": 0,
+    "windows_head_to_tail": 2,
+    "window_forward_max": 0.004804630737196168,
+    "spikes_per_s": 4489.083682008368,
+    "bend_rms": 0.021677506346475868
+   },
+   "relabeled_crawl": 0,
+   "relabeled": 49,
+   "relabeled_windows_crawling": 0,
+   "relabeled_windows": 1911,
+   "relabeled_forward_p95": 0.0004228324517344954
+  }
+ },
+ "arms": {
+  "a": {
+   "real_forward": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "real_forward_median": 0.0,
+   "real_crawls": 0,
+   "real_travels": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none"
+   ],
+   "real_freq": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "real_wavelength": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "real_spikes_per_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "real_bend_rms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shuffled_forward_median": 0.0,
+   "shuffled_forward_p95": 0.0,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 1.0,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": []
+  },
+  "c_avb_10": {
+   "real_forward": [
+    0.00508227086662765,
+    0.005450020496646881,
+    0.004401585336227993,
+    0.004816630133777573,
+    0.005474886121124202
+   ],
+   "real_forward_median": 0.00508227086662765,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667
+   ],
+   "real_wavelength": [
+    4.977164350987411,
+    6.009498041543225,
+    15.387703136412705,
+    32.57089066021875,
+    11.126874417282929
+   ],
+   "real_spikes_per_s": [
+    4328.633333333333,
+    4400.333333333333,
+    4392.7,
+    3439.1,
+    4400.233333333334
+   ],
+   "real_bend_rms": [
+    0.029809886047638675,
+    0.027115844706414993,
+    0.023493263266893463,
+    0.055088500433369936,
+    0.02673137218691612
+   ],
+   "shuffled_forward_median": 0.0,
+   "shuffled_forward_p95": 5.84116186676916e-07,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.0,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.005053879350673516,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.00508227086662765,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.002676716671216306,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "c_head_10": {
+   "real_forward": [
+    0.0029859057005749497,
+    0.00285319725277773,
+    0.0034716905931750424,
+    0.0036327662047199154,
+    0.002699633316376546
+   ],
+   "real_forward_median": 0.0029859057005749497,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "local",
+    "local",
+    "head_to_tail",
+    "local"
+   ],
+   "real_freq": [
+    0.13333333333333333,
+    0.7333333333333333,
+    0.13333333333333333,
+    0.16666666666666666,
+    0.1
+   ],
+   "real_wavelength": [
+    0.8943291517890868,
+    1.994949040562775,
+    3.0088434943425013,
+    0.6633263581499124,
+    1.7482237656403745
+   ],
+   "real_spikes_per_s": [
+    81.0,
+    77.23333333333333,
+    77.86666666666666,
+    77.03333333333333,
+    81.53333333333333
+   ],
+   "real_bend_rms": [
+    0.011905154085108454,
+    0.010757491660921647,
+    0.011709830955393866,
+    0.012266602815248908,
+    0.011723291863964116
+   ],
+   "shuffled_forward_median": 0.0029197320628107093,
+   "shuffled_forward_p95": 0.003601103431260643,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.3673469387755102,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.0029896462339909545,
+     "travels": "standing",
+     "freq_hz": 0.13333333333333333,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.0029859057005749497,
+     "travels": "standing",
+     "freq_hz": 0.13333333333333333,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.001206907860863757,
+     "travels": "local",
+     "freq_hz": 0.13333333333333333,
+     "crawls": false
+    }
+   ]
+  },
+  "d_stretch_10": {
+   "real_forward": [
+    0.00500934666762795,
+    0.002111976240087331,
+    0.003823199472893337,
+    0.0010269684216026608,
+    -0.00043005519466620724
+   ],
+   "real_forward_median": 0.002111976240087331,
+   "real_crawls": 0,
+   "real_travels": [
+    "local",
+    "local",
+    "local",
+    "local",
+    "local"
+   ],
+   "real_freq": [
+    0.43333333333333335,
+    0.43333333333333335,
+    0.43333333333333335,
+    0.4666666666666667,
+    0.43333333333333335
+   ],
+   "real_wavelength": [
+    1.3062416214699186,
+    0.8720930284627935,
+    0.8812097341198365,
+    1.4692707008516337,
+    1.4506005178246462
+   ],
+   "real_spikes_per_s": [
+    4567.233333333334,
+    3991.9666666666667,
+    3776.4333333333334,
+    4269.266666666666,
+    4558.8
+   ],
+   "real_bend_rms": [
+    0.0632166612377654,
+    0.06775714471259547,
+    0.06634064326709771,
+    0.07268191265060761,
+    0.0717473274830622
+   ],
+   "shuffled_forward_median": 0.0,
+   "shuffled_forward_p95": 8.0387883462407e-07,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.04081632653061224,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.004413665440694454,
+     "travels": "local",
+     "freq_hz": 0.43333333333333335,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.00500934666762795,
+     "travels": "local",
+     "freq_hz": 0.43333333333333335,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.000855498476180642,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "d_stretch_head_10": {
+   "real_forward": [
+    0.020617960327932196,
+    0.021080511912910386,
+    0.017332564068328227,
+    0.018871628854879346,
+    0.018723263452958914
+   ],
+   "real_forward_median": 0.018871628854879346,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666
+   ],
+   "real_wavelength": [
+    0.5665046324288328,
+    0.6520124490331818,
+    0.5608471583605541,
+    0.621161043461711,
+    0.5239439909833985
+   ],
+   "real_spikes_per_s": [
+    5240.866666666667,
+    5195.4,
+    5266.033333333334,
+    5235.2,
+    5205.866666666667
+   ],
+   "real_bend_rms": [
+    0.08426874360148516,
+    0.08135871766340447,
+    0.08121158541598546,
+    0.08368929081209149,
+    0.08354461103899176
+   ],
+   "shuffled_forward_median": 0.008531096062081578,
+   "shuffled_forward_p95": 0.0673947870016042,
+   "shuffled_crawls": 4,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.2857142857142857,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.013779614596263486,
+     "travels": "standing",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.020617960327932196,
+     "travels": "standing",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.008383094514143041,
+     "travels": "local",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    }
+   ]
+  },
+  "c_avb_30": {
+   "real_forward": [
+    0.0036597198820920718,
+    0.003745489542823219,
+    0.0036925411730927447,
+    0.004244553970100454,
+    0.0036257147643410062
+   ],
+   "real_forward_median": 0.0036925411730927447,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667
+   ],
+   "real_wavelength": [
+    133.46289559760058,
+    14.938255121255224,
+    113.9085406864417,
+    37.03290494313637,
+    45.94608292772902
+   ],
+   "real_spikes_per_s": [
+    4458.833333333333,
+    4454.066666666667,
+    4463.2,
+    4463.5,
+    4453.566666666667
+   ],
+   "real_bend_rms": [
+    0.021598411085929622,
+    0.022236927779255507,
+    0.021545456298402963,
+    0.023126157480382246,
+    0.02147888299441362
+   ],
+   "shuffled_forward_median": 0.0,
+   "shuffled_forward_p95": 0.0006126047241673667,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.0,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.004179511169065655,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.0036597198820920718,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.0021844871135732937,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "c_head_30": {
+   "real_forward": [
+    0.0021250519108554516,
+    0.0017974187163795688,
+    0.0022934590845790433,
+    0.0018019389228766008,
+    0.002035831858536004
+   ],
+   "real_forward_median": 0.002035831858536004,
+   "real_crawls": 0,
+   "real_travels": [
+    "local",
+    "local",
+    "local",
+    "standing",
+    "head_to_tail"
+   ],
+   "real_freq": [
+    0.13333333333333333,
+    0.06666666666666667,
+    0.1,
+    0.1,
+    0.06666666666666667
+   ],
+   "real_wavelength": [
+    1.7261975336645963,
+    25.446299074233284,
+    3.9896694229986474,
+    4.336568471588536,
+    2.4735221898416277
+   ],
+   "real_spikes_per_s": [
+    260.1333333333333,
+    249.86666666666667,
+    256.8333333333333,
+    250.93333333333334,
+    261.1666666666667
+   ],
+   "real_bend_rms": [
+    0.007434067128724747,
+    0.006868328505790268,
+    0.007643364069599912,
+    0.007334351855725265,
+    0.0075120891850003375
+   ],
+   "shuffled_forward_median": 0.0016815090504469095,
+   "shuffled_forward_p95": 0.002196947873322353,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.16326530612244897,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.002360270448713242,
+     "travels": "local",
+     "freq_hz": 0.13333333333333333,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.0021250519108554516,
+     "travels": "local",
+     "freq_hz": 0.13333333333333333,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.0014443894709071897,
+     "travels": "local",
+     "freq_hz": 0.13333333333333333,
+     "crawls": false
+    }
+   ]
+  },
+  "d_stretch_30": {
+   "real_forward": [
+    0.0033561364839106325,
+    0.004304405494224321,
+    0.002765715327289982,
+    0.0009910844382569736,
+    0.0033441479063734377
+   ],
+   "real_forward_median": 0.0033441479063734377,
+   "real_crawls": 0,
+   "real_travels": [
+    "local",
+    "tail_to_head",
+    "local",
+    "local",
+    "local"
+   ],
+   "real_freq": [
+    0.4666666666666667,
+    0.4666666666666667,
+    0.4666666666666667,
+    0.4666666666666667,
+    0.4666666666666667
+   ],
+   "real_wavelength": [
+    1.2111180575639215,
+    1.795185772708908,
+    1.0518653991174896,
+    1.6831701815342677,
+    2.3843118305403737
+   ],
+   "real_spikes_per_s": [
+    4573.066666666667,
+    4589.333333333333,
+    4578.1,
+    4715.633333333333,
+    4688.1
+   ],
+   "real_bend_rms": [
+    0.058811743569903645,
+    0.051963817109397945,
+    0.05522742619083495,
+    0.06963399748899803,
+    0.062276111198529965
+   ],
+   "shuffled_forward_median": 0.0,
+   "shuffled_forward_p95": 0.009035422980713899,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.16326530612244897,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": -0.0064589978337116095,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.0033561364839106325,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": -0.0002653256704248956,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "d_stretch_head_30": {
+   "real_forward": [
+    0.02055240628769159,
+    0.020175459897351013,
+    0.01683297414357429,
+    0.018321305923972124,
+    0.0177676015267259
+   ],
+   "real_forward_median": 0.018321305923972124,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666
+   ],
+   "real_wavelength": [
+    0.562055408396496,
+    0.6270223029802949,
+    0.6300015835769512,
+    0.5642774464828398,
+    0.5324277484532556
+   ],
+   "real_spikes_per_s": [
+    5272.4,
+    5257.933333333333,
+    5320.266666666666,
+    5265.333333333333,
+    5236.433333333333
+   ],
+   "real_bend_rms": [
+    0.08220745513059739,
+    0.08097106437656602,
+    0.08378306335812913,
+    0.08229241974501567,
+    0.08103434192739417
+   ],
+   "shuffled_forward_median": 0.008105325485636082,
+   "shuffled_forward_p95": 0.07009766640169572,
+   "shuffled_crawls": 5,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.2857142857142857,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.015397566829905413,
+     "travels": "standing",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.02055240628769159,
+     "travels": "standing",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.012621062703894034,
+     "travels": "local",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    }
+   ]
+  },
+  "c_avb_100": {
+   "real_forward": [
+    0.003672707352207522,
+    0.0037284521829768795,
+    0.0037569337336746844,
+    0.003504274842557003,
+    0.0034101570634016355
+   ],
+   "real_forward_median": 0.003672707352207522,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667
+   ],
+   "real_wavelength": [
+    3305.066946345232,
+    14.319404180467279,
+    42.75401468633048,
+    27.732562622824446,
+    135.825438835566
+   ],
+   "real_spikes_per_s": [
+    4704.6,
+    4709.966666666666,
+    4713.966666666666,
+    4700.8,
+    4703.466666666666
+   ],
+   "real_bend_rms": [
+    0.022505842522566738,
+    0.022754787216043307,
+    0.02216806314947577,
+    0.02262757882141181,
+    0.021866553942785746
+   ],
+   "shuffled_forward_median": -0.000227770789646271,
+   "shuffled_forward_p95": 0.0018059619989974638,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.0,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.004228371222858253,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.003672707352207522,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.002304346806974616,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "c_head_100": {
+   "real_forward": [
+    0.0014897135566893987,
+    0.0015152260672251603,
+    0.0015195143237606602,
+    0.0014386278812638016,
+    0.001495356071300711
+   ],
+   "real_forward_median": 0.001495356071300711,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667
+   ],
+   "real_wavelength": [
+    17.773244227071928,
+    11.054108453684133,
+    8.36135012565174,
+    14.661324321984127,
+    4.494300470672762
+   ],
+   "real_spikes_per_s": [
+    916.4333333333333,
+    909.5333333333333,
+    908.0666666666667,
+    915.7,
+    909.5333333333333
+   ],
+   "real_bend_rms": [
+    0.003422209962994336,
+    0.0033291188245685565,
+    0.003476837472081132,
+    0.003260665328394964,
+    0.0033200369950403853
+   ],
+   "shuffled_forward_median": 0.0003061660012203409,
+   "shuffled_forward_p95": 0.0019870952865418566,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.08163265306122448,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.0017812885539636946,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.0014897135566893987,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.0014902090418254343,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "d_stretch_100": {
+   "real_forward": [
+    0.003077452177189132,
+    0.004554544121909966,
+    0.0030083681582155825,
+    0.003471132450517629,
+    0.00385078766473602
+   ],
+   "real_forward_median": 0.003471132450517629,
+   "real_crawls": 0,
+   "real_travels": [
+    "local",
+    "local",
+    "local",
+    "local",
+    "standing"
+   ],
+   "real_freq": [
+    0.4666666666666667,
+    0.43333333333333335,
+    0.4666666666666667,
+    0.4666666666666667,
+    0.4666666666666667
+   ],
+   "real_wavelength": [
+    1.9496087014121557,
+    1.5162866952820702,
+    1.4315631108902955,
+    0.9436247287352416,
+    0.8391931959077512
+   ],
+   "real_spikes_per_s": [
+    4773.033333333334,
+    4801.066666666667,
+    4815.366666666667,
+    4810.8,
+    4767.366666666667
+   ],
+   "real_bend_rms": [
+    0.05782157651260723,
+    0.06132250768423463,
+    0.05406439612764884,
+    0.06277160552472977,
+    0.0515160364263186
+   ],
+   "shuffled_forward_median": -0.0006156267707417788,
+   "shuffled_forward_p95": 0.006517470570529159,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.08163265306122448,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.0016240131354362734,
+     "travels": "local",
+     "freq_hz": 0.43333333333333335,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.003077452177189132,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": -0.004533004922310436,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "d_stretch_head_100": {
+   "real_forward": [
+    0.021438944385936517,
+    0.01996117070477406,
+    0.020492186421197402,
+    0.019666078900091408,
+    0.020034530482708614
+   ],
+   "real_forward_median": 0.020034530482708614,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666
+   ],
+   "real_wavelength": [
+    0.6252131601574274,
+    0.6029970679477151,
+    0.5698872097694739,
+    0.6135012223121803,
+    0.6702518222878241
+   ],
+   "real_spikes_per_s": [
+    5435.3,
+    5412.233333333334,
+    5376.7,
+    5407.333333333333,
+    5438.633333333333
+   ],
+   "real_bend_rms": [
+    0.07998783451440196,
+    0.08207828545961442,
+    0.08104191023910882,
+    0.07986548272194059,
+    0.0829627932461455
+   ],
+   "shuffled_forward_median": 0.007567971351896694,
+   "shuffled_forward_p95": 0.07074011559942475,
+   "shuffled_crawls": 4,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.22448979591836735,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.012981827807785251,
+     "travels": "local",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.021438944385936517,
+     "travels": "standing",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.012330374019689307,
+     "travels": "local",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    }
+   ]
+  },
+  "c_avb_300": {
+   "real_forward": [
+    0.003651178992803754,
+    0.0035418663014838026,
+    0.003472092426786499,
+    0.00361807013475515,
+    0.0035117310817421353
+   ],
+   "real_forward_median": 0.0035418663014838026,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667
+   ],
+   "real_wavelength": [
+    10.197356432151677,
+    71.93441244560822,
+    49.58911675854419,
+    345.7342777816266,
+    595.4633635101897
+   ],
+   "real_spikes_per_s": [
+    5356.3,
+    5351.0,
+    5368.1,
+    5365.9,
+    5358.833333333333
+   ],
+   "real_bend_rms": [
+    0.021263698231747945,
+    0.021298397656743722,
+    0.021404093013144266,
+    0.020799122322703208,
+    0.021393862084827502
+   ],
+   "shuffled_forward_median": 0.00020215786848318135,
+   "shuffled_forward_p95": 0.0014449296642801213,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.0,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.004577181638560618,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.003651178992803754,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.0019679831593773737,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "c_head_300": {
+   "real_forward": [
+    0.0004731434008781471,
+    0.0005003732350818952,
+    0.0004975569625588744,
+    0.0004833084792846799,
+    0.000510420459992677
+   ],
+   "real_forward_median": 0.0004975569625588744,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667
+   ],
+   "real_wavelength": [
+    5.091465067268746,
+    4.31466522885393,
+    4.1347030513868965,
+    4.359679234119232,
+    14.21845109866263
+   ],
+   "real_spikes_per_s": [
+    1891.3666666666666,
+    1886.7,
+    1890.1333333333334,
+    1892.1,
+    1887.0
+   ],
+   "real_bend_rms": [
+    0.0018068093548159875,
+    0.0017994585857876672,
+    0.0017408367390609985,
+    0.0017113417611536793,
+    0.001779418138463442
+   ],
+   "shuffled_forward_median": 8.348411921358856e-06,
+   "shuffled_forward_p95": 0.0018674331992907646,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.24489795918367346,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.0005800070059944133,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.0004731434008781471,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.0011377745797763073,
+     "travels": "standing",
+     "freq_hz": 0.06666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "d_stretch_300": {
+   "real_forward": [
+    0.004703683024418311,
+    0.006463204445044382,
+    0.004175547852527424,
+    0.005150647869049471,
+    0.004790516049278163
+   ],
+   "real_forward_median": 0.004790516049278163,
+   "real_crawls": 0,
+   "real_travels": [
+    "local",
+    "local",
+    "local",
+    "local",
+    "local"
+   ],
+   "real_freq": [
+    0.4666666666666667,
+    0.4666666666666667,
+    0.4666666666666667,
+    0.4666666666666667,
+    0.4666666666666667
+   ],
+   "real_wavelength": [
+    2.143472397894046,
+    2.095240975189753,
+    1.2040677410076968,
+    1.3689196696582053,
+    1.5061727766518709
+   ],
+   "real_spikes_per_s": [
+    5133.8,
+    5254.366666666667,
+    5235.8,
+    5214.533333333334,
+    5266.7
+   ],
+   "real_bend_rms": [
+    0.054382216266846514,
+    0.0563337912909092,
+    0.05600157503032762,
+    0.05749269035891067,
+    0.060409626299337126
+   ],
+   "shuffled_forward_median": -0.0009942356233766112,
+   "shuffled_forward_p95": 0.004185417602210726,
+   "shuffled_crawls": 0,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.04081632653061224,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.005961012580223441,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.004703683024418311,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.00018047727150533285,
+     "travels": "local",
+     "freq_hz": 0.4666666666666667,
+     "crawls": false
+    }
+   ]
+  },
+  "d_stretch_head_300": {
+   "real_forward": [
+    0.019391191297357387,
+    0.021849256778198396,
+    0.018569077669237703,
+    0.01780150259196722,
+    0.018308724126059533
+   ],
+   "real_forward_median": 0.018569077669237703,
+   "real_crawls": 0,
+   "real_travels": [
+    "standing",
+    "standing",
+    "standing",
+    "standing",
+    "standing"
+   ],
+   "real_freq": [
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666
+   ],
+   "real_wavelength": [
+    0.6410269279522958,
+    0.6750854442599047,
+    0.5981660267454092,
+    0.5559428572032583,
+    0.5398548842588662
+   ],
+   "real_spikes_per_s": [
+    5796.666666666667,
+    5869.6,
+    5813.0,
+    5847.6,
+    5809.533333333334
+   ],
+   "real_bend_rms": [
+    0.07778879647652462,
+    0.07883772456521064,
+    0.07720758271694077,
+    0.08127182483957758,
+    0.08026995545831776
+   ],
+   "shuffled_forward_median": 0.006764705186810843,
+   "shuffled_forward_p95": 0.035103693068227054,
+   "shuffled_crawls": 2,
+   "shuffled": 49,
+   "shuffled_share_at_or_above_real": 0.1836734693877551,
+   "verdict": "no crawl",
+   "wiring_credited": false,
+   "sensitivity": [
+    {
+     "drag_ratio": 40.0,
+     "forward_bl_s": 0.01380803713770049,
+     "travels": "standing",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    },
+    {
+     "rate_full": 12.5,
+     "forward_bl_s": 0.019391191297357387,
+     "travels": "standing",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    },
+    {
+     "rate_full": 200.0,
+     "forward_bl_s": 0.008370680808751873,
+     "travels": "local",
+     "freq_hz": 0.6666666666666666,
+     "crawls": false
+    }
+   ]
+  }
+ }
+}

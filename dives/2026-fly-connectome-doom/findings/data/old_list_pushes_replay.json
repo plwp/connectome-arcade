@@ -1,0 +1,460 @@
+{
+ "what": "Amendment 7, item 6. A replay on 8 December 2026, on another machine, of every game of the second run that used the spiking engine: its training (1,080 games), its scored games (1,300) and the exploratory games added after its review (540 time-matched controls, 540 matched baselines, 120 carry-over games), on the earlier rules (FLY_MODEL=run1), with the fixed engine counting, for every step, how many entries the per-step list of before the fix would have been asked to hold. The list had room for n. The 300 re-logged games of the random source and the reflex use no spiking network and were not replayed. It is a replay, not the committed run: scores differ by a few tics on some arms.",
+ "largest_list_by_network": [
+  {
+   "brain": "culture",
+   "wiring": "real",
+   "plasticity": "off",
+   "session": "training or untrained",
+   "n": 4000,
+   "max_old_list_pushes": 3380,
+   "share_of_room": 0.845
+  },
+  {
+   "brain": "culture",
+   "wiring": "real",
+   "plasticity": "off",
+   "session": "weights loaded",
+   "n": 4000,
+   "max_old_list_pushes": 3476,
+   "share_of_room": 0.869
+  },
+  {
+   "brain": "culture",
+   "wiring": "real",
+   "plasticity": "rstdp",
+   "session": "training or untrained",
+   "n": 4000,
+   "max_old_list_pushes": 3380,
+   "share_of_room": 0.845
+  },
+  {
+   "brain": "culture",
+   "wiring": "real",
+   "plasticity": "rstdp",
+   "session": "weights loaded",
+   "n": 4000,
+   "max_old_list_pushes": 3425,
+   "share_of_room": 0.856
+  },
+  {
+   "brain": "culture",
+   "wiring": "real",
+   "plasticity": "stdp",
+   "session": "training or untrained",
+   "n": 4000,
+   "max_old_list_pushes": 3380,
+   "share_of_room": 0.845
+  },
+  {
+   "brain": "culture",
+   "wiring": "real",
+   "plasticity": "stdp",
+   "session": "weights loaded",
+   "n": 4000,
+   "max_old_list_pushes": 3487,
+   "share_of_room": 0.872
+  },
+  {
+   "brain": "fly",
+   "wiring": "lateral",
+   "plasticity": "off",
+   "session": "weights loaded",
+   "n": 138639,
+   "max_old_list_pushes": 17366,
+   "share_of_room": 0.125
+  },
+  {
+   "brain": "fly",
+   "wiring": "lateral",
+   "plasticity": "rstdp",
+   "session": "training or untrained",
+   "n": 138639,
+   "max_old_list_pushes": 18462,
+   "share_of_room": 0.133
+  },
+  {
+   "brain": "fly",
+   "wiring": "lateral",
+   "plasticity": "rstdp",
+   "session": "weights loaded",
+   "n": 138639,
+   "max_old_list_pushes": 17693,
+   "share_of_room": 0.128
+  },
+  {
+   "brain": "fly",
+   "wiring": "lateral",
+   "plasticity": "stdp",
+   "session": "training or untrained",
+   "n": 138639,
+   "max_old_list_pushes": 13016,
+   "share_of_room": 0.094
+  },
+  {
+   "brain": "fly",
+   "wiring": "lateral",
+   "plasticity": "stdp",
+   "session": "weights loaded",
+   "n": 138639,
+   "max_old_list_pushes": 14806,
+   "share_of_room": 0.107
+  },
+  {
+   "brain": "fly",
+   "wiring": "real",
+   "plasticity": "off",
+   "session": "training or untrained",
+   "n": 138639,
+   "max_old_list_pushes": 18385,
+   "share_of_room": 0.133
+  },
+  {
+   "brain": "fly",
+   "wiring": "real",
+   "plasticity": "off",
+   "session": "weights loaded",
+   "n": 138639,
+   "max_old_list_pushes": 15854,
+   "share_of_room": 0.114
+  },
+  {
+   "brain": "fly",
+   "wiring": "real",
+   "plasticity": "rstdp",
+   "session": "training or untrained",
+   "n": 138639,
+   "max_old_list_pushes": 17457,
+   "share_of_room": 0.126
+  },
+  {
+   "brain": "fly",
+   "wiring": "real",
+   "plasticity": "rstdp",
+   "session": "weights loaded",
+   "n": 138639,
+   "max_old_list_pushes": 16624,
+   "share_of_room": 0.12
+  },
+  {
+   "brain": "fly",
+   "wiring": "real",
+   "plasticity": "stdp",
+   "session": "training or untrained",
+   "n": 138639,
+   "max_old_list_pushes": 16180,
+   "share_of_room": 0.117
+  },
+  {
+   "brain": "fly",
+   "wiring": "real",
+   "plasticity": "stdp",
+   "session": "weights loaded",
+   "n": 138639,
+   "max_old_list_pushes": 16810,
+   "share_of_room": 0.121
+  },
+  {
+   "brain": "generic",
+   "wiring": "real",
+   "plasticity": "off",
+   "session": "training or untrained",
+   "n": 299,
+   "max_old_list_pushes": 211,
+   "share_of_room": 0.706
+  },
+  {
+   "brain": "generic",
+   "wiring": "real",
+   "plasticity": "off",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 149,
+   "share_of_room": 0.498
+  },
+  {
+   "brain": "generic",
+   "wiring": "real",
+   "plasticity": "rstdp",
+   "session": "training or untrained",
+   "n": 299,
+   "max_old_list_pushes": 203,
+   "share_of_room": 0.679
+  },
+  {
+   "brain": "generic",
+   "wiring": "real",
+   "plasticity": "rstdp",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 198,
+   "share_of_room": 0.662
+  },
+  {
+   "brain": "generic",
+   "wiring": "real",
+   "plasticity": "stdp",
+   "session": "training or untrained",
+   "n": 299,
+   "max_old_list_pushes": 201,
+   "share_of_room": 0.672
+  },
+  {
+   "brain": "generic",
+   "wiring": "real",
+   "plasticity": "stdp",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 157,
+   "share_of_room": 0.525
+  },
+  {
+   "brain": "worm",
+   "wiring": "lateral",
+   "plasticity": "off",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 132,
+   "share_of_room": 0.441
+  },
+  {
+   "brain": "worm",
+   "wiring": "lateral",
+   "plasticity": "rstdp",
+   "session": "training or untrained",
+   "n": 299,
+   "max_old_list_pushes": 124,
+   "share_of_room": 0.415
+  },
+  {
+   "brain": "worm",
+   "wiring": "lateral",
+   "plasticity": "rstdp",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 55,
+   "share_of_room": 0.184
+  },
+  {
+   "brain": "worm",
+   "wiring": "lateral",
+   "plasticity": "stdp",
+   "session": "training or untrained",
+   "n": 299,
+   "max_old_list_pushes": 133,
+   "share_of_room": 0.445
+  },
+  {
+   "brain": "worm",
+   "wiring": "lateral",
+   "plasticity": "stdp",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 134,
+   "share_of_room": 0.448
+  },
+  {
+   "brain": "worm",
+   "wiring": "real",
+   "plasticity": "off",
+   "session": "training or untrained",
+   "n": 299,
+   "max_old_list_pushes": 149,
+   "share_of_room": 0.498
+  },
+  {
+   "brain": "worm",
+   "wiring": "real",
+   "plasticity": "off",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 147,
+   "share_of_room": 0.492
+  },
+  {
+   "brain": "worm",
+   "wiring": "real",
+   "plasticity": "rstdp",
+   "session": "training or untrained",
+   "n": 299,
+   "max_old_list_pushes": 133,
+   "share_of_room": 0.445
+  },
+  {
+   "brain": "worm",
+   "wiring": "real",
+   "plasticity": "rstdp",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 57,
+   "share_of_room": 0.191
+  },
+  {
+   "brain": "worm",
+   "wiring": "real",
+   "plasticity": "stdp",
+   "session": "training or untrained",
+   "n": 299,
+   "max_old_list_pushes": 143,
+   "share_of_room": 0.478
+  },
+  {
+   "brain": "worm",
+   "wiring": "real",
+   "plasticity": "stdp",
+   "session": "weights loaded",
+   "n": 299,
+   "max_old_list_pushes": 147,
+   "share_of_room": 0.492
+  }
+ ],
+ "scored_means": {
+  "culture_dish": {
+   "replay": 262.5,
+   "committed": 254.6,
+   "games": 100
+  },
+  "culture_frozen": {
+   "replay": 242.6,
+   "committed": 244.6,
+   "games": 100
+  },
+  "culture_rstdp": {
+   "replay": 264.6,
+   "committed": 268.4,
+   "games": 100
+  },
+  "fly_dish": {
+   "replay": 305.8,
+   "committed": 293.9,
+   "games": 50
+  },
+  "fly_frozen": {
+   "replay": 264.0,
+   "committed": 268.0,
+   "games": 50
+  },
+  "fly_lateral_dish": {
+   "replay": 177.4,
+   "committed": 174.5,
+   "games": 50
+  },
+  "fly_lateral_rstdp": {
+   "replay": 153.8,
+   "committed": 155.7,
+   "games": 50
+  },
+  "fly_rstdp": {
+   "replay": 238.8,
+   "committed": 240.0,
+   "games": 50
+  },
+  "generic_dish": {
+   "replay": 186.8,
+   "committed": 187.1,
+   "games": 100
+  },
+  "generic_frozen": {
+   "replay": 170.3,
+   "committed": 171.5,
+   "games": 100
+  },
+  "generic_rstdp": {
+   "replay": 157.7,
+   "committed": 158.4,
+   "games": 100
+  },
+  "worm_dish": {
+   "replay": 177.8,
+   "committed": 176.4,
+   "games": 100
+  },
+  "worm_frozen": {
+   "replay": 187.1,
+   "committed": 185.6,
+   "games": 50
+  },
+  "worm_lateral_dish": {
+   "replay": 185.3,
+   "committed": 182.2,
+   "games": 100
+  },
+  "worm_lateral_rstdp": {
+   "replay": 147.6,
+   "committed": 147.6,
+   "games": 100
+  },
+  "worm_rstdp": {
+   "replay": 147.6,
+   "committed": 147.6,
+   "games": 100
+  }
+ },
+ "exploratory_means": {
+  "carry:worm_dish": {
+   "replay": 226.8,
+   "committed": 228.6,
+   "games": 120
+  },
+  "control:culture_dish": {
+   "replay": 258.2,
+   "committed": 261.7,
+   "games": 120
+  },
+  "control:culture_rstdp": {
+   "replay": 260.1,
+   "committed": 245.2,
+   "games": 120
+  },
+  "control:fly_dish": {
+   "replay": 307.0,
+   "committed": 313.2,
+   "games": 30
+  },
+  "control:fly_rstdp": {
+   "replay": 335.3,
+   "committed": 328.0,
+   "games": 30
+  },
+  "control:worm_dish": {
+   "replay": 195.4,
+   "committed": 192.4,
+   "games": 120
+  },
+  "control:worm_rstdp": {
+   "replay": 190.3,
+   "committed": 191.2,
+   "games": 120
+  },
+  "matched:culture_dish": {
+   "replay": 257.4,
+   "committed": 260.1,
+   "games": 120
+  },
+  "matched:culture_rstdp": {
+   "replay": 255.5,
+   "committed": 258.0,
+   "games": 120
+  },
+  "matched:fly_dish": {
+   "replay": 323.4,
+   "committed": 313.2,
+   "games": 30
+  },
+  "matched:fly_rstdp": {
+   "replay": 332.0,
+   "committed": 326.1,
+   "games": 30
+  },
+  "matched:worm_dish": {
+   "replay": 200.2,
+   "committed": 197.4,
+   "games": 120
+  },
+  "matched:worm_rstdp": {
+   "replay": 193.2,
+   "committed": 192.9,
+   "games": 120
+  }
+ }
+}

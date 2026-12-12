@@ -1,0 +1,1289 @@
+{
+ "test_seeds": [
+  201,
+  250
+ ],
+ "arms": {
+  "chimera": {
+   "games": 50,
+   "mean": 189.6,
+   "median": 158.5,
+   "least": 92,
+   "most": 429,
+   "left": 0.1,
+   "stay": 175.2,
+   "right": 14.3
+  },
+  "chimera_crossed": {
+   "games": 50,
+   "mean": 173.4,
+   "median": 137.5,
+   "least": 92,
+   "most": 436,
+   "left": 0.2,
+   "stay": 166.0,
+   "right": 7.2
+  },
+  "chimera_scrambled": {
+   "games": 50,
+   "mean": 201.1,
+   "median": 164.0,
+   "least": 92,
+   "most": 393,
+   "left": 0.0,
+   "stay": 182.9,
+   "right": 18.2
+  },
+  "cyborg": {
+   "games": 50,
+   "mean": 303.2,
+   "median": 311.5,
+   "least": 92,
+   "most": 683,
+   "left": 45.2,
+   "stay": 224.7,
+   "right": 33.3
+  },
+  "cyborg_retina": {
+   "games": 50,
+   "mean": 291.8,
+   "median": 297.5,
+   "least": 92,
+   "most": 617,
+   "left": 47.3,
+   "stay": 208.0,
+   "right": 36.6
+  },
+  "cyborg_shuffled": {
+   "games": 50,
+   "mean": 278.3,
+   "median": 245.0,
+   "least": 92,
+   "most": 678,
+   "left": 39.8,
+   "stay": 213.2,
+   "right": 25.3
+  },
+  "eyes": {
+   "games": 50,
+   "mean": 274.4,
+   "median": 284.5,
+   "least": 92,
+   "most": 584,
+   "left": 30.4,
+   "stay": 220.7,
+   "right": 23.3
+  },
+  "eyes_shuffled": {
+   "games": 50,
+   "mean": 151.2,
+   "median": 133.0,
+   "least": 92,
+   "most": 291,
+   "left": 0.2,
+   "stay": 150.9,
+   "right": 0.2
+  },
+  "reflex": {
+   "games": 50,
+   "mean": 392.9,
+   "median": 354.0,
+   "least": 104,
+   "most": 891,
+   "left": 81.0,
+   "stay": 252.6,
+   "right": 59.2
+  },
+  "still": {
+   "games": 50,
+   "mean": 152.8,
+   "median": 133.0,
+   "least": 92,
+   "most": 291,
+   "left": 0.0,
+   "stay": 152.8,
+   "right": 0.0
+  }
+ },
+ "comparisons": [
+  {
+   "first": "chimera",
+   "second": "still",
+   "mean_difference": 36.7,
+   "ci_low": 19.5,
+   "ci_high": 55.9,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 16,
+   "seeds_equal": 32
+  },
+  {
+   "first": "chimera",
+   "second": "eyes",
+   "mean_difference": -84.8,
+   "ci_low": -110.1,
+   "ci_high": -60.5,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 6,
+   "seeds_equal": 11
+  },
+  {
+   "first": "chimera",
+   "second": "chimera_crossed",
+   "mean_difference": 16.2,
+   "ci_low": 0.2,
+   "ci_high": 33.7,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 13,
+   "seeds_equal": 32
+  },
+  {
+   "first": "chimera",
+   "second": "chimera_scrambled",
+   "mean_difference": -11.6,
+   "ci_low": -26.0,
+   "ci_high": 1.8,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 4,
+   "seeds_equal": 37
+  },
+  {
+   "first": "chimera_crossed",
+   "second": "still",
+   "mean_difference": 20.5,
+   "ci_low": 6.3,
+   "ci_high": 37.9,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 10,
+   "seeds_equal": 38
+  },
+  {
+   "first": "chimera_scrambled",
+   "second": "still",
+   "mean_difference": 48.3,
+   "ci_low": 27.9,
+   "ci_high": 69.6,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 16,
+   "seeds_equal": 33
+  },
+  {
+   "first": "cyborg",
+   "second": "eyes",
+   "mean_difference": 28.8,
+   "ci_low": -2.2,
+   "ci_high": 60.9,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 24,
+   "seeds_equal": 14
+  },
+  {
+   "first": "cyborg",
+   "second": "reflex",
+   "mean_difference": -89.7,
+   "ci_low": -133.3,
+   "ci_high": -49.7,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 18,
+   "seeds_equal": 1
+  },
+  {
+   "first": "cyborg",
+   "second": "cyborg_shuffled",
+   "mean_difference": 24.9,
+   "ci_low": -15.9,
+   "ci_high": 65.6,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 23,
+   "seeds_equal": 11
+  },
+  {
+   "first": "cyborg",
+   "second": "cyborg_retina",
+   "mean_difference": 11.4,
+   "ci_low": -23.9,
+   "ci_high": 45.9,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 24,
+   "seeds_equal": 10
+  },
+  {
+   "first": "cyborg_retina",
+   "second": "reflex",
+   "mean_difference": -101.1,
+   "ci_low": -147.5,
+   "ci_high": -57.1,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 13,
+   "seeds_equal": 0
+  },
+  {
+   "first": "cyborg_shuffled",
+   "second": "still",
+   "mean_difference": 125.5,
+   "ci_low": 91.0,
+   "ci_high": 160.5,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 36,
+   "seeds_equal": 11
+  },
+  {
+   "first": "cyborg_shuffled",
+   "second": "cyborg_retina",
+   "mean_difference": -13.5,
+   "ci_low": -47.1,
+   "ci_high": 19.6,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 19,
+   "seeds_equal": 9
+  },
+  {
+   "first": "cyborg_shuffled",
+   "second": "reflex",
+   "mean_difference": -114.6,
+   "ci_low": -162.3,
+   "ci_high": -69.7,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 14,
+   "seeds_equal": 2
+  },
+  {
+   "first": "cyborg_shuffled",
+   "second": "eyes_shuffled",
+   "mean_difference": 127.1,
+   "ci_low": 92.0,
+   "ci_high": 162.4,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 36,
+   "seeds_equal": 11
+  }
+ ],
+ "splice": {
+  "chimera": {
+   "fly_left": 54.4,
+   "fly_right": 8.8,
+   "worm_fired": 171.9,
+   "worm_spikes": 7500.4,
+   "spikes_left": 29.4,
+   "spikes_right": 20.5
+  },
+  "chimera_crossed": {
+   "fly_left": 42.8,
+   "fly_right": 7.6,
+   "worm_fired": 137.9,
+   "worm_spikes": 5347.7,
+   "spikes_left": 8.5,
+   "spikes_right": 5.5
+  },
+  "chimera_scrambled": {
+   "fly_left": 67.2,
+   "fly_right": 10.4,
+   "worm_fired": 209.3,
+   "worm_spikes": 8830.7,
+   "spikes_left": 70.1,
+   "spikes_right": 35.4
+  }
+ },
+ "agreed": {
+  "cyborg": 0.817,
+  "cyborg_shuffled": 0.836,
+  "cyborg_retina": 0.819
+ },
+ "nets": {
+  "cyborg": {
+   "cells": 9352,
+   "teacher_mean": 380.6333333333333,
+   "own_mean": 304.5,
+   "tics": 20554,
+   "cells_used": 2026,
+   "fit_agreed": 0.8509,
+   "said": {
+    "-1": 4061,
+    "0": 13619,
+    "1": 2874
+   }
+  },
+  "cyborg_retina": {
+   "cells": 18914,
+   "teacher_mean": 380.6333333333333,
+   "own_mean": 298.9,
+   "tics": 20386,
+   "cells_used": 9080,
+   "fit_agreed": 0.8776,
+   "said": {
+    "-1": 4125,
+    "0": 13091,
+    "1": 3170
+   }
+  },
+  "cyborg_shuffled": {
+   "cells": 9352,
+   "teacher_mean": 380.6333333333333,
+   "own_mean": 300.6666666666667,
+   "tics": 20439,
+   "cells_used": 6030,
+   "fit_agreed": 0.8509,
+   "said": {
+    "-1": 4238,
+    "0": 13332,
+    "1": 2869
+   }
+  }
+ },
+ "said": {
+  "rate_hz": 100,
+  "ms": 300,
+  "descending": 1299,
+  "fly": {
+   "alike": {
+    "carbon dioxide": {
+     "carbon dioxide": 0.9957,
+     "male pheromone": 0.9925,
+     "mould smell": 0.9916,
+     "vinegar": 0.9953,
+     "dry air": 0.9933,
+     "sound": 0.3046,
+     "touch on the eye": 0.0904,
+     "taste bristles": 0.1036,
+     "taste pegs": 0.0926,
+     "light on the ocelli": 0.0406,
+     "something looming": 0.1068
+    },
+    "male pheromone": {
+     "carbon dioxide": 0.9906,
+     "male pheromone": 0.9925,
+     "mould smell": 0.9891,
+     "vinegar": 0.9923,
+     "dry air": 0.9899,
+     "sound": 0.3211,
+     "touch on the eye": 0.0792,
+     "taste bristles": 0.1047,
+     "taste pegs": 0.0899,
+     "light on the ocelli": 0.0315,
+     "something looming": 0.1003
+    },
+    "mould smell": {
+     "carbon dioxide": 0.9843,
+     "male pheromone": 0.9855,
+     "mould smell": 0.9868,
+     "vinegar": 0.9863,
+     "dry air": 0.986,
+     "sound": 0.3326,
+     "touch on the eye": 0.0946,
+     "taste bristles": 0.1047,
+     "taste pegs": 0.1005,
+     "light on the ocelli": 0.0428,
+     "something looming": 0.1193
+    },
+    "vinegar": {
+     "carbon dioxide": 0.9929,
+     "male pheromone": 0.9936,
+     "mould smell": 0.9931,
+     "vinegar": 0.9956,
+     "dry air": 0.995,
+     "sound": 0.3187,
+     "touch on the eye": 0.0914,
+     "taste bristles": 0.1061,
+     "taste pegs": 0.0883,
+     "light on the ocelli": 0.0424,
+     "something looming": 0.1137
+    },
+    "dry air": {
+     "carbon dioxide": 0.9927,
+     "male pheromone": 0.9936,
+     "mould smell": 0.9932,
+     "vinegar": 0.9938,
+     "dry air": 0.9947,
+     "sound": 0.3338,
+     "touch on the eye": 0.0901,
+     "taste bristles": 0.1062,
+     "taste pegs": 0.0821,
+     "light on the ocelli": 0.0363,
+     "something looming": 0.1063
+    },
+    "sound": {
+     "carbon dioxide": 0.31,
+     "male pheromone": 0.3275,
+     "mould smell": 0.33,
+     "vinegar": 0.3299,
+     "dry air": 0.3434,
+     "sound": 0.9884,
+     "touch on the eye": 0.0864,
+     "taste bristles": 0.067,
+     "taste pegs": 0.0049,
+     "light on the ocelli": 0.0245,
+     "something looming": 0.0422
+    },
+    "touch on the eye": {
+     "carbon dioxide": 0.0943,
+     "male pheromone": 0.0915,
+     "mould smell": 0.103,
+     "vinegar": 0.1009,
+     "dry air": 0.1046,
+     "sound": 0.073,
+     "touch on the eye": 0.9974,
+     "taste bristles": 0.286,
+     "taste pegs": 0.0145,
+     "light on the ocelli": 0.0014,
+     "something looming": 0.0494
+    },
+    "taste bristles": {
+     "carbon dioxide": 0.1115,
+     "male pheromone": 0.1142,
+     "mould smell": 0.1143,
+     "vinegar": 0.1104,
+     "dry air": 0.1089,
+     "sound": 0.0601,
+     "touch on the eye": 0.2898,
+     "taste bristles": 0.9978,
+     "taste pegs": 0.0499,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0052
+    },
+    "taste pegs": {
+     "carbon dioxide": 0.0803,
+     "male pheromone": 0.0963,
+     "mould smell": 0.0928,
+     "vinegar": 0.0901,
+     "dry air": 0.0824,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0344,
+     "taste pegs": 0.9551,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "light on the ocelli": {
+     "carbon dioxide": 0.0393,
+     "male pheromone": 0.0388,
+     "mould smell": 0.0341,
+     "vinegar": 0.0348,
+     "dry air": 0.0294,
+     "sound": 0.0256,
+     "touch on the eye": 0.0012,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.9971,
+     "something looming": 0.0257
+    },
+    "something looming": {
+     "carbon dioxide": 0.1095,
+     "male pheromone": 0.1108,
+     "mould smell": 0.1189,
+     "vinegar": 0.1112,
+     "dry air": 0.1158,
+     "sound": 0.0426,
+     "touch on the eye": 0.0485,
+     "taste bristles": 0.0071,
+     "taste pegs": 0.0024,
+     "light on the ocelli": 0.0259,
+     "something looming": 0.9944
+    }
+   },
+   "answers": {
+    "carbon dioxide": {
+     "cells": 34,
+     "fired": 8182,
+     "out_fired": 146,
+     "spikes": 1326,
+     "same_again": 0.9957,
+     "words": {
+      "DNa02": "turn while walking",
+      "DNp10": "put the legs out to land",
+      "DNa01": "turn while walking",
+      "DNp07": "put the legs out to land"
+     },
+     "top": {
+      "DNb05": [
+       56,
+       49
+      ],
+      "DNge037": [
+       26,
+       27
+      ],
+      "DNp31": [
+       26,
+       23
+      ],
+      "DNbe007": [
+       23,
+       24
+      ],
+      "DNg35": [
+       19,
+       27
+      ]
+     },
+     "word_spikes": {
+      "DNa02": [
+       14,
+       0
+      ],
+      "DNp10": [
+       9,
+       0
+      ],
+      "DNa01": [
+       7,
+       1
+      ],
+      "DNp07": [
+       3,
+       0
+      ]
+     }
+    },
+    "male pheromone": {
+     "cells": 60,
+     "fired": 8152,
+     "out_fired": 159,
+     "spikes": 1345,
+     "same_again": 0.9925,
+     "words": {
+      "DNa02": "turn while walking",
+      "DNa01": "turn while walking",
+      "DNp10": "put the legs out to land",
+      "DNp07": "put the legs out to land"
+     },
+     "top": {
+      "DNb05": [
+       60,
+       51
+      ],
+      "DNge037": [
+       28,
+       29
+      ],
+      "DNp31": [
+       23,
+       26
+      ],
+      "DNbe007": [
+       25,
+       23
+      ],
+      "DNg35": [
+       18,
+       26
+      ]
+     },
+     "word_spikes": {
+      "DNa02": [
+       13,
+       0
+      ],
+      "DNa01": [
+       7,
+       1
+      ],
+      "DNp10": [
+       8,
+       0
+      ],
+      "DNp07": [
+       2,
+       1
+      ]
+     }
+    },
+    "mould smell": {
+     "cells": 16,
+     "fired": 7903,
+     "out_fired": 137,
+     "spikes": 576,
+     "same_again": 0.9868,
+     "words": {
+      "DNa02": "turn while walking",
+      "DNa01": "turn while walking",
+      "DNp10": "put the legs out to land",
+      "DNp07": "put the legs out to land"
+     },
+     "top": {
+      "DNb05": [
+       27,
+       20
+      ],
+      "DNge037": [
+       12,
+       9
+      ],
+      "DNp31": [
+       10,
+       11
+      ],
+      "DNg35": [
+       9,
+       11
+      ],
+      "DNbe007": [
+       11,
+       8
+      ]
+     },
+     "word_spikes": {
+      "DNa02": [
+       5,
+       0
+      ],
+      "DNa01": [
+       3,
+       1
+      ],
+      "DNp10": [
+       4,
+       0
+      ],
+      "DNp07": [
+       2,
+       1
+      ]
+     }
+    },
+    "vinegar": {
+     "cells": 35,
+     "fired": 8185,
+     "out_fired": 148,
+     "spikes": 1444,
+     "same_again": 0.9956,
+     "words": {
+      "DNa02": "turn while walking",
+      "DNa01": "turn while walking",
+      "DNp10": "put the legs out to land",
+      "DNp07": "put the legs out to land"
+     },
+     "top": {
+      "DNb05": [
+       61,
+       51
+      ],
+      "DNge037": [
+       27,
+       30
+      ],
+      "DNbe007": [
+       26,
+       24
+      ],
+      "DNg35": [
+       21,
+       29
+      ],
+      "DNp31": [
+       26,
+       24
+      ]
+     },
+     "word_spikes": {
+      "DNa02": [
+       14,
+       0
+      ],
+      "DNa01": [
+       4,
+       5
+      ],
+      "DNp10": [
+       9,
+       0
+      ],
+      "DNp07": [
+       5,
+       1
+      ]
+     }
+    },
+    "dry air": {
+     "cells": 15,
+     "fired": 8190,
+     "out_fired": 149,
+     "spikes": 1341,
+     "same_again": 0.9947,
+     "words": {
+      "DNa02": "turn while walking",
+      "DNa01": "turn while walking",
+      "DNp07": "put the legs out to land",
+      "DNp10": "put the legs out to land"
+     },
+     "top": {
+      "DNb05": [
+       57,
+       49
+      ],
+      "DNge037": [
+       27,
+       28
+      ],
+      "DNbe007": [
+       26,
+       24
+      ],
+      "DNp31": [
+       24,
+       24
+      ],
+      "DNg35": [
+       20,
+       26
+      ]
+     },
+     "word_spikes": {
+      "DNa02": [
+       18,
+       0
+      ],
+      "DNa01": [
+       6,
+       1
+      ],
+      "DNp07": [
+       6,
+       1
+      ],
+      "DNp10": [
+       7,
+       0
+      ]
+     }
+    },
+    "sound": {
+     "cells": 213,
+     "fired": 61,
+     "out_fired": 13,
+     "spikes": 80,
+     "same_again": 0.9884,
+     "words": {},
+     "top": {
+      "DNp12": [
+       17,
+       0
+      ],
+      "DNb05": [
+       15,
+       0
+      ],
+      "DNg29": [
+       9,
+       0
+      ],
+      "DNg56": [
+       8,
+       1
+      ],
+      "DNb06": [
+       6,
+       0
+      ]
+     },
+     "word_spikes": {}
+    },
+    "touch on the eye": {
+     "cells": 555,
+     "fired": 266,
+     "out_fired": 73,
+     "spikes": 802,
+     "same_again": 0.9974,
+     "words": {
+      "DNa01": "turn while walking"
+     },
+     "top": {
+      "DNg84": [
+       52,
+       0
+      ],
+      "DNg35": [
+       42,
+       0
+      ],
+      "DNge132": [
+       42,
+       0
+      ],
+      "DNg87": [
+       38,
+       0
+      ],
+      "DNge104": [
+       0,
+       35
+      ]
+     },
+     "word_spikes": {
+      "DNa01": [
+       0,
+       1
+      ]
+     }
+    },
+    "taste bristles": {
+     "cells": 35,
+     "fired": 203,
+     "out_fired": 53,
+     "spikes": 802,
+     "same_again": 0.9978,
+     "words": {},
+     "top": {
+      "DNg37": [
+       19,
+       43
+      ],
+      "DNge036": [
+       56,
+       0
+      ],
+      "DNge055": [
+       27,
+       29
+      ],
+      "DNg54": [
+       22,
+       21
+      ],
+      "DNg85": [
+       42,
+       0
+      ]
+     },
+     "word_spikes": {}
+    },
+    "taste pegs": {
+     "cells": 39,
+     "fired": 170,
+     "out_fired": 32,
+     "spikes": 107,
+     "same_again": 0.9551,
+     "words": {},
+     "top": {
+      "DNg47": [
+       13,
+       1
+      ],
+      "DNg31": [
+       6,
+       5
+      ],
+      "DNge023": [
+       7,
+       3
+      ],
+      "DNge031": [
+       10,
+       0
+      ],
+      "DNge101": [
+       9,
+       0
+      ]
+     },
+     "word_spikes": {}
+    },
+    "light on the ocelli": {
+     "cells": 100,
+     "fired": 33,
+     "out_fired": 14,
+     "spikes": 133,
+     "same_again": 0.9971,
+     "words": {},
+     "top": {
+      "DNp28": [
+       26,
+       0
+      ],
+      "DNp22": [
+       0,
+       18
+      ],
+      "DNb06": [
+       5,
+       11
+      ],
+      "DNp40": [
+       0,
+       16
+      ],
+      "DNpe017": [
+       0,
+       12
+      ]
+     },
+     "word_spikes": {}
+    },
+    "something looming": {
+     "cells": 162,
+     "fired": 503,
+     "out_fired": 86,
+     "spikes": 996,
+     "same_again": 0.9944,
+     "words": {
+      "DNp01": "jump (the giant fibre: escape take-off)",
+      "DNa01": "turn while walking",
+      "DNa02": "turn while walking",
+      "DNp10": "put the legs out to land"
+     },
+     "top": {
+      "DNp01": [
+       42,
+       31
+      ],
+      "DNg40": [
+       35,
+       29
+      ],
+      "DNp70": [
+       35,
+       29
+      ],
+      "DNp103": [
+       53,
+       7
+      ],
+      "DNp04": [
+       59,
+       0
+      ]
+     },
+     "word_spikes": {
+      "DNp01": [
+       42,
+       31
+      ],
+      "DNa01": [
+       0,
+       10
+      ],
+      "DNa02": [
+       0,
+       3
+      ],
+      "DNp10": [
+       3,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "shuffled": {
+   "alike": {
+    "carbon dioxide": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "male pheromone": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "mould smell": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "vinegar": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "dry air": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "sound": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "touch on the eye": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "taste bristles": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.8529,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0432
+    },
+    "taste pegs": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "light on the ocelli": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.0
+    },
+    "something looming": {
+     "carbon dioxide": 0.0,
+     "male pheromone": 0.0,
+     "mould smell": 0.0,
+     "vinegar": 0.0,
+     "dry air": 0.0,
+     "sound": 0.0,
+     "touch on the eye": 0.0,
+     "taste bristles": 0.0473,
+     "taste pegs": 0.0,
+     "light on the ocelli": 0.0,
+     "something looming": 0.8694
+    }
+   },
+   "answers": {
+    "carbon dioxide": {
+     "cells": 34,
+     "fired": 23,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "male pheromone": {
+     "cells": 60,
+     "fired": 0,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "mould smell": {
+     "cells": 16,
+     "fired": 0,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "vinegar": {
+     "cells": 35,
+     "fired": 67,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "dry air": {
+     "cells": 15,
+     "fired": 3,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "sound": {
+     "cells": 213,
+     "fired": 5,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "touch on the eye": {
+     "cells": 555,
+     "fired": 0,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "taste bristles": {
+     "cells": 35,
+     "fired": 326,
+     "out_fired": 6,
+     "spikes": 18,
+     "same_again": 0.8529,
+     "words": {},
+     "top": {
+      "DNb08_a": [
+       0,
+       6
+      ],
+      "DNge145": [
+       3,
+       0
+      ],
+      "DNp18": [
+       0,
+       3
+      ],
+      "DNp71": [
+       0,
+       3
+      ],
+      "DNb02": [
+       2,
+       0
+      ]
+     },
+     "word_spikes": {}
+    },
+    "taste pegs": {
+     "cells": 39,
+     "fired": 43,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "light on the ocelli": {
+     "cells": 100,
+     "fired": 1,
+     "out_fired": 0,
+     "spikes": 0,
+     "same_again": 0.0,
+     "words": {},
+     "top": {},
+     "word_spikes": {}
+    },
+    "something looming": {
+     "cells": 162,
+     "fired": 176,
+     "out_fired": 6,
+     "spikes": 21,
+     "same_again": 0.8694,
+     "words": {
+      "oviDNb": "lay an egg"
+     },
+     "top": {
+      "oviDNb": [
+       8,
+       0
+      ],
+      "DNae009": [
+       4,
+       0
+      ],
+      "DNge079": [
+       0,
+       4
+      ],
+      "DNg20": [
+       2,
+       0
+      ],
+      "DNpe020": [
+       2,
+       0
+      ]
+     },
+     "word_spikes": {
+      "oviDNb": [
+       8,
+       0
+      ]
+     }
+    }
+   }
+  }
+ }
+}

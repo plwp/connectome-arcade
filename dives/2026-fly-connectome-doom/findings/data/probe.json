@@ -1,0 +1,1322 @@
+{
+ "stim_ms": 500.0,
+ "pulse_hz": 142.85714285714286,
+ "conditions": {
+  "fly:left": {
+   "channels": {
+    "loom_left_lplc2": 7366,
+    "loom_left_lc4": 3888,
+    "loom_right_lplc2": 0,
+    "loom_right_lc4": 0,
+    "steer_left_dna02": 0,
+    "steer_right_dna02": 8,
+    "steer_left_dna01": 0,
+    "steer_right_dna01": 19,
+    "steer_left_dnb05": 23,
+    "steer_right_dnb05": 19,
+    "steer_left_dng13": 0,
+    "steer_right_dng13": 3,
+    "giant_fibre_left": 83,
+    "giant_fibre_right": 68
+   },
+   "super_class": {
+    "ascending": [
+     2317,
+     0,
+     0
+    ],
+    "central": [
+     32384,
+     428,
+     8383
+    ],
+    "descending": [
+     1299,
+     106,
+     2151
+    ],
+    "endocrine": [
+     76,
+     0,
+     0
+    ],
+    "motor": [
+     106,
+     0,
+     0
+    ],
+    "optic": [
+     77529,
+     21,
+     262
+    ],
+    "sensory": [
+     16351,
+     0,
+     0
+    ],
+    "visual_centrifugal": [
+     524,
+     18,
+     328
+    ],
+    "visual_projection": [
+     8053,
+     188,
+     11811
+    ]
+   },
+   "descending": {
+    "DNa01": {
+     "left": 0,
+     "right": 19,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa02": {
+     "left": 0,
+     "right": 8,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa04": {
+     "left": 0,
+     "right": 29,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa05": {
+     "left": 0,
+     "right": 30,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa09": {
+     "left": 0,
+     "right": 5,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa13_a": {
+     "left": 0,
+     "right": 18,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa13_b": {
+     "left": 0,
+     "right": 17,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae002": {
+     "left": 0,
+     "right": 27,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae003": {
+     "left": 0,
+     "right": 6,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae005": {
+     "left": 0,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae007": {
+     "left": 0,
+     "right": 20,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae010": {
+     "left": 0,
+     "right": 12,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNb01": {
+     "left": 0,
+     "right": 36,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNb05": {
+     "left": 23,
+     "right": 19,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNb08_a": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNb08_b": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNb09": {
+     "left": 0,
+     "right": 33,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNbe005": {
+     "left": 0,
+     "right": 10,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNbe006": {
+     "left": 0,
+     "right": 19,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg01_a": {
+     "left": 0,
+     "right": 5,
+     "n_left": 4,
+     "n_right": 4
+    },
+    "DNg01_b": {
+     "left": 0,
+     "right": 8,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg100": {
+     "left": 3,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg108": {
+     "left": 2,
+     "right": 6,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg13": {
+     "left": 0,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg40": {
+     "left": 71,
+     "right": 62,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg42": {
+     "left": 0,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg57": {
+     "left": 3,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg70": {
+     "left": 0,
+     "right": 2,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg74_a": {
+     "left": 5,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg74_b": {
+     "left": 11,
+     "right": 7,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg88": {
+     "left": 0,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg90": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg93": {
+     "left": 4,
+     "right": 4,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg96": {
+     "left": 0,
+     "right": 2,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg97": {
+     "left": 5,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg98": {
+     "left": 0,
+     "right": 16,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge026": {
+     "left": 0,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge036": {
+     "left": 0,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge037": {
+     "left": 0,
+     "right": 2,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge038": {
+     "left": 0,
+     "right": 7,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge040": {
+     "left": 0,
+     "right": 13,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge041": {
+     "left": 0,
+     "right": 20,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge047": {
+     "left": 4,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge050": {
+     "left": 10,
+     "right": 12,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge053": {
+     "left": 50,
+     "right": 50,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge058": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge099": {
+     "left": 29,
+     "right": 17,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge119": {
+     "left": 51,
+     "right": 47,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge131": {
+     "left": 0,
+     "right": 11,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp01": {
+     "left": 83,
+     "right": 68,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp02": {
+     "left": 72,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp03": {
+     "left": 47,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp04": {
+     "left": 115,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp05": {
+     "left": 72,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp06": {
+     "left": 1,
+     "right": 33,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp08": {
+     "left": 4,
+     "right": 12,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp09": {
+     "left": 2,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp10": {
+     "left": 7,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp102": {
+     "left": 0,
+     "right": 24,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp103": {
+     "left": 100,
+     "right": 5,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp11": {
+     "left": 72,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp13": {
+     "left": 12,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp18": {
+     "left": 0,
+     "right": 36,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp31": {
+     "left": 0,
+     "right": 4,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp34": {
+     "left": 0,
+     "right": 19,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp35": {
+     "left": 19,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp45": {
+     "left": 7,
+     "right": 2,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp50": {
+     "left": 2,
+     "right": 5,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "DNp70": {
+     "left": 76,
+     "right": 63,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp71": {
+     "left": 1,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe014": {
+     "left": 6,
+     "right": 0,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "DNpe016": {
+     "left": 0,
+     "right": 33,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe017": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe019": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe020": {
+     "left": 10,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe023": {
+     "left": 0,
+     "right": 10,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe025": {
+     "left": 6,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe027": {
+     "left": 0,
+     "right": 2,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe042": {
+     "left": 46,
+     "right": 45,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe045": {
+     "left": 47,
+     "right": 5,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe053": {
+     "left": 11,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe056": {
+     "left": 47,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    }
+   },
+   "descending_types_total": 474
+  },
+  "fly:right": {
+   "channels": {
+    "loom_left_lplc2": 0,
+    "loom_left_lc4": 0,
+    "loom_right_lplc2": 6074,
+    "loom_right_lc4": 3600,
+    "steer_left_dna02": 29,
+    "steer_right_dna02": 0,
+    "steer_left_dna01": 17,
+    "steer_right_dna01": 0,
+    "steer_left_dnb05": 19,
+    "steer_right_dnb05": 23,
+    "steer_left_dng13": 2,
+    "steer_right_dng13": 0,
+    "giant_fibre_left": 66,
+    "giant_fibre_right": 119
+   },
+   "super_class": {
+    "ascending": [
+     2317,
+     1,
+     1
+    ],
+    "central": [
+     32384,
+     439,
+     8809
+    ],
+    "descending": [
+     1299,
+     110,
+     2382
+    ],
+    "endocrine": [
+     76,
+     0,
+     0
+    ],
+    "motor": [
+     106,
+     4,
+     11
+    ],
+    "optic": [
+     77529,
+     32,
+     284
+    ],
+    "sensory": [
+     16351,
+     0,
+     0
+    ],
+    "visual_centrifugal": [
+     524,
+     20,
+     425
+    ],
+    "visual_projection": [
+     8053,
+     175,
+     10191
+    ]
+   },
+   "descending": {
+    "DNa01": {
+     "left": 17,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa02": {
+     "left": 29,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa03": {
+     "left": 22,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa04": {
+     "left": 28,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa05": {
+     "left": 25,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa09": {
+     "left": 4,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa11": {
+     "left": 8,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa13_a": {
+     "left": 26,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa13_b": {
+     "left": 29,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNa15": {
+     "left": 13,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae002": {
+     "left": 36,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae003": {
+     "left": 2,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae004": {
+     "left": 13,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae007": {
+     "left": 20,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNae010": {
+     "left": 14,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNb01": {
+     "left": 24,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNb05": {
+     "left": 19,
+     "right": 23,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNb09": {
+     "left": 42,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNbe006": {
+     "left": 7,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNde005": {
+     "left": 1,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg04": {
+     "left": 6,
+     "right": 0,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "DNg108": {
+     "left": 10,
+     "right": 12,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg13": {
+     "left": 2,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg40": {
+     "left": 58,
+     "right": 64,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg54": {
+     "left": 4,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg57": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg70": {
+     "left": 6,
+     "right": 7,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg74_a": {
+     "left": 23,
+     "right": 20,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg74_b": {
+     "left": 16,
+     "right": 10,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg88": {
+     "left": 1,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg93": {
+     "left": 14,
+     "right": 10,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg97": {
+     "left": 0,
+     "right": 8,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNg98": {
+     "left": 0,
+     "right": 12,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge004": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge036": {
+     "left": 7,
+     "right": 6,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge037": {
+     "left": 1,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge038": {
+     "left": 0,
+     "right": 12,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge041": {
+     "left": 7,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge047": {
+     "left": 8,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge053": {
+     "left": 44,
+     "right": 40,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge054": {
+     "left": 0,
+     "right": 15,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge083": {
+     "left": 7,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge099": {
+     "left": 26,
+     "right": 25,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge119": {
+     "left": 48,
+     "right": 71,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge124": {
+     "left": 3,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge131": {
+     "left": 1,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp01": {
+     "left": 66,
+     "right": 119,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp02": {
+     "left": 0,
+     "right": 72,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp04": {
+     "left": 0,
+     "right": 113,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp05": {
+     "left": 0,
+     "right": 70,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp06": {
+     "left": 36,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp07": {
+     "left": 0,
+     "right": 14,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp08": {
+     "left": 4,
+     "right": 7,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp10": {
+     "left": 7,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp102": {
+     "left": 9,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp103": {
+     "left": 24,
+     "right": 100,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp11": {
+     "left": 0,
+     "right": 70,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp13": {
+     "left": 0,
+     "right": 3,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp18": {
+     "left": 37,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp27": {
+     "left": 4,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp29": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp31": {
+     "left": 18,
+     "right": 8,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp34": {
+     "left": 38,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp35": {
+     "left": 0,
+     "right": 2,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp45": {
+     "left": 0,
+     "right": 9,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp50": {
+     "left": 16,
+     "right": 21,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "DNp55": {
+     "left": 0,
+     "right": 19,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp57": {
+     "left": 3,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp70": {
+     "left": 62,
+     "right": 79,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNp71": {
+     "left": 0,
+     "right": 1,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe014": {
+     "left": 10,
+     "right": 0,
+     "n_left": 2,
+     "n_right": 2
+    },
+    "DNpe016": {
+     "left": 21,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe017": {
+     "left": 12,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe019": {
+     "left": 1,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe020": {
+     "left": 7,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe022": {
+     "left": 16,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe023": {
+     "left": 21,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe024": {
+     "left": 0,
+     "right": 18,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe025": {
+     "left": 0,
+     "right": 18,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe037": {
+     "left": 0,
+     "right": 10,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe042": {
+     "left": 21,
+     "right": 64,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe045": {
+     "left": 19,
+     "right": 55,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe053": {
+     "left": 16,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe056": {
+     "left": 0,
+     "right": 25,
+     "n_left": 1,
+     "n_right": 1
+    }
+   },
+   "descending_types_total": 474
+  },
+  "shuffled:left": {
+   "channels": {
+    "loom_left_lplc2": 7768,
+    "loom_left_lc4": 3888,
+    "loom_right_lplc2": 14,
+    "loom_right_lc4": 0,
+    "steer_left_dna02": 0,
+    "steer_right_dna02": 0,
+    "steer_left_dna01": 0,
+    "steer_right_dna01": 0,
+    "steer_left_dnb05": 0,
+    "steer_right_dnb05": 0,
+    "steer_left_dng13": 0,
+    "steer_right_dng13": 0,
+    "giant_fibre_left": 0,
+    "giant_fibre_right": 0
+   },
+   "super_class": {
+    "ascending": [
+     2317,
+     1,
+     1
+    ],
+    "central": [
+     32384,
+     52,
+     589
+    ],
+    "descending": [
+     1299,
+     6,
+     59
+    ],
+    "endocrine": [
+     76,
+     0,
+     0
+    ],
+    "motor": [
+     106,
+     2,
+     32
+    ],
+    "optic": [
+     77529,
+     76,
+     732
+    ],
+    "sensory": [
+     16351,
+     0,
+     0
+    ],
+    "visual_centrifugal": [
+     524,
+     4,
+     29
+    ],
+    "visual_projection": [
+     8053,
+     183,
+     11911
+    ]
+   },
+   "descending": {
+    "DNae009": {
+     "left": 10,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge056": {
+     "left": 8,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge065": {
+     "left": 1,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNge079": {
+     "left": 0,
+     "right": 14,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "DNpe020": {
+     "left": 2,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    },
+    "oviDNb": {
+     "left": 24,
+     "right": 0,
+     "n_left": 1,
+     "n_right": 1
+    }
+   },
+   "descending_types_total": 474
+  },
+  "shuffled:right": {
+   "channels": {
+    "loom_left_lplc2": 0,
+    "loom_left_lc4": 0,
+    "loom_right_lplc2": 7344,
+    "loom_right_lc4": 3600,
+    "steer_left_dna02": 0,
+    "steer_right_dna02": 0,
+    "steer_left_dna01": 0,
+    "steer_right_dna01": 0,
+    "steer_left_dnb05": 0,
+    "steer_right_dnb05": 0,
+    "steer_left_dng13": 0,
+    "steer_right_dng13": 0,
+    "giant_fibre_left": 0,
+    "giant_fibre_right": 0
+   },
+   "super_class": {
+    "ascending": [
+     2317,
+     2,
+     32
+    ],
+    "central": [
+     32384,
+     36,
+     465
+    ],
+    "descending": [
+     1299,
+     2,
+     23
+    ],
+    "endocrine": [
+     76,
+     0,
+     0
+    ],
+    "motor": [
+     106,
+     0,
+     0
+    ],
+    "optic": [
+     77529,
+     74,
+     874
+    ],
+    "sensory": [
+     16351,
+     1,
+     9
+    ],
+    "visual_centrifugal": [
+     524,
+     4,
+     29
+    ],
+    "visual_projection": [
+     8053,
+     162,
+     11064
+    ]
+   },
+   "descending": {
+    "DNg02_b": {
+     "left": 14,
+     "right": 0,
+     "n_left": 4,
+     "n_right": 3
+    },
+    "oviDNb": {
+     "left": 0,
+     "right": 9,
+     "n_left": 1,
+     "n_right": 1
+    }
+   },
+   "descending_types_total": 474
+  }
+ }
+}

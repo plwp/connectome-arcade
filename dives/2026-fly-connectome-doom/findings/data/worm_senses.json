@@ -1,0 +1,4024 @@
+{
+ "senses": {
+  "smell": [
+   "AWAL",
+   "AWAR",
+   "AWCL",
+   "AWCR",
+   "AWBL",
+   "AWBR"
+  ],
+  "taste": [
+   "ASEL",
+   "ASER"
+  ],
+  "warmth": [
+   "AFDL",
+   "AFDR"
+  ],
+  "touch": [
+   "ALML",
+   "ALMR",
+   "AVM",
+   "PLML",
+   "PLMR",
+   "FLPL",
+   "FLPR"
+  ]
+ },
+ "meant": {
+  "harsh touch (ASH)": "touch",
+  "touch on the nose (FLP)": "touch",
+  "gentle touch at the front (ALM, AVM)": "touch",
+  "gentle touch at the back (PLM)": "touch",
+  "harsh touch on the body (PVD)": "touch",
+  "a good smell (AWA, AWC)": "smell",
+  "a bad smell (AWB)": "smell",
+  "salt (ASE)": "taste",
+  "warmth (AFD)": "warmth",
+  "carbon dioxide (BAG)": null
+ },
+ "heaviest": {
+  "smell": [
+   [
+    "AIZL",
+    0.168
+   ],
+   [
+    "AIYL",
+    0.133
+   ],
+   [
+    "AIYR",
+    0.097
+   ],
+   [
+    "AIZR",
+    0.097
+   ],
+   [
+    "ADFL",
+    0.08
+   ],
+   [
+    "ADFR",
+    0.062
+   ]
+  ],
+  "taste": [
+   [
+    "AIYR",
+    0.286
+   ],
+   [
+    "AIYL",
+    0.243
+   ],
+   [
+    "AIBR",
+    0.2
+   ],
+   [
+    "AIBL",
+    0.129
+   ],
+   [
+    "AIAL",
+    0.071
+   ],
+   [
+    "AIAR",
+    0.043
+   ]
+  ],
+  "warmth": [
+   [
+    "AIYR",
+    0.619
+   ],
+   [
+    "AIYL",
+    0.333
+   ],
+   [
+    "AINR",
+    0.048
+   ],
+   [
+    "VD10",
+    0.0
+   ],
+   [
+    "VD1",
+    0.0
+   ],
+   [
+    "VC5",
+    0.0
+   ]
+  ],
+  "touch": [
+   [
+    "AVAL",
+    0.14
+   ],
+   [
+    "AVAR",
+    0.107
+   ],
+   [
+    "AVDR",
+    0.088
+   ],
+   [
+    "AVDL",
+    0.079
+   ],
+   [
+    "AVBL",
+    0.07
+   ],
+   [
+    "PVCL",
+    0.056
+   ]
+  ]
+ },
+ "ms": 500,
+ "full_hz": 100.0,
+ "draws": 20,
+ "rates": {
+  "100": {
+   "real": {
+    "harsh touch (ASH)": {
+     "lean": 0.279,
+     "drive": {
+      "smell": 0.048,
+      "taste": 0.042,
+      "warmth": 0.0,
+      "touch": 0.474
+     }
+    },
+    "touch on the nose (FLP)": {
+     "lean": 0.764,
+     "drive": {
+      "smell": 0.081,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 1.0
+     }
+    },
+    "gentle touch at the front (ALM, AVM)": {
+     "lean": 0.607,
+     "drive": {
+      "smell": 0.07,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 0.997
+     }
+    },
+    "gentle touch at the back (PLM)": {
+     "lean": 0.057,
+     "drive": {
+      "smell": 0.006,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 0.112
+     }
+    },
+    "harsh touch on the body (PVD)": {
+     "lean": 0.692,
+     "drive": {
+      "smell": 0.078,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 1.0
+     }
+    },
+    "a good smell (AWA, AWC)": {
+     "lean": 0.0,
+     "drive": {
+      "smell": 0.173,
+      "taste": 0.19,
+      "warmth": 0.287,
+      "touch": 0.002
+     }
+    },
+    "a bad smell (AWB)": {
+     "lean": 0.0,
+     "drive": {
+      "smell": 0.045,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 0.0
+     }
+    },
+    "salt (ASE)": {
+     "lean": 0.0,
+     "drive": {
+      "smell": 0.139,
+      "taste": 0.341,
+      "warmth": 0.476,
+      "touch": 0.006
+     }
+    },
+    "warmth (AFD)": {
+     "lean": 0.0,
+     "drive": {
+      "smell": 0.04,
+      "taste": 0.107,
+      "warmth": 0.217,
+      "touch": 0.0
+     }
+    },
+    "carbon dioxide (BAG)": {
+     "lean": 0.073,
+     "drive": {
+      "smell": 0.009,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 0.121
+     }
+    }
+   },
+   "shuffled": [
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.032,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.008,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.009
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.008,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.043
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.01,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.001,
+       "touch": 0.0
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.047
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.025,
+      "drive": {
+       "smell": 0.077,
+       "taste": 0.057,
+       "warmth": 0.015,
+       "touch": 0.154
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.004,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.002,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.029,
+       "taste": 0.053,
+       "warmth": 0.073,
+       "touch": 0.0
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.013
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.005,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.003,
+       "warmth": 0.004,
+       "touch": 0.0
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.023,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.007,
+       "warmth": 0.0,
+       "touch": 0.078
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.009,
+       "warmth": 0.019,
+       "touch": 0.012
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.011,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.045
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.009
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.033
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.013,
+       "warmth": 0.0,
+       "touch": 0.082
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.019,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.025,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.008
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "warmth (AFD)": {
+      "lean": -0.006,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.011
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.008
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.013,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.007,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.002,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.002,
+       "warmth": 0.002,
+       "touch": 0.005
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.002,
+      "drive": {
+       "smell": 0.018,
+       "taste": 0.062,
+       "warmth": 0.0,
+       "touch": 0.018
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.01,
+       "warmth": 0.0,
+       "touch": 0.038
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": -0.008,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.017
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.029,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.013
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.013,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.016
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.039,
+       "taste": 0.123,
+       "warmth": 0.213,
+       "touch": 0.005
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.007,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.036,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.006
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.007,
+       "warmth": 0.0,
+       "touch": 0.008
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.008,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.008,
+       "warmth": 0.01,
+       "touch": 0.004
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.034
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.014,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.041
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.016,
+      "drive": {
+       "smell": 0.013,
+       "taste": 0.016,
+       "warmth": 0.005,
+       "touch": 0.066
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.006,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.037,
+       "taste": 0.096,
+       "warmth": 0.192,
+       "touch": 0.053
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.013
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.025,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.004
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.016,
+       "warmth": 0.035,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.012
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.009
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.011
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.015,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.022
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.004
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.004
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.014,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.025
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.002,
+      "drive": {
+       "smell": 0.014,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.028
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.017,
+       "warmth": 0.0,
+       "touch": 0.024
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.007,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.036,
+      "drive": {
+       "smell": 0.059,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.018
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.004,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.072
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.002,
+       "warmth": 0.001,
+       "touch": 0.061
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.008
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.008,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.014
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.032
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.008,
+       "warmth": 0.01,
+       "touch": 0.01
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.016,
+      "drive": {
+       "smell": 0.022,
+       "taste": 0.077,
+       "warmth": 0.0,
+       "touch": 0.054
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.008
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.01,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.013,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.028
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.012,
+       "taste": 0.032,
+       "warmth": 0.0,
+       "touch": 0.014
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.016,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.011
+      }
+     },
+     "warmth (AFD)": {
+      "lean": -0.004,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.013,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.03
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.012
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.003,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.009,
+       "warmth": 0.0,
+       "touch": 0.006
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.007,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.004
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.018,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.009
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.011,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.005,
+       "warmth": 0.004,
+       "touch": 0.008
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.012
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.007,
+       "taste": 0.003,
+       "warmth": 0.0,
+       "touch": 0.033
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.079
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.01,
+      "drive": {
+       "smell": 0.022,
+       "taste": 0.006,
+       "warmth": 0.0,
+       "touch": 0.122
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.004,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.008
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.032,
+      "drive": {
+       "smell": 0.021,
+       "taste": 0.005,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.011
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.009,
+      "drive": {
+       "smell": 0.015,
+       "taste": 0.043,
+       "warmth": 0.093,
+       "touch": 0.002
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.004,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.005
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.01,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.057
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.009,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.04,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.017
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.014
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.017
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.02
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.001,
+       "touch": 0.001
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.013,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.01
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.017
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.033,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.008,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.015,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.023
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.005,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.005,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.001,
+       "touch": 0.075
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.004,
+       "warmth": 0.002,
+       "touch": 0.046
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.009,
+       "warmth": 0.004,
+       "touch": 0.065
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.043,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.017
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.013
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.02,
+       "taste": 0.07,
+       "warmth": 0.0,
+       "touch": 0.026
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.014,
+      "drive": {
+       "smell": 0.007,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.069
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.019,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.029
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.02
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": -0.002,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.018,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.017
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.005
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.004
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.002,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.004,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.023
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.005
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.005,
+       "warmth": 0.0,
+       "touch": 0.091
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.005
+      }
+     }
+    }
+   ]
+  },
+  "200": {
+   "real": {
+    "harsh touch (ASH)": {
+     "lean": 0.711,
+     "drive": {
+      "smell": 0.147,
+      "taste": 0.186,
+      "warmth": 0.0,
+      "touch": 1.0
+     }
+    },
+    "touch on the nose (FLP)": {
+     "lean": 0.823,
+     "drive": {
+      "smell": 0.087,
+      "taste": 0.002,
+      "warmth": 0.0,
+      "touch": 1.0
+     }
+    },
+    "gentle touch at the front (ALM, AVM)": {
+     "lean": 0.692,
+     "drive": {
+      "smell": 0.083,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 1.0
+     }
+    },
+    "gentle touch at the back (PLM)": {
+     "lean": 0.573,
+     "drive": {
+      "smell": 0.064,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 0.97
+     }
+    },
+    "harsh touch on the body (PVD)": {
+     "lean": 0.722,
+     "drive": {
+      "smell": 0.082,
+      "taste": 0.0,
+      "warmth": 0.0,
+      "touch": 1.0
+     }
+    },
+    "a good smell (AWA, AWC)": {
+     "lean": 0.352,
+     "drive": {
+      "smell": 0.614,
+      "taste": 0.739,
+      "warmth": 0.868,
+      "touch": 0.579
+     }
+    },
+    "a bad smell (AWB)": {
+     "lean": 0.0,
+     "drive": {
+      "smell": 0.16,
+      "taste": 0.005,
+      "warmth": 0.0,
+      "touch": 0.001
+     }
+    },
+    "salt (ASE)": {
+     "lean": 0.097,
+     "drive": {
+      "smell": 0.387,
+      "taste": 0.828,
+      "warmth": 0.983,
+      "touch": 0.184
+     }
+    },
+    "warmth (AFD)": {
+     "lean": 0.0,
+     "drive": {
+      "smell": 0.121,
+      "taste": 0.301,
+      "warmth": 0.589,
+      "touch": 0.0
+     }
+    },
+    "carbon dioxide (BAG)": {
+     "lean": 0.611,
+     "drive": {
+      "smell": 0.085,
+      "taste": 0.004,
+      "warmth": 0.0,
+      "touch": 0.973
+     }
+    }
+   },
+   "shuffled": [
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.008,
+      "drive": {
+       "smell": 0.095,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.028
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.035,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.01,
+       "warmth": 0.0,
+       "touch": 0.006
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.007,
+      "drive": {
+       "smell": 0.022,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.033
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": -0.006,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.016,
+       "taste": 0.062,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.01,
+      "drive": {
+       "smell": 0.059,
+       "taste": 0.089,
+       "warmth": 0.026,
+       "touch": 0.296
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.01,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.033,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.011,
+       "warmth": 0.023,
+       "touch": 0.0
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.005,
+      "drive": {
+       "smell": 0.008,
+       "taste": 0.008,
+       "warmth": 0.0,
+       "touch": 0.115
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.006,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.011,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.035,
+      "drive": {
+       "smell": 0.119,
+       "taste": 0.082,
+       "warmth": 0.026,
+       "touch": 0.194
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.229,
+      "drive": {
+       "smell": 0.811,
+       "taste": 0.656,
+       "warmth": 0.255,
+       "touch": 1.0
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.02,
+      "drive": {
+       "smell": 0.044,
+       "taste": 0.057,
+       "warmth": 0.01,
+       "touch": 0.072
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.014
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.012,
+      "drive": {
+       "smell": 0.007,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.084,
+       "taste": 0.151,
+       "warmth": 0.208,
+       "touch": 0.001
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.015,
+       "taste": 0.012,
+       "warmth": 0.001,
+       "touch": 0.061
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.021,
+       "taste": 0.043,
+       "warmth": 0.049,
+       "touch": 0.0
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.004
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.031,
+       "taste": 0.02,
+       "warmth": 0.005,
+       "touch": 0.112
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.009
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.044,
+      "drive": {
+       "smell": 0.205,
+       "taste": 0.271,
+       "warmth": 0.013,
+       "touch": 0.707
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.025,
+       "taste": 0.067,
+       "warmth": 0.134,
+       "touch": 0.071
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.025,
+      "drive": {
+       "smell": 0.012,
+       "taste": 0.007,
+       "warmth": 0.0,
+       "touch": 0.152
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.023
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.043
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.009,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.002,
+      "drive": {
+       "smell": 0.031,
+       "taste": 0.039,
+       "warmth": 0.0,
+       "touch": 0.186
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.215,
+      "drive": {
+       "smell": 0.468,
+       "taste": 0.719,
+       "warmth": 0.304,
+       "touch": 1.0
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.003,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.005
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.057,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.078,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.051
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.003,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.004,
+       "warmth": 0.0,
+       "touch": 0.004
+      }
+     },
+     "warmth (AFD)": {
+      "lean": -0.021,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.008,
+      "drive": {
+       "smell": 0.026,
+       "taste": 0.058,
+       "warmth": 0.008,
+       "touch": 0.134
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.005,
+       "warmth": 0.0,
+       "touch": 0.064
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.019,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.043,
+       "warmth": 0.0,
+       "touch": 0.064
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.01,
+      "drive": {
+       "smell": 0.019,
+       "taste": 0.033,
+       "warmth": 0.02,
+       "touch": 0.082
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.016,
+      "drive": {
+       "smell": 0.046,
+       "taste": 0.155,
+       "warmth": 0.0,
+       "touch": 0.074
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.034,
+       "taste": 0.062,
+       "warmth": 0.0,
+       "touch": 0.296
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": -0.026,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.011,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.013
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.043
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.014,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.019
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.008,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.007,
+       "warmth": 0.0,
+       "touch": 0.031
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.07,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.018
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.041
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.039,
+      "drive": {
+       "smell": 0.01,
+       "taste": 0.006,
+       "warmth": 0.001,
+       "touch": 0.091
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.007,
+       "warmth": 0.0,
+       "touch": 0.014
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.102,
+       "taste": 0.303,
+       "warmth": 0.493,
+       "touch": 0.035
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.029,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.013,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.004,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.001,
+       "warmth": 0.003,
+       "touch": 0.037
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.072,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.05
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.054,
+       "warmth": 0.0,
+       "touch": 0.084
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.023,
+      "drive": {
+       "smell": 0.038,
+       "taste": 0.053,
+       "warmth": 0.072,
+       "touch": 0.05
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.014,
+      "drive": {
+       "smell": 0.019,
+       "taste": 0.007,
+       "warmth": 0.005,
+       "touch": 0.178
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.044,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.01,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.021,
+       "warmth": 0.0,
+       "touch": 0.114
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.009,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.001,
+       "warmth": 0.001,
+       "touch": 0.004
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.009,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.119,
+      "drive": {
+       "smell": 0.565,
+       "taste": 0.591,
+       "warmth": 0.259,
+       "touch": 0.976
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.02,
+       "taste": 0.043,
+       "warmth": 0.001,
+       "touch": 0.015
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.031,
+      "drive": {
+       "smell": 0.301,
+       "taste": 0.485,
+       "warmth": 0.627,
+       "touch": 0.572
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.022,
+      "drive": {
+       "smell": 0.117,
+       "taste": 0.147,
+       "warmth": 0.064,
+       "touch": 0.276
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.078,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.012,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.021
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.006,
+      "drive": {
+       "smell": 0.039,
+       "taste": 0.11,
+       "warmth": 0.238,
+       "touch": 0.004
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.007,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.058
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.011,
+       "warmth": 0.0,
+       "touch": 0.038
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.006,
+      "drive": {
+       "smell": 0.014,
+       "taste": 0.017,
+       "warmth": 0.0,
+       "touch": 0.034
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.008,
+       "taste": 0.031,
+       "warmth": 0.0,
+       "touch": 0.005
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.036,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.024,
+       "warmth": 0.0,
+       "touch": 0.072
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.003,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.016
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.014,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.031
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.01,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.067
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.012,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.026
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.027,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.004,
+       "warmth": 0.0,
+       "touch": 0.067
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.017
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.005,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.002,
+      "drive": {
+       "smell": 0.071,
+       "taste": 0.026,
+       "warmth": 0.0,
+       "touch": 0.212
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.014,
+      "drive": {
+       "smell": 0.033,
+       "taste": 0.06,
+       "warmth": 0.0,
+       "touch": 0.081
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.025,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.085,
+      "drive": {
+       "smell": 0.14,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.07
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.013,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.041,
+      "drive": {
+       "smell": 0.038,
+       "taste": 0.033,
+       "warmth": 0.0,
+       "touch": 0.361
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.065,
+      "drive": {
+       "smell": 0.105,
+       "taste": 0.148,
+       "warmth": 0.044,
+       "touch": 0.618
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.004,
+       "warmth": 0.0,
+       "touch": 0.068
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.038
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.012
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.032,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.073
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.011,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.111
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.009,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.013
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.001,
+      "drive": {
+       "smell": 0.031,
+       "taste": 0.054,
+       "warmth": 0.072,
+       "touch": 0.059
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.031,
+      "drive": {
+       "smell": 0.087,
+       "taste": 0.201,
+       "warmth": 0.0,
+       "touch": 0.26
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.004,
+       "warmth": 0.0,
+       "touch": 0.069
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.008,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.036,
+      "drive": {
+       "smell": 0.017,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.015
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.041,
+      "drive": {
+       "smell": 0.01,
+       "taste": 0.006,
+       "warmth": 0.0,
+       "touch": 0.196
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.037,
+       "taste": 0.094,
+       "warmth": 0.0,
+       "touch": 0.061
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.036,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.042
+      }
+     },
+     "warmth (AFD)": {
+      "lean": -0.017,
+      "drive": {
+       "smell": 0.016,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.004,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.006,
+      "drive": {
+       "smell": 0.072,
+       "taste": 0.03,
+       "warmth": 0.0,
+       "touch": 0.182
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.013,
+      "drive": {
+       "smell": 0.061,
+       "taste": 0.048,
+       "warmth": 0.0,
+       "touch": 0.179
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.009,
+      "drive": {
+       "smell": 0.041,
+       "taste": 0.079,
+       "warmth": 0.0,
+       "touch": 0.131
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.004,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.012
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.014,
+      "drive": {
+       "smell": 0.022,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.045
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.015,
+      "drive": {
+       "smell": 0.011,
+       "taste": 0.003,
+       "warmth": 0.0,
+       "touch": 0.019
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.012
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.027,
+      "drive": {
+       "smell": 0.005,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.037
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.011,
+       "taste": 0.015,
+       "warmth": 0.0,
+       "touch": 0.017
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.034,
+      "drive": {
+       "smell": 0.039,
+       "taste": 0.078,
+       "warmth": 0.053,
+       "touch": 0.097
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.016,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.096
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.017,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.02
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.003,
+      "drive": {
+       "smell": 0.024,
+       "taste": 0.009,
+       "warmth": 0.0,
+       "touch": 0.131
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.036,
+      "drive": {
+       "smell": 0.174,
+       "taste": 0.111,
+       "warmth": 0.038,
+       "touch": 0.621
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.01
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.033,
+      "drive": {
+       "smell": 0.283,
+       "taste": 0.251,
+       "warmth": 0.099,
+       "touch": 0.823
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.015,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": -0.012,
+      "drive": {
+       "smell": 0.027,
+       "taste": 0.002,
+       "warmth": 0.0,
+       "touch": 0.176
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.018
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.073,
+      "drive": {
+       "smell": 0.046,
+       "taste": 0.011,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.014,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.034
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.027,
+      "drive": {
+       "smell": 0.047,
+       "taste": 0.133,
+       "warmth": 0.289,
+       "touch": 0.044
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.017,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.01,
+       "warmth": 0.0,
+       "touch": 0.01
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.021
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.007,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.021
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.028,
+      "drive": {
+       "smell": 0.017,
+       "taste": 0.01,
+       "warmth": 0.004,
+       "touch": 0.15
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.004,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.014,
+       "warmth": 0.0,
+       "touch": 0.032
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.037
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.033,
+      "drive": {
+       "smell": 0.016,
+       "taste": 0.102,
+       "warmth": 0.0,
+       "touch": 0.026
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.003,
+      "drive": {
+       "smell": 0.011,
+       "taste": 0.019,
+       "warmth": 0.014,
+       "touch": 0.107
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.001,
+       "warmth": 0.001,
+       "touch": 0.046
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.014,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.043
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.009,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.063
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.007,
+       "taste": 0.011,
+       "warmth": 0.023,
+       "touch": 0.019
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.042,
+      "drive": {
+       "smell": 0.014,
+       "taste": 0.026,
+       "warmth": 0.0,
+       "touch": 0.057
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.004,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.084
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": -0.009,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.005
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.016,
+       "taste": 0.088,
+       "warmth": 0.0,
+       "touch": 0.023
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.023,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.024
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.025,
+      "drive": {
+       "smell": 0.006,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.057
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.007
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.01,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.007,
+       "taste": 0.027,
+       "warmth": 0.0,
+       "touch": 0.036
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": -0.029,
+      "drive": {
+       "smell": 0.107,
+       "taste": 0.132,
+       "warmth": 0.188,
+       "touch": 0.553
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.096,
+       "taste": 0.137,
+       "warmth": 0.172,
+       "touch": 0.453
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": -0.009,
+      "drive": {
+       "smell": 0.028,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.005
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.004,
+      "drive": {
+       "smell": 0.082,
+       "taste": 0.146,
+       "warmth": 0.168,
+       "touch": 0.373
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.005,
+      "drive": {
+       "smell": 0.137,
+       "taste": 0.033,
+       "warmth": 0.0,
+       "touch": 0.085
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.015,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.053
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.0,
+      "drive": {
+       "smell": 0.048,
+       "taste": 0.163,
+       "warmth": 0.002,
+       "touch": 0.081
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.008,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.001
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": -0.017,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.029
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.023,
+      "drive": {
+       "smell": 0.53,
+       "taste": 0.527,
+       "warmth": 0.089,
+       "touch": 0.913
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.01
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.003,
+       "warmth": 0.0,
+       "touch": 0.004
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": 0.064,
+      "drive": {
+       "smell": 0.019,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.104
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": -0.004,
+      "drive": {
+       "smell": 0.052,
+       "taste": 0.067,
+       "warmth": 0.0,
+       "touch": 0.222
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": -0.01,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.002
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.035,
+      "drive": {
+       "smell": 0.099,
+       "taste": 0.098,
+       "warmth": 0.007,
+       "touch": 0.271
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.003
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.01,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.004,
+       "warmth": 0.0,
+       "touch": 0.052
+      }
+     }
+    },
+    {
+     "harsh touch (ASH)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.003,
+       "taste": 0.011,
+       "warmth": 0.0,
+       "touch": 0.023
+      }
+     },
+     "touch on the nose (FLP)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.001,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.02
+      }
+     },
+     "gentle touch at the front (ALM, AVM)": {
+      "lean": 0.01,
+      "drive": {
+       "smell": 0.062,
+       "taste": 0.016,
+       "warmth": 0.001,
+       "touch": 0.106
+      }
+     },
+     "gentle touch at the back (PLM)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.002,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.039
+      }
+     },
+     "harsh touch on the body (PVD)": {
+      "lean": -0.014,
+      "drive": {
+       "smell": 0.0,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.006
+      }
+     },
+     "a good smell (AWA, AWC)": {
+      "lean": 0.019,
+      "drive": {
+       "smell": 0.036,
+       "taste": 0.042,
+       "warmth": 0.0,
+       "touch": 0.152
+      }
+     },
+     "a bad smell (AWB)": {
+      "lean": 0.003,
+      "drive": {
+       "smell": 0.004,
+       "taste": 0.0,
+       "warmth": 0.0,
+       "touch": 0.0
+      }
+     },
+     "salt (ASE)": {
+      "lean": -0.001,
+      "drive": {
+       "smell": 0.014,
+       "taste": 0.003,
+       "warmth": 0.0,
+       "touch": 0.019
+      }
+     },
+     "warmth (AFD)": {
+      "lean": 0.02,
+      "drive": {
+       "smell": 0.053,
+       "taste": 0.112,
+       "warmth": 0.004,
+       "touch": 0.362
+      }
+     },
+     "carbon dioxide (BAG)": {
+      "lean": 0.0,
+      "drive": {
+       "smell": 0.009,
+       "taste": 0.001,
+       "warmth": 0.0,
+       "touch": 0.05
+      }
+     }
+    }
+   ]
+  }
+ }
+}

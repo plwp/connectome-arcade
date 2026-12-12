@@ -1,0 +1,450 @@
+{"arm": "still", "seed": 11, "survived": 101, "left": 0, "stay": 101, "right": 0}
+{"arm": "still", "seed": 12, "survived": 109, "left": 0, "stay": 109, "right": 0}
+{"arm": "still", "seed": 13, "survived": 108, "left": 0, "stay": 108, "right": 0}
+{"arm": "still", "seed": 14, "survived": 124, "left": 0, "stay": 124, "right": 0}
+{"arm": "still", "seed": 15, "survived": 128, "left": 0, "stay": 128, "right": 0}
+{"arm": "still", "seed": 16, "survived": 176, "left": 0, "stay": 176, "right": 0}
+{"arm": "still", "seed": 17, "survived": 152, "left": 0, "stay": 152, "right": 0}
+{"arm": "still", "seed": 18, "survived": 113, "left": 0, "stay": 113, "right": 0}
+{"arm": "still", "seed": 19, "survived": 101, "left": 0, "stay": 101, "right": 0}
+{"arm": "still", "seed": 20, "survived": 111, "left": 0, "stay": 111, "right": 0}
+{"arm": "still", "seed": 21, "survived": 161, "left": 0, "stay": 161, "right": 0}
+{"arm": "still", "seed": 22, "survived": 118, "left": 0, "stay": 118, "right": 0}
+{"arm": "still", "seed": 23, "survived": 140, "left": 0, "stay": 140, "right": 0}
+{"arm": "still", "seed": 24, "survived": 92, "left": 0, "stay": 92, "right": 0}
+{"arm": "still", "seed": 25, "survived": 92, "left": 0, "stay": 92, "right": 0}
+{"arm": "still", "seed": 26, "survived": 199, "left": 0, "stay": 199, "right": 0}
+{"arm": "still", "seed": 27, "survived": 174, "left": 0, "stay": 174, "right": 0}
+{"arm": "still", "seed": 28, "survived": 138, "left": 0, "stay": 138, "right": 0}
+{"arm": "still", "seed": 29, "survived": 267, "left": 0, "stay": 267, "right": 0}
+{"arm": "still", "seed": 30, "survived": 126, "left": 0, "stay": 126, "right": 0}
+{"arm": "random", "seed": 11, "survived": 100, "left": 31, "stay": 31, "right": 38}
+{"arm": "random", "seed": 12, "survived": 238, "left": 76, "stay": 62, "right": 100}
+{"arm": "random", "seed": 13, "survived": 106, "left": 29, "stay": 30, "right": 47}
+{"arm": "random", "seed": 14, "survived": 177, "left": 57, "stay": 44, "right": 76}
+{"arm": "random", "seed": 15, "survived": 127, "left": 39, "stay": 41, "right": 47}
+{"arm": "random", "seed": 16, "survived": 289, "left": 104, "stay": 90, "right": 95}
+{"arm": "random", "seed": 17, "survived": 155, "left": 50, "stay": 62, "right": 43}
+{"arm": "random", "seed": 18, "survived": 112, "left": 32, "stay": 35, "right": 45}
+{"arm": "random", "seed": 19, "survived": 100, "left": 25, "stay": 40, "right": 35}
+{"arm": "random", "seed": 20, "survived": 177, "left": 63, "stay": 67, "right": 47}
+{"arm": "random", "seed": 31, "survived": 304, "left": 95, "stay": 117, "right": 92}
+{"arm": "random", "seed": 32, "survived": 116, "left": 34, "stay": 47, "right": 35}
+{"arm": "random", "seed": 33, "survived": 249, "left": 79, "stay": 95, "right": 75}
+{"arm": "random", "seed": 34, "survived": 118, "left": 40, "stay": 37, "right": 41}
+{"arm": "random", "seed": 35, "survived": 294, "left": 114, "stay": 85, "right": 95}
+{"arm": "random", "seed": 36, "survived": 114, "left": 38, "stay": 45, "right": 31}
+{"arm": "random", "seed": 37, "survived": 102, "left": 39, "stay": 26, "right": 37}
+{"arm": "random", "seed": 38, "survived": 134, "left": 45, "stay": 50, "right": 39}
+{"arm": "random", "seed": 39, "survived": 98, "left": 30, "stay": 35, "right": 33}
+{"arm": "random", "seed": 40, "survived": 177, "left": 62, "stay": 60, "right": 55}
+{"arm": "still", "seed": 1, "survived": 118, "left": 0, "stay": 118, "right": 0}
+{"arm": "still", "seed": 2, "survived": 121, "left": 0, "stay": 121, "right": 0}
+{"arm": "still", "seed": 3, "survived": 252, "left": 0, "stay": 252, "right": 0}
+{"arm": "still", "seed": 4, "survived": 155, "left": 0, "stay": 155, "right": 0}
+{"arm": "still", "seed": 5, "survived": 95, "left": 0, "stay": 95, "right": 0}
+{"arm": "still", "seed": 6, "survived": 159, "left": 0, "stay": 159, "right": 0}
+{"arm": "still", "seed": 7, "survived": 251, "left": 0, "stay": 251, "right": 0}
+{"arm": "still", "seed": 8, "survived": 232, "left": 0, "stay": 232, "right": 0}
+{"arm": "still", "seed": 9, "survived": 216, "left": 0, "stay": 216, "right": 0}
+{"arm": "still", "seed": 10, "survived": 179, "left": 0, "stay": 179, "right": 0}
+{"arm": "random", "seed": 41, "survived": 238, "left": 73, "stay": 73, "right": 92}
+{"arm": "random", "seed": 42, "survived": 241, "left": 71, "stay": 85, "right": 85}
+{"arm": "random", "seed": 43, "survived": 322, "left": 95, "stay": 109, "right": 118}
+{"arm": "random", "seed": 44, "survived": 227, "left": 77, "stay": 70, "right": 80}
+{"arm": "random", "seed": 45, "survived": 290, "left": 92, "stay": 95, "right": 103}
+{"arm": "random", "seed": 46, "survived": 164, "left": 53, "stay": 59, "right": 52}
+{"arm": "random", "seed": 47, "survived": 116, "left": 42, "stay": 37, "right": 37}
+{"arm": "random", "seed": 48, "survived": 118, "left": 38, "stay": 41, "right": 39}
+{"arm": "random", "seed": 49, "survived": 109, "left": 37, "stay": 41, "right": 31}
+{"arm": "random", "seed": 50, "survived": 201, "left": 63, "stay": 76, "right": 62}
+{"arm": "random", "seed": 21, "survived": 239, "left": 81, "stay": 77, "right": 81}
+{"arm": "random", "seed": 22, "survived": 223, "left": 72, "stay": 76, "right": 75}
+{"arm": "random", "seed": 23, "survived": 146, "left": 55, "stay": 50, "right": 41}
+{"arm": "random", "seed": 24, "survived": 92, "left": 27, "stay": 34, "right": 31}
+{"arm": "random", "seed": 25, "survived": 152, "left": 57, "stay": 49, "right": 46}
+{"arm": "random", "seed": 26, "survived": 256, "left": 87, "stay": 77, "right": 92}
+{"arm": "random", "seed": 27, "survived": 215, "left": 78, "stay": 62, "right": 75}
+{"arm": "random", "seed": 28, "survived": 188, "left": 55, "stay": 58, "right": 75}
+{"arm": "random", "seed": 29, "survived": 284, "left": 96, "stay": 99, "right": 89}
+{"arm": "random", "seed": 30, "survived": 286, "left": 96, "stay": 114, "right": 76}
+{"arm": "random", "seed": 1, "survived": 205, "left": 62, "stay": 67, "right": 76}
+{"arm": "random", "seed": 2, "survived": 121, "left": 32, "stay": 47, "right": 42}
+{"arm": "random", "seed": 3, "survived": 292, "left": 99, "stay": 98, "right": 95}
+{"arm": "random", "seed": 4, "survived": 224, "left": 69, "stay": 85, "right": 70}
+{"arm": "random", "seed": 5, "survived": 124, "left": 48, "stay": 33, "right": 43}
+{"arm": "random", "seed": 6, "survived": 160, "left": 49, "stay": 56, "right": 55}
+{"arm": "random", "seed": 7, "survived": 359, "left": 105, "stay": 125, "right": 129}
+{"arm": "random", "seed": 8, "survived": 223, "left": 75, "stay": 81, "right": 67}
+{"arm": "random", "seed": 9, "survived": 453, "left": 148, "stay": 140, "right": 165}
+{"arm": "random", "seed": 10, "survived": 180, "left": 60, "stay": 60, "right": 60}
+{"arm": "still", "seed": 31, "survived": 128, "left": 0, "stay": 128, "right": 0}
+{"arm": "still", "seed": 32, "survived": 115, "left": 0, "stay": 115, "right": 0}
+{"arm": "still", "seed": 33, "survived": 101, "left": 0, "stay": 101, "right": 0}
+{"arm": "still", "seed": 34, "survived": 115, "left": 0, "stay": 115, "right": 0}
+{"arm": "still", "seed": 35, "survived": 214, "left": 0, "stay": 214, "right": 0}
+{"arm": "still", "seed": 36, "survived": 115, "left": 0, "stay": 115, "right": 0}
+{"arm": "still", "seed": 37, "survived": 101, "left": 0, "stay": 101, "right": 0}
+{"arm": "still", "seed": 38, "survived": 131, "left": 0, "stay": 131, "right": 0}
+{"arm": "still", "seed": 39, "survived": 98, "left": 0, "stay": 98, "right": 0}
+{"arm": "still", "seed": 40, "survived": 128, "left": 0, "stay": 128, "right": 0}
+{"arm": "still", "seed": 41, "survived": 223, "left": 0, "stay": 223, "right": 0}
+{"arm": "still", "seed": 42, "survived": 115, "left": 0, "stay": 115, "right": 0}
+{"arm": "still", "seed": 43, "survived": 206, "left": 0, "stay": 206, "right": 0}
+{"arm": "still", "seed": 44, "survived": 192, "left": 0, "stay": 192, "right": 0}
+{"arm": "still", "seed": 45, "survived": 229, "left": 0, "stay": 229, "right": 0}
+{"arm": "still", "seed": 46, "survived": 136, "left": 0, "stay": 136, "right": 0}
+{"arm": "still", "seed": 47, "survived": 115, "left": 0, "stay": 115, "right": 0}
+{"arm": "still", "seed": 48, "survived": 107, "left": 0, "stay": 107, "right": 0}
+{"arm": "still", "seed": 49, "survived": 105, "left": 0, "stay": 105, "right": 0}
+{"arm": "still", "seed": 50, "survived": 200, "left": 0, "stay": 200, "right": 0}
+{"arm": "reflex", "seed": 11, "survived": 274, "left": 62, "stay": 190, "right": 22}
+{"arm": "reflex", "seed": 12, "survived": 504, "left": 90, "stay": 293, "right": 121}
+{"arm": "reflex", "seed": 13, "survived": 301, "left": 67, "stay": 210, "right": 24}
+{"arm": "reflex", "seed": 14, "survived": 463, "left": 112, "stay": 272, "right": 79}
+{"arm": "reflex", "seed": 15, "survived": 374, "left": 66, "stay": 274, "right": 34}
+{"arm": "reflex", "seed": 16, "survived": 308, "left": 59, "stay": 220, "right": 29}
+{"arm": "reflex", "seed": 17, "survived": 329, "left": 65, "stay": 239, "right": 25}
+{"arm": "reflex", "seed": 18, "survived": 236, "left": 33, "stay": 199, "right": 4}
+{"arm": "reflex", "seed": 19, "survived": 410, "left": 77, "stay": 301, "right": 32}
+{"arm": "reflex", "seed": 20, "survived": 115, "left": 11, "stay": 98, "right": 6}
+{"arm": "reflex", "seed": 31, "survived": 350, "left": 50, "stay": 226, "right": 74}
+{"arm": "reflex", "seed": 32, "survived": 560, "left": 139, "stay": 323, "right": 98}
+{"arm": "reflex", "seed": 33, "survived": 264, "left": 37, "stay": 224, "right": 3}
+{"arm": "reflex", "seed": 34, "survived": 275, "left": 11, "stay": 218, "right": 46}
+{"arm": "reflex", "seed": 35, "survived": 587, "left": 117, "stay": 388, "right": 82}
+{"arm": "reflex", "seed": 36, "survived": 229, "left": 27, "stay": 145, "right": 57}
+{"arm": "reflex", "seed": 37, "survived": 221, "left": 38, "stay": 181, "right": 2}
+{"arm": "reflex", "seed": 38, "survived": 378, "left": 92, "stay": 231, "right": 55}
+{"arm": "reflex", "seed": 39, "survived": 279, "left": 60, "stay": 198, "right": 21}
+{"arm": "reflex", "seed": 40, "survived": 260, "left": 48, "stay": 203, "right": 9}
+{"arm": "reflex", "seed": 21, "survived": 283, "left": 60, "stay": 197, "right": 26}
+{"arm": "reflex", "seed": 22, "survived": 120, "left": 4, "stay": 108, "right": 8}
+{"arm": "reflex", "seed": 23, "survived": 256, "left": 26, "stay": 171, "right": 59}
+{"arm": "reflex", "seed": 24, "survived": 212, "left": 38, "stay": 172, "right": 2}
+{"arm": "reflex", "seed": 25, "survived": 398, "left": 105, "stay": 223, "right": 70}
+{"arm": "reflex", "seed": 26, "survived": 379, "left": 83, "stay": 247, "right": 49}
+{"arm": "reflex", "seed": 27, "survived": 527, "left": 142, "stay": 275, "right": 110}
+{"arm": "reflex", "seed": 28, "survived": 298, "left": 58, "stay": 216, "right": 24}
+{"arm": "reflex", "seed": 29, "survived": 776, "left": 189, "stay": 448, "right": 139}
+{"arm": "reflex", "seed": 30, "survived": 324, "left": 55, "stay": 247, "right": 22}
+{"arm": "reflex", "seed": 41, "survived": 407, "left": 87, "stay": 264, "right": 56}
+{"arm": "reflex", "seed": 42, "survived": 351, "left": 50, "stay": 208, "right": 93}
+{"arm": "reflex", "seed": 43, "survived": 207, "left": 5, "stay": 191, "right": 11}
+{"arm": "reflex", "seed": 44, "survived": 405, "left": 115, "stay": 216, "right": 74}
+{"arm": "reflex", "seed": 45, "survived": 489, "left": 142, "stay": 243, "right": 104}
+{"arm": "reflex", "seed": 46, "survived": 329, "left": 44, "stay": 266, "right": 19}
+{"arm": "reflex", "seed": 47, "survived": 188, "left": 11, "stay": 149, "right": 28}
+{"arm": "reflex", "seed": 48, "survived": 223, "left": 50, "stay": 158, "right": 15}
+{"arm": "reflex", "seed": 49, "survived": 593, "left": 163, "stay": 222, "right": 208}
+{"arm": "reflex", "seed": 50, "survived": 329, "left": 51, "stay": 262, "right": 16}
+{"arm": "reflex", "seed": 1, "survived": 449, "left": 94, "stay": 302, "right": 53}
+{"arm": "reflex", "seed": 2, "survived": 121, "left": 8, "stay": 109, "right": 4}
+{"arm": "reflex", "seed": 3, "survived": 689, "left": 229, "stay": 286, "right": 174}
+{"arm": "reflex", "seed": 4, "survived": 357, "left": 90, "stay": 216, "right": 51}
+{"arm": "reflex", "seed": 5, "survived": 267, "left": 31, "stay": 235, "right": 1}
+{"arm": "reflex", "seed": 6, "survived": 363, "left": 80, "stay": 247, "right": 36}
+{"arm": "reflex", "seed": 7, "survived": 587, "left": 144, "stay": 331, "right": 112}
+{"arm": "reflex", "seed": 8, "survived": 540, "left": 118, "stay": 356, "right": 66}
+{"arm": "reflex", "seed": 9, "survived": 406, "left": 56, "stay": 259, "right": 91}
+{"arm": "reflex", "seed": 10, "survived": 753, "left": 131, "stay": 528, "right": 94}
+{"arm": "cl_random", "seed": 11, "survived": 102, "left": 20, "stay": 70, "right": 12, "pulses": 18, "spikes_left": 6, "spikes_right": 4}
+{"arm": "cl_random", "seed": 12, "survived": 148, "left": 12, "stay": 132, "right": 4, "pulses": 56, "spikes_left": 3, "spikes_right": 1}
+{"arm": "cl_random", "seed": 13, "survived": 104, "left": 4, "stay": 84, "right": 16, "pulses": 20, "spikes_left": 1, "spikes_right": 4}
+{"arm": "cl_random", "seed": 14, "survived": 125, "left": 20, "stay": 83, "right": 22, "pulses": 27, "spikes_left": 6, "spikes_right": 7}
+{"arm": "cl_random", "seed": 15, "survived": 202, "left": 14, "stay": 176, "right": 12, "pulses": 143, "spikes_left": 6, "spikes_right": 4}
+{"arm": "cl_random", "seed": 16, "survived": 253, "left": 24, "stay": 197, "right": 32, "pulses": 120, "spikes_left": 9, "spikes_right": 11}
+{"arm": "cl_random", "seed": 17, "survived": 202, "left": 8, "stay": 170, "right": 24, "pulses": 27, "spikes_left": 3, "spikes_right": 7}
+{"arm": "cl_random", "seed": 18, "survived": 377, "left": 43, "stay": 281, "right": 53, "pulses": 62, "spikes_left": 13, "spikes_right": 16}
+{"arm": "cl_random", "seed": 19, "survived": 100, "left": 11, "stay": 74, "right": 15, "pulses": 17, "spikes_left": 3, "spikes_right": 4}
+{"arm": "cl_random", "seed": 20, "survived": 188, "left": 26, "stay": 131, "right": 31, "pulses": 36, "spikes_left": 9, "spikes_right": 10}
+{"arm": "cl_random", "seed": 1, "survived": 125, "left": 12, "stay": 91, "right": 22, "pulses": 2, "spikes_left": 3, "spikes_right": 6}
+{"arm": "cl_random", "seed": 2, "survived": 160, "left": 24, "stay": 120, "right": 16, "pulses": 83, "spikes_left": 7, "spikes_right": 4}
+{"arm": "cl_random", "seed": 3, "survived": 350, "left": 36, "stay": 273, "right": 41, "pulses": 252, "spikes_left": 11, "spikes_right": 13}
+{"arm": "cl_random", "seed": 4, "survived": 219, "left": 25, "stay": 162, "right": 32, "pulses": 45, "spikes_left": 9, "spikes_right": 11}
+{"arm": "cl_random", "seed": 5, "survived": 95, "left": 9, "stay": 70, "right": 16, "pulses": 22, "spikes_left": 3, "spikes_right": 4}
+{"arm": "cl_random", "seed": 6, "survived": 256, "left": 36, "stay": 193, "right": 27, "pulses": 34, "spikes_left": 12, "spikes_right": 9}
+{"arm": "cl_random", "seed": 7, "survived": 283, "left": 32, "stay": 231, "right": 20, "pulses": 170, "spikes_left": 9, "spikes_right": 5}
+{"arm": "cl_random", "seed": 8, "survived": 262, "left": 28, "stay": 208, "right": 26, "pulses": 329, "spikes_left": 9, "spikes_right": 8}
+{"arm": "cl_random", "seed": 9, "survived": 172, "left": 25, "stay": 128, "right": 19, "pulses": 124, "spikes_left": 7, "spikes_right": 5}
+{"arm": "cl_random", "seed": 10, "survived": 286, "left": 13, "stay": 229, "right": 44, "pulses": 54, "spikes_left": 5, "spikes_right": 14}
+{"arm": "cl_random", "seed": 21, "survived": 267, "left": 28, "stay": 214, "right": 25, "pulses": 47, "spikes_left": 8, "spikes_right": 7}
+{"arm": "cl_random", "seed": 22, "survived": 116, "left": 12, "stay": 88, "right": 16, "pulses": 26, "spikes_left": 3, "spikes_right": 4}
+{"arm": "cl_random", "seed": 23, "survived": 315, "left": 31, "stay": 222, "right": 62, "pulses": 206, "spikes_left": 11, "spikes_right": 19}
+{"arm": "cl_random", "seed": 24, "survived": 92, "left": 12, "stay": 72, "right": 8, "pulses": 19, "spikes_left": 3, "spikes_right": 2}
+{"arm": "cl_random", "seed": 25, "survived": 92, "left": 5, "stay": 75, "right": 12, "pulses": 16, "spikes_left": 2, "spikes_right": 3}
+{"arm": "cl_random", "seed": 26, "survived": 403, "left": 69, "stay": 303, "right": 31, "pulses": 45, "spikes_left": 22, "spikes_right": 11}
+{"arm": "cl_random", "seed": 27, "survived": 259, "left": 28, "stay": 188, "right": 43, "pulses": 190, "spikes_left": 10, "spikes_right": 14}
+{"arm": "cl_random", "seed": 28, "survived": 145, "left": 20, "stay": 119, "right": 6, "pulses": 31, "spikes_left": 7, "spikes_right": 3}
+{"arm": "cl_random", "seed": 29, "survived": 334, "left": 17, "stay": 287, "right": 30, "pulses": 260, "spikes_left": 5, "spikes_right": 9}
+{"arm": "cl_random", "seed": 30, "survived": 332, "left": 29, "stay": 265, "right": 38, "pulses": 70, "spikes_left": 11, "spikes_right": 13}
+{"arm": "cl_random", "seed": 31, "survived": 236, "left": 47, "stay": 169, "right": 20, "pulses": 37, "spikes_left": 16, "spikes_right": 8}
+{"arm": "cl_random", "seed": 32, "survived": 332, "left": 20, "stay": 280, "right": 32, "pulses": 71, "spikes_left": 7, "spikes_right": 10}
+{"arm": "cl_random", "seed": 33, "survived": 243, "left": 28, "stay": 187, "right": 28, "pulses": 39, "spikes_left": 7, "spikes_right": 7}
+{"arm": "cl_random", "seed": 34, "survived": 256, "left": 34, "stay": 191, "right": 31, "pulses": 64, "spikes_left": 11, "spikes_right": 11}
+{"arm": "cl_random", "seed": 35, "survived": 454, "left": 59, "stay": 349, "right": 46, "pulses": 136, "spikes_left": 17, "spikes_right": 14}
+{"arm": "cl_random", "seed": 36, "survived": 271, "left": 20, "stay": 208, "right": 43, "pulses": 32, "spikes_left": 6, "spikes_right": 11}
+{"arm": "cl_random", "seed": 37, "survived": 100, "left": 3, "stay": 89, "right": 8, "pulses": 25, "spikes_left": 2, "spikes_right": 4}
+{"arm": "cl_random", "seed": 38, "survived": 133, "left": 18, "stay": 98, "right": 17, "pulses": 106, "spikes_left": 6, "spikes_right": 5}
+{"arm": "cl_random", "seed": 39, "survived": 171, "left": 8, "stay": 143, "right": 20, "pulses": 27, "spikes_left": 3, "spikes_right": 6}
+{"arm": "cl_random", "seed": 40, "survived": 189, "left": 18, "stay": 143, "right": 28, "pulses": 96, "spikes_left": 6, "spikes_right": 9}
+{"arm": "cl_random", "seed": 41, "survived": 227, "left": 31, "stay": 175, "right": 21, "pulses": 93, "spikes_left": 9, "spikes_right": 6}
+{"arm": "cl_random", "seed": 42, "survived": 234, "left": 28, "stay": 182, "right": 24, "pulses": 194, "spikes_left": 8, "spikes_right": 7}
+{"arm": "cl_random", "seed": 43, "survived": 297, "left": 29, "stay": 232, "right": 36, "pulses": 173, "spikes_left": 9, "spikes_right": 10}
+{"arm": "cl_random", "seed": 44, "survived": 263, "left": 32, "stay": 204, "right": 27, "pulses": 135, "spikes_left": 11, "spikes_right": 9}
+{"arm": "cl_random", "seed": 45, "survived": 355, "left": 58, "stay": 255, "right": 42, "pulses": 223, "spikes_left": 15, "spikes_right": 11}
+{"arm": "cl_random", "seed": 46, "survived": 163, "left": 13, "stay": 129, "right": 21, "pulses": 194, "spikes_left": 4, "spikes_right": 6}
+{"arm": "cl_random", "seed": 47, "survived": 202, "left": 34, "stay": 150, "right": 18, "pulses": 48, "spikes_left": 11, "spikes_right": 7}
+{"arm": "cl_random", "seed": 48, "survived": 247, "left": 17, "stay": 209, "right": 21, "pulses": 49, "spikes_left": 5, "spikes_right": 6}
+{"arm": "cl_random", "seed": 49, "survived": 201, "left": 30, "stay": 140, "right": 31, "pulses": 23, "spikes_left": 10, "spikes_right": 10}
+{"arm": "cl_random", "seed": 50, "survived": 384, "left": 49, "stay": 292, "right": 43, "pulses": 264, "spikes_left": 15, "spikes_right": 14}
+{"arm": "fly", "seed": 11, "survived": 101, "left": 3, "stay": 98, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 12, "survived": 246, "left": 0, "stay": 210, "right": 36, "pulses": 31, "spikes_left": 0, "spikes_right": 11}
+{"arm": "fly", "seed": 13, "survived": 113, "left": 8, "stay": 105, "right": 0, "pulses": 18, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 14, "survived": 293, "left": 7, "stay": 240, "right": 46, "pulses": 99, "spikes_left": 4, "spikes_right": 20}
+{"arm": "fly", "seed": 15, "survived": 242, "left": 40, "stay": 202, "right": 0, "pulses": 145, "spikes_left": 24, "spikes_right": 0}
+{"arm": "fly", "seed": 16, "survived": 237, "left": 32, "stay": 205, "right": 0, "pulses": 96, "spikes_left": 16, "spikes_right": 0}
+{"arm": "fly", "seed": 17, "survived": 152, "left": 3, "stay": 149, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 18, "survived": 113, "left": 3, "stay": 110, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 19, "survived": 101, "left": 3, "stay": 98, "right": 0, "pulses": 21, "spikes_left": 2, "spikes_right": 0}
+{"arm": "fly", "seed": 20, "survived": 115, "left": 8, "stay": 105, "right": 2, "pulses": 37, "spikes_left": 3, "spikes_right": 1}
+{"arm": "fly_steer4", "seed": 11, "survived": 101, "left": 5, "stay": 96, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 12, "survived": 242, "left": 13, "stay": 181, "right": 48, "pulses": 40, "spikes_left": 11, "spikes_right": 53}
+{"arm": "fly_steer4", "seed": 13, "survived": 297, "left": 60, "stay": 222, "right": 15, "pulses": 78, "spikes_left": 63, "spikes_right": 38}
+{"arm": "fly_steer4", "seed": 14, "survived": 225, "left": 10, "stay": 162, "right": 53, "pulses": 68, "spikes_left": 22, "spikes_right": 78}
+{"arm": "fly_steer4", "seed": 15, "survived": 241, "left": 56, "stay": 167, "right": 18, "pulses": 137, "spikes_left": 82, "spikes_right": 53}
+{"arm": "fly_steer4", "seed": 16, "survived": 238, "left": 51, "stay": 178, "right": 9, "pulses": 105, "spikes_left": 90, "spikes_right": 34}
+{"arm": "fly_steer4", "seed": 17, "survived": 152, "left": 5, "stay": 147, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 18, "survived": 113, "left": 5, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 19, "survived": 101, "left": 5, "stay": 96, "right": 0, "pulses": 21, "spikes_left": 11, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 20, "survived": 116, "left": 9, "stay": 101, "right": 6, "pulses": 26, "spikes_left": 14, "spikes_right": 13}
+{"arm": "fly", "seed": 21, "survived": 161, "left": 3, "stay": 158, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 22, "survived": 120, "left": 0, "stay": 116, "right": 4, "pulses": 51, "spikes_left": 0, "spikes_right": 1}
+{"arm": "fly", "seed": 23, "survived": 276, "left": 4, "stay": 232, "right": 40, "pulses": 61, "spikes_left": 1, "spikes_right": 12}
+{"arm": "fly", "seed": 24, "survived": 92, "left": 3, "stay": 89, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 25, "survived": 92, "left": 3, "stay": 89, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 26, "survived": 200, "left": 9, "stay": 187, "right": 4, "pulses": 73, "spikes_left": 5, "spikes_right": 2}
+{"arm": "fly", "seed": 27, "survived": 323, "left": 17, "stay": 302, "right": 4, "pulses": 72, "spikes_left": 8, "spikes_right": 1}
+{"arm": "fly", "seed": 28, "survived": 212, "left": 13, "stay": 199, "right": 0, "pulses": 56, "spikes_left": 10, "spikes_right": 0}
+{"arm": "fly", "seed": 29, "survived": 402, "left": 37, "stay": 343, "right": 22, "pulses": 178, "spikes_left": 19, "spikes_right": 9}
+{"arm": "fly", "seed": 30, "survived": 291, "left": 41, "stay": 250, "right": 0, "pulses": 144, "spikes_left": 30, "spikes_right": 0}
+{"arm": "fly", "seed": 31, "survived": 352, "left": 9, "stay": 297, "right": 46, "pulses": 139, "spikes_left": 3, "spikes_right": 19}
+{"arm": "fly", "seed": 32, "survived": 265, "left": 1, "stay": 237, "right": 27, "pulses": 80, "spikes_left": 1, "spikes_right": 8}
+{"arm": "fly", "seed": 33, "survived": 101, "left": 3, "stay": 98, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 34, "survived": 210, "left": 0, "stay": 179, "right": 31, "pulses": 47, "spikes_left": 0, "spikes_right": 12}
+{"arm": "fly", "seed": 35, "survived": 293, "left": 30, "stay": 256, "right": 7, "pulses": 101, "spikes_left": 14, "spikes_right": 4}
+{"arm": "fly", "seed": 36, "survived": 344, "left": 14, "stay": 274, "right": 56, "pulses": 117, "spikes_left": 4, "spikes_right": 23}
+{"arm": "fly", "seed": 37, "survived": 101, "left": 3, "stay": 98, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 38, "survived": 254, "left": 35, "stay": 215, "right": 4, "pulses": 104, "spikes_left": 19, "spikes_right": 1}
+{"arm": "fly", "seed": 39, "survived": 98, "left": 3, "stay": 95, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 40, "survived": 244, "left": 28, "stay": 216, "right": 0, "pulses": 101, "spikes_left": 15, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 11, "survived": 101, "left": 0, "stay": 98, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 12, "survived": 109, "left": 7, "stay": 102, "right": 0, "pulses": 19, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 13, "survived": 108, "left": 0, "stay": 101, "right": 7, "pulses": 23, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 14, "survived": 124, "left": 7, "stay": 117, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 15, "survived": 128, "left": 0, "stay": 121, "right": 7, "pulses": 71, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 16, "survived": 246, "left": 33, "stay": 199, "right": 14, "pulses": 197, "spikes_left": 10, "spikes_right": 11}
+{"arm": "fly_mirror", "seed": 17, "survived": 152, "left": 0, "stay": 149, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 18, "survived": 113, "left": 0, "stay": 110, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 19, "survived": 101, "left": 0, "stay": 98, "right": 3, "pulses": 21, "spikes_left": 0, "spikes_right": 2}
+{"arm": "fly_mirror", "seed": 20, "survived": 111, "left": 0, "stay": 104, "right": 7, "pulses": 26, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_steer4", "seed": 21, "survived": 161, "left": 5, "stay": 156, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 22, "survived": 119, "left": 1, "stay": 112, "right": 6, "pulses": 46, "spikes_left": 8, "spikes_right": 13}
+{"arm": "fly_steer4", "seed": 23, "survived": 290, "left": 34, "stay": 177, "right": 79, "pulses": 82, "spikes_left": 41, "spikes_right": 90}
+{"arm": "fly_steer4", "seed": 24, "survived": 92, "left": 5, "stay": 87, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 25, "survived": 92, "left": 5, "stay": 87, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 26, "survived": 467, "left": 79, "stay": 294, "right": 94, "pulses": 186, "spikes_left": 84, "spikes_right": 135}
+{"arm": "fly_steer4", "seed": 27, "survived": 473, "left": 106, "stay": 288, "right": 79, "pulses": 163, "spikes_left": 97, "spikes_right": 135}
+{"arm": "fly_steer4", "seed": 28, "survived": 271, "left": 54, "stay": 191, "right": 26, "pulses": 53, "spikes_left": 35, "spikes_right": 38}
+{"arm": "fly_steer4", "seed": 29, "survived": 415, "left": 73, "stay": 307, "right": 35, "pulses": 135, "spikes_left": 98, "spikes_right": 72}
+{"arm": "fly_steer4", "seed": 30, "survived": 200, "left": 51, "stay": 135, "right": 14, "pulses": 104, "spikes_left": 90, "spikes_right": 35}
+{"arm": "fly", "seed": 1, "survived": 381, "left": 5, "stay": 330, "right": 46, "pulses": 79, "spikes_left": 2, "spikes_right": 18}
+{"arm": "fly", "seed": 2, "survived": 121, "left": 0, "stay": 121, "right": 0, "pulses": 50, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly", "seed": 3, "survived": 528, "left": 9, "stay": 435, "right": 84, "pulses": 317, "spikes_left": 4, "spikes_right": 31}
+{"arm": "fly", "seed": 4, "survived": 233, "left": 39, "stay": 194, "right": 0, "pulses": 133, "spikes_left": 24, "spikes_right": 0}
+{"arm": "fly", "seed": 5, "survived": 95, "left": 3, "stay": 92, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 6, "survived": 159, "left": 6, "stay": 153, "right": 0, "pulses": 26, "spikes_left": 5, "spikes_right": 0}
+{"arm": "fly", "seed": 7, "survived": 468, "left": 16, "stay": 376, "right": 76, "pulses": 335, "spikes_left": 5, "spikes_right": 24}
+{"arm": "fly", "seed": 8, "survived": 308, "left": 11, "stay": 279, "right": 18, "pulses": 85, "spikes_left": 4, "spikes_right": 7}
+{"arm": "fly", "seed": 9, "survived": 371, "left": 9, "stay": 303, "right": 59, "pulses": 123, "spikes_left": 4, "spikes_right": 20}
+{"arm": "fly", "seed": 10, "survived": 318, "left": 37, "stay": 257, "right": 24, "pulses": 213, "spikes_left": 18, "spikes_right": 10}
+{"arm": "fly", "seed": 41, "survived": 388, "left": 31, "stay": 325, "right": 32, "pulses": 192, "spikes_left": 20, "spikes_right": 10}
+{"arm": "fly", "seed": 42, "survived": 304, "left": 0, "stay": 252, "right": 52, "pulses": 118, "spikes_left": 0, "spikes_right": 19}
+{"arm": "fly", "seed": 43, "survived": 204, "left": 0, "stay": 200, "right": 4, "pulses": 50, "spikes_left": 0, "spikes_right": 1}
+{"arm": "fly", "seed": 44, "survived": 636, "left": 61, "stay": 498, "right": 77, "pulses": 403, "spikes_left": 26, "spikes_right": 26}
+{"arm": "fly", "seed": 45, "survived": 419, "left": 8, "stay": 318, "right": 93, "pulses": 222, "spikes_left": 2, "spikes_right": 37}
+{"arm": "fly", "seed": 46, "survived": 327, "left": 28, "stay": 299, "right": 0, "pulses": 92, "spikes_left": 12, "spikes_right": 0}
+{"arm": "fly", "seed": 47, "survived": 378, "left": 7, "stay": 316, "right": 55, "pulses": 108, "spikes_left": 3, "spikes_right": 20}
+{"arm": "fly", "seed": 48, "survived": 107, "left": 3, "stay": 104, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 49, "survived": 110, "left": 8, "stay": 102, "right": 0, "pulses": 19, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly", "seed": 50, "survived": 256, "left": 33, "stay": 223, "right": 0, "pulses": 88, "spikes_left": 17, "spikes_right": 0}
+{"arm": "fly_steer4", "seed": 31, "survived": 319, "left": 49, "stay": 172, "right": 98, "pulses": 197, "spikes_left": 75, "spikes_right": 151}
+{"arm": "fly_steer4", "seed": 32, "survived": 429, "left": 85, "stay": 266, "right": 78, "pulses": 108, "spikes_left": 60, "spikes_right": 83}
+{"arm": "fly_steer4", "seed": 33, "survived": 101, "left": 5, "stay": 96, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 34, "survived": 209, "left": 6, "stay": 169, "right": 34, "pulses": 53, "spikes_left": 16, "spikes_right": 52}
+{"arm": "fly_steer4", "seed": 35, "survived": 469, "left": 50, "stay": 343, "right": 76, "pulses": 129, "spikes_left": 64, "spikes_right": 115}
+{"arm": "fly_steer4", "seed": 36, "survived": 238, "left": 11, "stay": 183, "right": 44, "pulses": 28, "spikes_left": 6, "spikes_right": 46}
+{"arm": "fly_steer4", "seed": 37, "survived": 101, "left": 5, "stay": 96, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 38, "survived": 253, "left": 72, "stay": 133, "right": 48, "pulses": 153, "spikes_left": 111, "spikes_right": 85}
+{"arm": "fly_steer4", "seed": 39, "survived": 98, "left": 5, "stay": 93, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 40, "survived": 248, "left": 59, "stay": 169, "right": 20, "pulses": 103, "spikes_left": 92, "spikes_right": 45}
+{"arm": "fly_mirror", "seed": 31, "survived": 129, "left": 7, "stay": 111, "right": 11, "pulses": 116, "spikes_left": 3, "spikes_right": 10}
+{"arm": "fly_mirror", "seed": 32, "survived": 115, "left": 7, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 33, "survived": 101, "left": 0, "stay": 98, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 34, "survived": 115, "left": 7, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 35, "survived": 295, "left": 28, "stay": 260, "right": 7, "pulses": 165, "spikes_left": 8, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 36, "survived": 115, "left": 7, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 37, "survived": 101, "left": 0, "stay": 98, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 38, "survived": 282, "left": 28, "stay": 236, "right": 18, "pulses": 227, "spikes_left": 13, "spikes_right": 14}
+{"arm": "fly_mirror", "seed": 39, "survived": 98, "left": 0, "stay": 95, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 40, "survived": 239, "left": 21, "stay": 210, "right": 8, "pulses": 174, "spikes_left": 7, "spikes_right": 6}
+{"arm": "fly_mirror", "seed": 1, "survived": 118, "left": 7, "stay": 111, "right": 0, "pulses": 24, "spikes_left": 5, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 2, "survived": 121, "left": 0, "stay": 121, "right": 0, "pulses": 50, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 3, "survived": 291, "left": 45, "stay": 222, "right": 24, "pulses": 336, "spikes_left": 13, "spikes_right": 10}
+{"arm": "fly_mirror", "seed": 4, "survived": 228, "left": 27, "stay": 189, "right": 12, "pulses": 166, "spikes_left": 7, "spikes_right": 6}
+{"arm": "fly_mirror", "seed": 5, "survived": 95, "left": 0, "stay": 92, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 6, "survived": 159, "left": 0, "stay": 153, "right": 6, "pulses": 27, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 7, "survived": 268, "left": 30, "stay": 217, "right": 21, "pulses": 229, "spikes_left": 14, "spikes_right": 11}
+{"arm": "fly_mirror", "seed": 8, "survived": 315, "left": 29, "stay": 255, "right": 31, "pulses": 266, "spikes_left": 10, "spikes_right": 17}
+{"arm": "fly_mirror", "seed": 9, "survived": 240, "left": 18, "stay": 194, "right": 28, "pulses": 201, "spikes_left": 9, "spikes_right": 13}
+{"arm": "fly_mirror", "seed": 10, "survived": 286, "left": 26, "stay": 225, "right": 35, "pulses": 192, "spikes_left": 9, "spikes_right": 18}
+{"arm": "fly_mirror", "seed": 21, "survived": 161, "left": 0, "stay": 158, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 22, "survived": 118, "left": 4, "stay": 114, "right": 0, "pulses": 38, "spikes_left": 1, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 23, "survived": 189, "left": 20, "stay": 144, "right": 25, "pulses": 185, "spikes_left": 11, "spikes_right": 19}
+{"arm": "fly_mirror", "seed": 24, "survived": 92, "left": 0, "stay": 89, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 25, "survived": 92, "left": 0, "stay": 89, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 26, "survived": 282, "left": 40, "stay": 231, "right": 11, "pulses": 156, "spikes_left": 14, "spikes_right": 6}
+{"arm": "fly_mirror", "seed": 27, "survived": 175, "left": 12, "stay": 152, "right": 11, "pulses": 147, "spikes_left": 6, "spikes_right": 4}
+{"arm": "fly_mirror", "seed": 28, "survived": 138, "left": 0, "stay": 131, "right": 7, "pulses": 27, "spikes_left": 0, "spikes_right": 5}
+{"arm": "fly_mirror", "seed": 29, "survived": 261, "left": 13, "stay": 217, "right": 31, "pulses": 185, "spikes_left": 6, "spikes_right": 13}
+{"arm": "fly_mirror", "seed": 30, "survived": 126, "left": 8, "stay": 110, "right": 8, "pulses": 171, "spikes_left": 3, "spikes_right": 5}
+{"arm": "fly_shuffled", "seed": 11, "survived": 101, "left": 0, "stay": 101, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 12, "survived": 109, "left": 0, "stay": 109, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 13, "survived": 108, "left": 0, "stay": 108, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 14, "survived": 124, "left": 0, "stay": 124, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 15, "survived": 128, "left": 0, "stay": 128, "right": 0, "pulses": 56, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 16, "survived": 176, "left": 0, "stay": 176, "right": 0, "pulses": 146, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 17, "survived": 152, "left": 0, "stay": 152, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 18, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 19, "survived": 101, "left": 0, "stay": 101, "right": 0, "pulses": 21, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 20, "survived": 111, "left": 0, "stay": 111, "right": 0, "pulses": 40, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 31, "survived": 128, "left": 0, "stay": 128, "right": 0, "pulses": 107, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 32, "survived": 115, "left": 0, "stay": 115, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 33, "survived": 101, "left": 0, "stay": 101, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 34, "survived": 115, "left": 0, "stay": 115, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 35, "survived": 214, "left": 0, "stay": 214, "right": 0, "pulses": 206, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 36, "survived": 115, "left": 0, "stay": 115, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 37, "survived": 101, "left": 0, "stay": 101, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 38, "survived": 131, "left": 0, "stay": 131, "right": 0, "pulses": 105, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 39, "survived": 98, "left": 0, "stay": 98, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 40, "survived": 128, "left": 0, "stay": 128, "right": 0, "pulses": 66, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 21, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 22, "survived": 118, "left": 0, "stay": 118, "right": 0, "pulses": 48, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 23, "survived": 140, "left": 0, "stay": 140, "right": 0, "pulses": 126, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 24, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 25, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 26, "survived": 199, "left": 0, "stay": 199, "right": 0, "pulses": 145, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 27, "survived": 174, "left": 0, "stay": 174, "right": 0, "pulses": 110, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 28, "survived": 138, "left": 0, "stay": 138, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 29, "survived": 267, "left": 0, "stay": 267, "right": 0, "pulses": 139, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 30, "survived": 126, "left": 0, "stay": 126, "right": 0, "pulses": 147, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 41, "survived": 223, "left": 0, "stay": 223, "right": 0, "pulses": 133, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 42, "survived": 115, "left": 0, "stay": 115, "right": 0, "pulses": 70, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 43, "survived": 206, "left": 0, "stay": 206, "right": 0, "pulses": 80, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 44, "survived": 192, "left": 0, "stay": 192, "right": 0, "pulses": 141, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 45, "survived": 229, "left": 0, "stay": 229, "right": 0, "pulses": 262, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 46, "survived": 136, "left": 0, "stay": 136, "right": 0, "pulses": 113, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 47, "survived": 115, "left": 0, "stay": 115, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 48, "survived": 107, "left": 0, "stay": 107, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 49, "survived": 105, "left": 0, "stay": 105, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 50, "survived": 200, "left": 0, "stay": 200, "right": 0, "pulses": 149, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_steer4", "seed": 1, "survived": 200, "left": 10, "stay": 159, "right": 31, "pulses": 65, "spikes_left": 17, "spikes_right": 50}
+{"arm": "fly_steer4", "seed": 2, "survived": 121, "left": 2, "stay": 115, "right": 4, "pulses": 46, "spikes_left": 7, "spikes_right": 8}
+{"arm": "fly_steer4", "seed": 3, "survived": 787, "left": 161, "stay": 404, "right": 222, "pulses": 468, "spikes_left": 200, "spikes_right": 335}
+{"arm": "fly_steer4", "seed": 4, "survived": 231, "left": 54, "stay": 156, "right": 21, "pulses": 100, "spikes_left": 81, "spikes_right": 40}
+{"arm": "fly_steer4", "seed": 5, "survived": 95, "left": 5, "stay": 90, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 6, "survived": 335, "left": 71, "stay": 234, "right": 30, "pulses": 103, "spikes_left": 84, "spikes_right": 56}
+{"arm": "fly_steer4", "seed": 7, "survived": 473, "left": 45, "stay": 320, "right": 108, "pulses": 256, "spikes_left": 97, "spikes_right": 170}
+{"arm": "fly_steer4", "seed": 8, "survived": 506, "left": 66, "stay": 303, "right": 137, "pulses": 272, "spikes_left": 83, "spikes_right": 198}
+{"arm": "fly_steer4", "seed": 9, "survived": 370, "left": 64, "stay": 202, "right": 104, "pulses": 170, "spikes_left": 80, "spikes_right": 156}
+{"arm": "fly_steer4", "seed": 10, "survived": 789, "left": 161, "stay": 514, "right": 114, "pulses": 247, "spikes_left": 174, "spikes_right": 174}
+{"arm": "fly_shuffled", "seed": 1, "survived": 118, "left": 0, "stay": 118, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 2, "survived": 121, "left": 0, "stay": 121, "right": 0, "pulses": 50, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 3, "survived": 252, "left": 0, "stay": 252, "right": 0, "pulses": 224, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 4, "survived": 155, "left": 0, "stay": 155, "right": 0, "pulses": 152, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 5, "survived": 95, "left": 0, "stay": 95, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 6, "survived": 159, "left": 0, "stay": 159, "right": 0, "pulses": 27, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 7, "survived": 251, "left": 0, "stay": 251, "right": 0, "pulses": 249, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 8, "survived": 232, "left": 0, "stay": 232, "right": 0, "pulses": 221, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 9, "survived": 216, "left": 0, "stay": 216, "right": 0, "pulses": 172, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled", "seed": 10, "survived": 179, "left": 0, "stay": 179, "right": 0, "pulses": 138, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 11, "survived": 101, "left": 2, "stay": 99, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 12, "survived": 109, "left": 5, "stay": 104, "right": 0, "pulses": 26, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 13, "survived": 113, "left": 8, "stay": 105, "right": 0, "pulses": 18, "spikes_left": 3, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 14, "survived": 124, "left": 5, "stay": 119, "right": 0, "pulses": 26, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 15, "survived": 240, "left": 23, "stay": 216, "right": 1, "pulses": 125, "spikes_left": 13, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 16, "survived": 228, "left": 21, "stay": 204, "right": 3, "pulses": 103, "spikes_left": 11, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 17, "survived": 152, "left": 2, "stay": 150, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 18, "survived": 113, "left": 2, "stay": 111, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 19, "survived": 101, "left": 3, "stay": 98, "right": 0, "pulses": 21, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 20, "survived": 115, "left": 8, "stay": 107, "right": 0, "pulses": 37, "spikes_left": 4, "spikes_right": 1}
+{"arm": "fly_mirror", "seed": 41, "survived": 227, "left": 19, "stay": 180, "right": 28, "pulses": 173, "spikes_left": 8, "spikes_right": 11}
+{"arm": "fly_mirror", "seed": 42, "survived": 287, "left": 25, "stay": 237, "right": 25, "pulses": 243, "spikes_left": 11, "spikes_right": 12}
+{"arm": "fly_mirror", "seed": 43, "survived": 206, "left": 4, "stay": 202, "right": 0, "pulses": 64, "spikes_left": 1, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 44, "survived": 473, "left": 77, "stay": 371, "right": 25, "pulses": 390, "spikes_left": 29, "spikes_right": 11}
+{"arm": "fly_mirror", "seed": 45, "survived": 228, "left": 8, "stay": 190, "right": 30, "pulses": 184, "spikes_left": 4, "spikes_right": 14}
+{"arm": "fly_mirror", "seed": 46, "survived": 242, "left": 22, "stay": 203, "right": 17, "pulses": 166, "spikes_left": 6, "spikes_right": 8}
+{"arm": "fly_mirror", "seed": 47, "survived": 115, "left": 7, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_mirror", "seed": 48, "survived": 107, "left": 0, "stay": 104, "right": 3, "pulses": 22, "spikes_left": 0, "spikes_right": 3}
+{"arm": "fly_mirror", "seed": 49, "survived": 105, "left": 0, "stay": 98, "right": 7, "pulses": 25, "spikes_left": 0, "spikes_right": 4}
+{"arm": "fly_mirror", "seed": 50, "survived": 200, "left": 12, "stay": 176, "right": 12, "pulses": 175, "spikes_left": 4, "spikes_right": 8}
+{"arm": "fly_lateral", "seed": 21, "survived": 161, "left": 2, "stay": 159, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 22, "survived": 118, "left": 3, "stay": 115, "right": 0, "pulses": 48, "spikes_left": 2, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 23, "survived": 223, "left": 38, "stay": 181, "right": 4, "pulses": 171, "spikes_left": 15, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 24, "survived": 92, "left": 2, "stay": 90, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 25, "survived": 92, "left": 2, "stay": 90, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 26, "survived": 271, "left": 12, "stay": 259, "right": 0, "pulses": 54, "spikes_left": 6, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 27, "survived": 218, "left": 4, "stay": 214, "right": 0, "pulses": 26, "spikes_left": 2, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 28, "survived": 142, "left": 8, "stay": 134, "right": 0, "pulses": 29, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 29, "survived": 280, "left": 32, "stay": 241, "right": 7, "pulses": 164, "spikes_left": 14, "spikes_right": 2}
+{"arm": "fly_lateral", "seed": 30, "survived": 194, "left": 33, "stay": 157, "right": 4, "pulses": 148, "spikes_left": 16, "spikes_right": 3}
+{"arm": "fly_lateral", "seed": 1, "survived": 118, "left": 5, "stay": 113, "right": 0, "pulses": 26, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 2, "survived": 121, "left": 7, "stay": 114, "right": 0, "pulses": 47, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 3, "survived": 292, "left": 36, "stay": 253, "right": 3, "pulses": 189, "spikes_left": 18, "spikes_right": 4}
+{"arm": "fly_lateral", "seed": 4, "survived": 227, "left": 27, "stay": 200, "right": 0, "pulses": 139, "spikes_left": 16, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 5, "survived": 95, "left": 2, "stay": 93, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 6, "survived": 159, "left": 4, "stay": 155, "right": 0, "pulses": 27, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 7, "survived": 258, "left": 11, "stay": 247, "right": 0, "pulses": 72, "spikes_left": 5, "spikes_right": 2}
+{"arm": "fly_lateral", "seed": 8, "survived": 461, "left": 42, "stay": 415, "right": 4, "pulses": 245, "spikes_left": 16, "spikes_right": 2}
+{"arm": "fly_lateral", "seed": 9, "survived": 236, "left": 32, "stay": 204, "right": 0, "pulses": 170, "spikes_left": 17, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 10, "survived": 230, "left": 27, "stay": 199, "right": 4, "pulses": 165, "spikes_left": 12, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 31, "survived": 235, "left": 29, "stay": 206, "right": 0, "pulses": 187, "spikes_left": 13, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 32, "survived": 115, "left": 5, "stay": 110, "right": 0, "pulses": 26, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 33, "survived": 101, "left": 2, "stay": 99, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 34, "survived": 115, "left": 5, "stay": 110, "right": 0, "pulses": 26, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 35, "survived": 297, "left": 17, "stay": 272, "right": 8, "pulses": 219, "spikes_left": 7, "spikes_right": 2}
+{"arm": "fly_lateral", "seed": 36, "survived": 115, "left": 5, "stay": 110, "right": 0, "pulses": 26, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 37, "survived": 101, "left": 2, "stay": 99, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 38, "survived": 242, "left": 18, "stay": 218, "right": 6, "pulses": 108, "spikes_left": 10, "spikes_right": 3}
+{"arm": "fly_lateral", "seed": 39, "survived": 98, "left": 2, "stay": 96, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 40, "survived": 241, "left": 28, "stay": 209, "right": 4, "pulses": 126, "spikes_left": 18, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 41, "survived": 480, "left": 136, "stay": 244, "right": 100, "pulses": 346, "spikes_left": 202, "spikes_right": 195}
+{"arm": "fly_steer4", "seed": 42, "survived": 334, "left": 34, "stay": 193, "right": 107, "pulses": 251, "spikes_left": 74, "spikes_right": 183}
+{"arm": "fly_steer4", "seed": 43, "survived": 207, "left": 3, "stay": 196, "right": 8, "pulses": 71, "spikes_left": 13, "spikes_right": 15}
+{"arm": "fly_steer4", "seed": 44, "survived": 407, "left": 106, "stay": 244, "right": 57, "pulses": 170, "spikes_left": 114, "spikes_right": 89}
+{"arm": "fly_steer4", "seed": 45, "survived": 420, "left": 18, "stay": 271, "right": 131, "pulses": 333, "spikes_left": 79, "spikes_right": 266}
+{"arm": "fly_steer4", "seed": 46, "survived": 741, "left": 145, "stay": 476, "right": 120, "pulses": 146, "spikes_left": 107, "spikes_right": 153}
+{"arm": "fly_steer4", "seed": 47, "survived": 188, "left": 11, "stay": 145, "right": 32, "pulses": 45, "spikes_left": 17, "spikes_right": 43}
+{"arm": "fly_steer4", "seed": 48, "survived": 107, "left": 5, "stay": 102, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 49, "survived": 569, "left": 139, "stay": 251, "right": 179, "pulses": 259, "spikes_left": 155, "spikes_right": 251}
+{"arm": "fly_steer4", "seed": 50, "survived": 259, "left": 63, "stay": 178, "right": 18, "pulses": 118, "spikes_left": 93, "spikes_right": 43}
+{"arm": "fly_lateral", "seed": 41, "survived": 220, "left": 32, "stay": 188, "right": 0, "pulses": 173, "spikes_left": 11, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 42, "survived": 206, "left": 29, "stay": 172, "right": 5, "pulses": 153, "spikes_left": 12, "spikes_right": 3}
+{"arm": "fly_lateral", "seed": 43, "survived": 206, "left": 6, "stay": 200, "right": 0, "pulses": 80, "spikes_left": 2, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 44, "survived": 336, "left": 38, "stay": 298, "right": 0, "pulses": 217, "spikes_left": 16, "spikes_right": 2}
+{"arm": "fly_lateral", "seed": 45, "survived": 311, "left": 45, "stay": 266, "right": 0, "pulses": 274, "spikes_left": 18, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 46, "survived": 242, "left": 12, "stay": 230, "right": 0, "pulses": 47, "spikes_left": 5, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 47, "survived": 115, "left": 5, "stay": 110, "right": 0, "pulses": 26, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 48, "survived": 107, "left": 2, "stay": 105, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly_lateral", "seed": 49, "survived": 110, "left": 8, "stay": 102, "right": 0, "pulses": 19, "spikes_left": 3, "spikes_right": 1}
+{"arm": "fly_lateral", "seed": 50, "survived": 251, "left": 26, "stay": 221, "right": 4, "pulses": 128, "spikes_left": 16, "spikes_right": 3}

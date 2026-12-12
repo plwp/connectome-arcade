@@ -1,0 +1,300 @@
+{
+ "columns": {
+  "left": 787,
+  "right": 793
+ },
+ "feedback_neurons": 524,
+ "central_neurons": 32384,
+ "gentle": {
+  "hz": 100.0,
+  "ms": 300
+ },
+ "hard": {
+  "hz": 400.0,
+  "ms": 500
+ },
+ "gentle_feedback": {
+  "left": {
+   "columns_lit": 1,
+   "spikes": 1
+  },
+  "right": {
+   "columns_lit": 3,
+   "spikes": 3
+  }
+ },
+ "gentle_central": {
+  "left": {
+   "columns_lit": 0,
+   "spikes": 0
+  },
+  "right": {
+   "columns_lit": 1,
+   "spikes": 1
+  }
+ },
+ "hard_feedback": {
+  "left": {
+   "columns_lit": 303,
+   "spikes": 2658
+  },
+  "right": {
+   "columns_lit": 285,
+   "spikes": 2401
+  },
+  "others_firing": 8595
+ },
+ "hard_feedback_again": {
+  "left": {
+   "columns_lit": 319,
+   "spikes": 2848
+  },
+  "right": {
+   "columns_lit": 298,
+   "spikes": 2577
+  },
+  "same_columns": {
+   "left": 295,
+   "right": 276
+  }
+ },
+ "hard_without_painters": {
+  "left": {
+   "columns_lit": 0,
+   "spikes": 0
+  },
+  "right": {
+   "columns_lit": 0,
+   "spikes": 0
+  }
+ },
+ "hard_shuffled_wiring": {
+  "left": {
+   "columns_lit": 51,
+   "spikes": 659
+  },
+  "right": {
+   "columns_lit": 44,
+   "spikes": 578
+  }
+ },
+ "painters": {
+  "type": "OA-AL2b2",
+  "neurons": [
+   {
+    "index": 71912,
+    "side": "left"
+   },
+   {
+    "index": 74593,
+    "side": "right"
+   },
+   {
+    "index": 85630,
+    "side": "left"
+   },
+   {
+    "index": 109989,
+    "side": "right"
+   }
+  ],
+  "synapses": {
+   "left": {
+    "lit_median": 18.0,
+    "unlit_median": 10.0,
+    "correlation": 0.69
+   },
+   "right": {
+    "lit_median": 19.0,
+    "unlit_median": 11.0,
+    "correlation": 0.68
+   }
+  }
+ },
+ "sets": {
+  "0": {
+   "left": {
+    "columns_lit": 82,
+    "spikes": 479
+   },
+   "right": {
+    "columns_lit": 36,
+    "spikes": 242
+   }
+  },
+  "1": {
+   "left": {
+    "columns_lit": 39,
+    "spikes": 185
+   },
+   "right": {
+    "columns_lit": 76,
+    "spikes": 419
+   }
+  },
+  "2": {
+   "left": {
+    "columns_lit": 61,
+    "spikes": 354
+   },
+   "right": {
+    "columns_lit": 27,
+    "spikes": 160
+   }
+  },
+  "3": {
+   "left": {
+    "columns_lit": 33,
+    "spikes": 138
+   },
+   "right": {
+    "columns_lit": 85,
+    "spikes": 517
+   }
+  },
+  "0+1": {
+   "left": {
+    "columns_lit": 166,
+    "spikes": 1205
+   },
+   "right": {
+    "columns_lit": 162,
+    "spikes": 1229
+   }
+  },
+  "0+2": {
+   "left": {
+    "columns_lit": 213,
+    "spikes": 1594
+   },
+   "right": {
+    "columns_lit": 103,
+    "spikes": 775
+   }
+  },
+  "0+3": {
+   "left": {
+    "columns_lit": 170,
+    "spikes": 1246
+   },
+   "right": {
+    "columns_lit": 184,
+    "spikes": 1357
+   }
+  },
+  "1+2": {
+   "left": {
+    "columns_lit": 164,
+    "spikes": 1165
+   },
+   "right": {
+    "columns_lit": 141,
+    "spikes": 1142
+   }
+  },
+  "1+3": {
+   "left": {
+    "columns_lit": 117,
+    "spikes": 818
+   },
+   "right": {
+    "columns_lit": 218,
+    "spikes": 1713
+   }
+  },
+  "2+3": {
+   "left": {
+    "columns_lit": 147,
+    "spikes": 1052
+   },
+   "right": {
+    "columns_lit": 173,
+    "spikes": 1243
+   }
+  },
+  "0+1+2": {
+   "left": {
+    "columns_lit": 308,
+    "spikes": 2538
+   },
+   "right": {
+    "columns_lit": 230,
+    "spikes": 1916
+   }
+  },
+  "0+1+3": {
+   "left": {
+    "columns_lit": 260,
+    "spikes": 2139
+   },
+   "right": {
+    "columns_lit": 302,
+    "spikes": 2575
+   }
+  },
+  "0+2+3": {
+   "left": {
+    "columns_lit": 300,
+    "spikes": 2532
+   },
+   "right": {
+    "columns_lit": 259,
+    "spikes": 2039
+   }
+  },
+  "1+2+3": {
+   "left": {
+    "columns_lit": 251,
+    "spikes": 1987
+   },
+   "right": {
+    "columns_lit": 291,
+    "spikes": 2510
+   }
+  },
+  "0+1+2+3": {
+   "left": {
+    "columns_lit": 394,
+    "spikes": 3553
+   },
+   "right": {
+    "columns_lit": 388,
+    "spikes": 3392
+   }
+  }
+ },
+ "sheep": {
+  "best": {
+   "likeness": 0.184,
+   "picture": "0+2",
+   "columns_in_sheep": 143,
+   "centre": [
+    -90.0,
+    0.0
+   ],
+   "size": 1.3,
+   "mirror": false
+  },
+  "placements": 216,
+  "sets": 15,
+  "shuffles": 200,
+  "chance_median": 0.118,
+  "chance_most": 0.199,
+  "chance_at_least_as_alike": 1,
+  "plain_oval": {
+   "likeness": 0.196,
+   "picture": "0+2",
+   "columns_in_sheep": 206,
+   "centre": [
+    -70.0,
+    0.0
+   ],
+   "size": 1.3,
+   "mirror": false
+  },
+  "lit_in_sheep": 62,
+  "lit_in_its_eye": 213,
+  "columns_in_its_eye": 787,
+  "one_whole_eye": 0.176
+ }
+}

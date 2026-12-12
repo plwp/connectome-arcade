@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fly brain and Doom, side by side</title>
+<meta name="claude:search" content="A replay viewer for a simulated fruit fly brain playing Doom. Pick a game and a player, then play, pause or scrub to watch the recorded game frame, the room from above and a 3D map of the fly's neurons flashing as they fire. Shows a timeline of looming signals, steering spikes and steps. Also called the fly Doom replay or brain viewer.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+/* plwp.net system (plwp.net/index.html): #050510, cyan #00e5ff and violet #7c4dff, Space Grotesk 300 display,
+   IBM Plex Mono labels, Helvetica Neue body. One warm colour is added for the output end of the chain. */
+:root{
+  --accent:#00e5ff; --accent2:#7c4dff; --bg:#050510;
+  --out:#ffab00; --ball:#ff6e40; --hit:#ff4081; --desc:#b39dff;
+  --font-main:'Helvetica Neue',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font-display:'Space Grotesk','Helvetica Neue',-apple-system,sans-serif;
+  --font-mono:'IBM Plex Mono','SF Mono','Menlo',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:#fff}
+body{font:16px/1.5 var(--font-main);overflow-x:hidden;min-height:100vh}
+#vignette{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,transparent 52%,rgba(2,2,10,.55) 100%)}
+#grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.1'/%3E%3C/svg%3E")}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:1.25rem 16px 2rem}
+@media (min-width:821px){.wrap{padding:2rem 2.25rem 2.5rem}}
+
+/* identity block, as top-left on the home page */
+header.site{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:1.5rem}
+.identity{display:block;text-decoration:none}
+.id-name{font-family:var(--font-display);font-weight:300;font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.92);white-space:nowrap}
+.id-rule{width:72px;height:1px;margin:.7rem 0 .65rem;background:linear-gradient(90deg,var(--accent),var(--accent2) 70%,transparent)}
+.id-role{font-family:var(--font-mono);font-weight:300;font-size:.58rem;letter-spacing:.32em;text-transform:uppercase;color:rgba(0,229,255,.75);white-space:nowrap}
+.rec{display:flex;align-items:center;gap:.7em;font-family:var(--font-mono);font-size:.6rem;color:rgba(255,255,255,.5);letter-spacing:.28em;text-transform:uppercase;margin-top:.35rem;text-align:right}
+.rec::before{content:'';width:5px;height:5px;border-radius:50%;flex-shrink:0;background:var(--accent);box-shadow:0 0 8px var(--accent)}
+.eyebrow{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.34em;line-height:1.7;text-transform:uppercase;color:var(--accent);opacity:.85;margin-bottom:.6rem}
+h1{font-family:var(--font-display);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.1rem);line-height:1.12;letter-spacing:.01em;color:rgba(255,255,255,.96)}
+.h-rule{height:1px;max-width:420px;margin:.9rem 0 1.1rem;opacity:.7;background:linear-gradient(90deg,var(--accent),var(--accent2) 55%,transparent)}
+.dek{grid-column:1/-1;max-width:74ch;font-size:.92rem;line-height:1.75;color:rgba(255,255,255,.72);margin-bottom:1.4rem}
+
+/* pickers */
+.pick{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;align-items:start;margin-bottom:18px}
+.pick .lab{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.4);padding-top:12px;white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button{font-family:var(--font-mono)}
+button.ch{font:400 .62rem/1.3 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;padding:10px 13px;border:1px solid rgba(255,255,255,.14);background:none;color:rgba(255,255,255,.6);border-radius:6px;cursor:pointer;transition:color .25s,border-color .25s;text-align:left}
+button.ch:hover{color:var(--accent);border-color:rgba(0,229,255,.5)}
+button.ch:focus-visible,input:focus-visible{outline:1px solid var(--accent);outline-offset:2px}
+button.ch[aria-pressed="true"]{background:rgba(4,6,16,.85);border-color:rgba(0,229,255,.35);color:var(--accent);box-shadow:0 0 18px rgba(0,229,255,.12)}
+button.arm{flex:1 1 210px;min-width:0}
+.arm .nm{display:block}
+.arm .bar{display:block;height:3px;margin:9px 0 7px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}
+.arm .bar i{display:block;height:100%;background:currentColor;border-radius:2px}
+.arm .val{display:block;font-size:.56rem;letter-spacing:.1em;text-transform:none;color:rgba(255,255,255,.45)}
+.arm.ref{border:1px dashed rgba(255,255,255,.12);border-radius:6px;padding:10px 13px;font:400 .62rem/1.3 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.4);flex:1 1 210px;min-width:0}
+
+/* the two panes */
+.stagegrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.pane{display:flex;flex-direction:column;min-width:0;padding:14px;border:1px solid rgba(0,229,255,.14);border-radius:14px;background:linear-gradient(165deg,rgba(13,16,32,.86),rgba(5,6,18,.78));box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.pane-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.pane-head b{font-family:var(--font-display);font-weight:500;font-size:1rem;color:rgba(255,255,255,.95)}
+.pane-head span{font-family:var(--font-mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(0,229,255,.7)}
+#frame{display:block;width:min(100%,calc((100vh - 420px) * 4 / 3));min-width:min(100%,360px);margin:0 auto;aspect-ratio:4/3;background:#000;border-radius:6px}
+#map{display:block;width:100%;height:64px;margin-top:10px;border-radius:6px;background:rgba(255,255,255,.025)}
+.cap{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.1em;line-height:1.7;color:rgba(255,255,255,.38);margin-top:6px}
+.stage{position:relative;flex:1;min-height:300px;overflow:hidden;border-radius:6px;touch-action:pan-y;cursor:grab;background:radial-gradient(ellipse at 50% 50%,rgba(124,77,255,.05),transparent 70%)}
+.stage:active{cursor:grabbing}
+.stage canvas{display:block;position:absolute;inset:0;width:100%!important;height:100%!important}
+.labels{position:absolute;inset:0;pointer-events:none}
+.lbl{position:absolute;left:0;top:0;font:400 .6rem/1.35 var(--font-mono);letter-spacing:.06em;white-space:nowrap;text-shadow:0 0 3px var(--bg),0 0 6px var(--bg),0 0 10px var(--bg);will-change:transform}
+.lbl.loom{color:rgba(0,229,255,.9);text-align:center}
+.lbl.loom small,.lbl.dn small{display:block;font-size:.52rem;color:rgba(255,255,255,.5);letter-spacing:.04em}
+.lbl.dn{color:var(--out);text-align:center}
+#leads{position:absolute;inset:0}#leads line{stroke:rgba(255,171,0,.45);stroke-width:1}
+.lbl .ring{position:absolute;left:-11px;top:-11px;width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,171,0,.55);box-shadow:0 0 0 rgba(255,171,0,0)}
+.corner{position:absolute;bottom:8px;font:300 .52rem/1 var(--font-mono);letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.32)}
+.corner.l{left:10px}.corner.r{right:10px}.corner.t{bottom:auto;top:8px;right:10px;color:rgba(255,255,255,.22)}
+.nobrain{position:absolute;left:50%;top:14px;transform:translateX(-50%);max-width:88%;padding:7px 12px;background:rgba(4,6,16,.85);border:1px solid rgba(0,229,255,.35);border-left:2px solid var(--accent);border-radius:3px;color:var(--accent);font:400 .58rem/1.5 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;text-align:center;display:none}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font:400 .58rem/1.6 var(--font-mono);letter-spacing:.05em;color:rgba(255,255,255,.55);margin-top:10px}
+.legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px}
+
+/* the chain: eye, pulses, DNa02, step */
+.chain{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid rgba(255,255,255,.08);border-radius:14px;background:rgba(13,16,32,.5)}
+.link{position:relative;padding:10px 16px 10px;min-width:0}
+.link + .link{border-left:1px solid rgba(255,255,255,.07)}
+.link + .link::before{content:'';position:absolute;left:-5px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:1px solid rgba(0,229,255,.6);border-right:1px solid rgba(0,229,255,.6);transform:rotate(45deg);background:var(--bg)}
+.link h3{font:400 .56rem/1.4 var(--font-mono);letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:2px}
+.link p{font:300 .54rem/1.5 var(--font-mono);letter-spacing:.04em;color:rgba(255,255,255,.4);margin-bottom:8px;min-height:1.6em}
+.lr{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;align-items:center}
+.lr::before{content:'';position:absolute;left:50%;top:-3px;width:1px;height:16px;background:rgba(255,255,255,.35)}
+.lr .side{font:300 .5rem/1 var(--font-mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-top:6px}
+.lr .side.r{text-align:right}
+.meter{height:10px;background:rgba(255,255,255,.06);border-radius:2px;overflow:hidden;display:flex}
+.meter.l{justify-content:flex-end}
+.meter i{display:block;height:100%;width:0;background:var(--accent);box-shadow:0 0 10px rgba(0,229,255,.6)}
+.pips{display:flex;gap:3px}.pips.l{flex-direction:row-reverse}
+.pips i{flex:1;height:10px;border-radius:2px;background:rgba(255,255,255,.06)}
+.pips i.on{background:var(--accent);box-shadow:0 0 8px rgba(0,229,255,.6)}
+.pips.amber i.on{background:var(--out);box-shadow:0 0 8px rgba(255,171,0,.6)}
+.step{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center}
+.step span{height:26px;border-radius:4px;border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.25);transition:background .06s}
+.step span.mid{width:26px}
+.step span.on{background:var(--out);border-color:var(--out);color:#050510;box-shadow:0 0 16px rgba(255,171,0,.45)}
+.step span.mid.on{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff;box-shadow:none}
+.step svg{width:12px;height:12px;fill:currentColor}
+.chain.noneurons .link.n{opacity:.3}
+
+/* transport */
+.transport{position:sticky;bottom:10px;z-index:5;margin-top:16px;padding:12px 14px 10px;border:1px solid rgba(0,229,255,.2);border-radius:14px;background:#090b18;box-shadow:0 -12px 40px rgba(2,2,10,.6)}
+.tbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:10px}
+#play{min-width:92px;text-align:center;color:var(--accent);border-color:rgba(0,229,255,.35)}
+.speeds{display:flex;gap:4px;flex-wrap:wrap}
+.speeds button.ch{padding:10px 9px;letter-spacing:.08em}
+#clock{margin-left:auto;font:400 .68rem/1.3 var(--font-mono);letter-spacing:.08em;color:rgba(255,255,255,.75);text-align:right}
+#clock small{display:block;font-size:.54rem;color:rgba(255,255,255,.4);letter-spacing:.1em}
+#timeline{display:block;width:100%;height:62px;touch-action:none;cursor:pointer;border-radius:4px}
+/* the timeline is the scrubber; the range input stays for keyboards and screen readers */
+input[type=range]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.keys{font:300 .54rem/1.7 var(--font-mono);letter-spacing:.08em;color:rgba(255,255,255,.38);margin-top:4px}
+
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 32px;margin-top:2rem}
+.notes h2{grid-column:1/-1;font-family:var(--font-display);font-weight:300;font-size:1.35rem;color:rgba(255,255,255,.96);margin-bottom:.6rem}
+.entry{margin-bottom:1.1rem;padding-left:1rem;border-left:1px solid rgba(0,229,255,.2)}
+.entry b{display:block;font-family:var(--font-mono);font-weight:400;font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(0,229,255,.75);margin-bottom:.35rem}
+.entry p{font-size:.84rem;line-height:1.65;color:rgba(255,255,255,.62)}
+.entry.warn{border-left-color:var(--out)}.entry.warn b{color:var(--out)}
+.src{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.05em;line-height:1.9;color:rgba(255,255,255,.4);margin-top:1.2rem}
+.src a{color:rgba(255,255,255,.55);text-decoration:none;border-bottom:1px solid rgba(0,229,255,.25)}
+.src a:hover{color:var(--accent)}
+footer.specimen{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 16px 1.5rem;text-align:right;font-family:var(--font-mono);font-size:.55rem;letter-spacing:.14em;line-height:1.9;color:rgba(255,255,255,.35)}
+#loadmsg{font:400 .6rem/1.5 var(--font-mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+
+@media (max-width:820px){
+  header.site{margin-bottom:1.5rem}
+  .id-name{font-size:.8rem;letter-spacing:.32em}.id-role{font-size:.5rem;letter-spacing:.2em}
+  .rec{display:none}
+  .pick{grid-template-columns:1fr;gap:6px;margin-bottom:12px}.pick .lab{display:none}
+  #eps button{flex:1 1 0;min-width:0;padding:9px 10px;letter-spacing:.08em}
+  #arms{gap:5px}
+  button.arm,.arm.ref{flex:1 1 100%;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 10px;letter-spacing:.08em}
+  .arm .bar{margin:0}.arm .val{white-space:nowrap}.arm .val .x{display:none}
+  .stagegrid{gap:8px}.pane{padding:10px}.pane-head{margin-bottom:8px}
+  #frame{width:100%}
+  #map{height:54px;margin-top:8px}
+  #game{order:1}#chain{order:2}#brain{order:3}
+  .legend{font-size:.5rem;gap:2px 10px;margin-top:8px}
+  .link{padding:8px 8px 9px}.link p{display:none}.link h3{font-size:.48rem;letter-spacing:.12em;margin-bottom:7px;white-space:nowrap}
+  .lr{gap:4px 8px}.lr .side{display:none}.pips{gap:2px}.step{gap:3px}.step span{height:20px}.step span.mid{width:16px}
+  .link + .link::before{display:none}
+  .transport{bottom:0;margin:10px -16px 0;border-radius:14px 14px 0 0;border-width:1px 0 0;padding:10px 16px 12px}
+  .tbar{margin-bottom:8px;flex-wrap:nowrap}.speeds{flex-wrap:nowrap}
+  #play{min-width:64px;padding:9px 8px}.speeds button.ch{padding:9px 6px;letter-spacing:.02em}.speeds .x{display:none}
+  .stagegrid{grid-template-columns:minmax(0,1fr)}
+  .stage{flex:none;aspect-ratio:3/2;min-height:0}
+  .notes{grid-template-columns:minmax(0,1fr)}
+  #clock{font-size:.62rem;white-space:nowrap;min-width:3.6em}#clock small,#clock .x{display:none}
+  #timeline{height:56px}
+  .eyebrow{letter-spacing:.24em}
+  .lbl{font-size:.54rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="vignette"></div><div id="grain"></div>
+<div class="wrap">
+  <header class="site">
+    <a class="identity" href="https://plwp.net">
+      <div class="id-name">Pat Prendergast</div>
+      <div class="id-rule"></div>
+      <div class="id-role">Fly connectome &middot; Doom &middot; data dive</div>
+    </a>
+    <div class="rec">Recording, not live</div>
+  </header>
+
+  <div class="eyebrow">A recording of a simulation, replayed at game speed</div>
+  <h1>The game and the neurons, tic by tic</h1>
+  <div class="h-rule"></div>
+
+  <div class="pick">
+    <div class="lab">Game</div><div class="row" id="eps"></div>
+    <div class="lab">Player</div><div class="row" id="arms"></div>
+  </div>
+
+  <section class="stagegrid">
+    <figure class="pane" id="game">
+      <div class="pane-head"><b>The game</b><span>Doom, take_cover &middot; recorded frames</span></div>
+      <canvas id="frame" width="640" height="480" aria-label="Recorded game frame"></canvas>
+      <canvas id="map" aria-label="The room from above, drawn from logged positions"></canvas>
+    </figure>
+    <figure class="pane" id="brain">
+      <div class="pane-head"><b>The fly brain model</b><span id="drawn">loading</span></div>
+      <div class="stage" id="stage">
+        <div class="labels" id="labels">
+          <div class="lbl loom" id="lb-ll">looming detectors<small>LPLC2 + LC4, left</small></div>
+          <div class="lbl loom" id="lb-lr">looming detectors<small>LPLC2 + LC4, right</small></div>
+          <svg id="leads" width="100%" height="100%"><line id="ln-dl"/><line id="ln-dr"/></svg>
+          <div class="lbl ringb" id="rg-dl"><span class="ring"></span></div>
+          <div class="lbl ringb" id="rg-dr"><span class="ring"></span></div>
+          <div class="lbl dn" id="lb-dl">DNa02 left<small>votes step left</small></div>
+          <div class="lbl dn" id="lb-dr">DNa02 right<small>votes step right</small></div>
+        </div>
+        <div class="corner l">fly's left</div><div class="corner r">fly's right</div><div class="corner t">drag to turn</div>
+        <div class="nobrain" id="nobrain">No neurons in this arm: the eye's signal goes straight to the step</div>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--accent)"></i>looming detectors</span>
+        <span><i style="background:var(--out)"></i>DNa02 steering neurons</span>
+        <span><i style="background:var(--desc)"></i>other descending neurons</span>
+        <span><i style="background:#fff"></i>other neurons that fired</span>
+        <span><i style="background:#4b5a9a"></i>a sample of the neurons that never fired</span>
+      </div>
+    </figure>
+
+  <section class="chain" id="chain" aria-label="Eye to brain to step">
+    <div class="link">
+      <h3>1 &middot; Eye</h3><p>Looming seen in each half of the frame (software, not neurons)</p>
+      <div class="lr"><div class="meter l"><i id="eyeL"></i></div><div class="meter"><i id="eyeR"></i></div><div class="side">left</div><div class="side r">right</div></div>
+    </div>
+    <div class="link n">
+      <h3>2 &middot; Pulses in</h3><p>Sent this tic to the looming detectors on that side</p>
+      <div class="lr"><div class="pips l" id="pulL"><i></i><i></i><i></i><i></i></div><div class="pips" id="pulR"><i></i><i></i><i></i><i></i></div><div class="side">left</div><div class="side r">right</div></div>
+    </div>
+    <div class="link n">
+      <h3>3 &middot; DNa02 out</h3><p>Spikes the game loop read in the last four tics, each side's steering neuron</p>
+      <div class="lr"><div class="pips l amber" id="dnL"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pips amber" id="dnR"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="side">left</div><div class="side r">right</div></div>
+    </div>
+    <div class="link">
+      <h3>4 &middot; Step</h3><p id="stepcap">Taken on this tic</p>
+      <div class="step"><span id="stL"><svg viewBox="0 0 12 12"><path d="M8 1 2 6l6 5z"/></svg></span><span class="mid" id="stS"><svg viewBox="0 0 12 12"><rect x="3" y="3" width="6" height="6"/></svg></span><span id="stR"><svg viewBox="0 0 12 12"><path d="m4 1 6 5-6 5z"/></svg></span></div>
+    </div>
+  </section>
+  </section>
+
+  <section class="transport">
+    <div class="tbar">
+      <button class="ch" id="play" aria-label="Play or pause">Play</button>
+      <div class="speeds" id="speeds" role="group" aria-label="Playback speed">
+        <button class="ch" data-speed="0.1">0.1&times;</button>
+        <button class="ch" data-speed="0.25">0.25&times;</button>
+        <button class="ch" data-speed="0.5">0.5&times;</button>
+        <button class="ch" data-speed="1" aria-pressed="true">1&times;<span class="x"> game speed</span></button>
+        <button class="ch" data-speed="2">2&times;</button>
+      </div>
+      <div id="clock"><span id="loadmsg">loading recording</span></div>
+    </div>
+    <canvas id="timeline" aria-hidden="true"></canvas>
+    <input type="range" id="scrub" min="0" max="1" step="1" value="0" aria-label="Scrub through the game, in tics">
+  </section>
+
+  <section class="notes">
+    <h2>What you are looking at</h2>
+    <p class="dek">Doom as the software eye saw it, beside a computer model of a fruit fly's brain. Each dot is one model neuron at its place in the FlyWire map, and it flashes on the tic it fired. Follow the chain: the eye reports looming on the left or right, pulses go to the looming detectors on that side, the DNa02 steering neurons answer, and their spikes are read as a step.</p>
+    <div class="entry"><b>A recording, replayed</b><p>These six games were played by a program on 8 December 2026, with the model on the published rules (the third run). Every frame, signal, spike and step was saved, and this page replays them at Doom's 35 tics a second. Nothing is computed while you watch.</p></div>
+    <div class="entry"><b>Not living neurons, not Cortical Labs hardware</b><p>No cells and no CL1 were involved. The model was run behind Cortical Labs' free simulator (cl-sdk) in place of a dish, so the game code talks to it the way it would talk to a culture.</p></div>
+    <div class="entry"><b>The brain is a model</b><p id="n-model">A leaky integrate-and-fire model of 138,639 neurons wired as in the FlyWire map of one adult fly (Shiu et al. 2024). Its connections never change, so it does not learn.</p></div>
+    <div class="entry"><b>The eye is software</b><p>The model cannot work out motion from a picture. Ordinary arithmetic measures how much the frame is looming in its left and right halves, and that is sent as up to four pulses a tic to the LPLC2 and LC4 looming detectors on that side.</p></div>
+    <div class="entry"><b>The step is a hand-chosen read-out</b><p>Spikes of the left and right DNa02 neurons are counted over four tics; more on one side is a step to that side. Across the 50 games of the third run the fly model stepped on about 13% of tics and stood still on the rest.</p></div>
+    <div class="entry"><b>Not every neuron is drawn</b><p id="n-drawn"></p></div>
+    <div class="entry"><b>Reading the pictures</b><p>The game frame is what the eye was given: grey, 120 degrees wide, with a cyan glow on the half where it reported looming. Under it is the room from above. The timeline has three rows, left above each line and right below: looming seen by the eye, DNa02 spikes, steps. Pink lines are hits. Space plays and pauses, the arrow keys step one tic, and the slow speeds show spikes crossing the brain inside one tic (28 ms).</p></div>
+    <div class="entry"><b>Timing</b><p>The spikes shown with a frame are the model's answer to that frame's pulses; the game loop reads them one tic later. The step shown on a tic was decided from DNa02 spikes in a window of up to four tics. Spikes take time to cross the network, which is why the fly model reacts late.</p></div>
+    <div class="entry"><b>What is drawn, not recorded</b><p>Dot size, colour, glow and how long a flash lingers are drawing choices. The view from above is drawn from logged positions. The frames are the recorded 320 by 240 frames, recompressed.</p></div>
+    <div class="entry warn" id="n-diff" style="display:none"><b>One recording differs from the scored run</b><p id="n-diff-p"></p></div>
+    <div class="src" style="grid-column:1/-1">
+      Wiring: FlyWire connectome, version 783 (<a href="https://doi.org/10.1038/s41586-024-07558-y">Dorkenwald et al. 2024</a>). Neuron positions, cell types and sides: <a href="https://doi.org/10.1038/s41586-024-07686-5">Schlegel et al. 2024</a>, Supplementary Data 1, CC BY 4.0, <a href="https://flywire.ai">flywire.ai</a>.<br>
+      Model and connection table: <a href="https://doi.org/10.1038/s41586-024-07763-9">Shiu et al. 2024</a>, <a href="https://github.com/philshiu/Drosophila_brain_model">Drosophila_brain_model</a>, MIT licence.<br>
+      Simulator: <a href="https://github.com/Cortical-Labs/cl-sdk">Cortical Labs cl-sdk</a> 1.0.0, CC BY-NC 4.0 (non-commercial). This page is not made or endorsed by Cortical Labs.<br>
+      Game: <a href="https://github.com/Farama-Foundation/ViZDoom">ViZDoom</a> 1.3.3 (MIT) with <a href="https://github.com/freedoom/freedoom">Freedoom</a> game data (BSD 3-clause). Drawing: three.js r128 (MIT).
+    </div>
+  </section>
+</div>
+<footer class="specimen">
+  <div>Fig. 1. Simulated fly brain, recorded playing Doom</div>
+  <div>Positions after Schlegel et al. (2024), Nature</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data/manifest.js"></script>
+<script>
+(function () {
+'use strict';
+var M = window.FLYMANIFEST, TPS = 35, SUBS = 699 / 5;
+var ARM_NAME = { fly: 'Fly model', fly_lateral: 'Fly model, sides scrambled', reflex: 'Software reflex, no neurons' };
+var EP_NAME = { 29: 'Game 29: the fly dodges', 25: 'Game 25: hit early' };
+var ARMS = ['fly', 'fly_lateral', 'reflex'], SEEDS = [29, 25];
+var $ = function (id) { return document.getElementById(id); };
+var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
+var COL = { accent: css('--accent'), out: css('--out'), ball: css('--ball'), hit: css('--hit'), desc: css('--desc') };
+function b64(s, T) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return T === Uint8Array ? u : new T(u.buffer); }
+function secs(t) { return (t / TPS).toFixed(1) + ' s'; }
+
+// ---------------------------------------------------------------- state
+var S = { key: null, ep: null, t: 0, playing: false, speed: 1, ready: false, over: false, seed: 29, arm: 'fly' };
+var eps = {}, lit, litDirty = true, cursor = 0, lastTic = -1;
+var pos = b64(M.pos, Int16Array), grp = b64(M.group, Uint8Array), act = b64(M.active, Uint8Array), NP = M.n_drawn;
+lit = new Float32Array(NP);
+var DN = M.dna02_local.left.concat(M.dna02_local.right);
+
+// ---------------------------------------------------------------- notes with counts from the data
+$('drawn').textContent = (NP === M.n_model ? 'all ' : NP.toLocaleString('en-AU') + ' of ') + M.n_model.toLocaleString('en-AU') + ' neurons drawn';
+$('n-drawn').textContent = NP.toLocaleString('en-AU') + ' of the model\'s ' + M.n_model.toLocaleString('en-AU') +
+  ' neurons are drawn, each one dot at its position in the FlyWire annotation table: every neuron that fired at least once in the four fly-model recordings (' +
+  M.n_active.toLocaleString('en-AU') + '), all ' + M.n_desc.toLocaleString('en-AU') + ' descending neurons and the ' + M.n_loom +
+  ' looming detectors whether they fired or not, and a random ' + M.n_silent.toLocaleString('en-AU') + ' of the other ' + M.n_rest.toLocaleString('en-AU') +
+  ', none of which fired, for the brain\'s shape. Drawing them all made the page slow.';
+var diffs = M.episodes.filter(function (e) { return e.n !== e.first; });
+if (diffs.length) {
+  $('n-diff').style.display = '';
+  $('n-diff-p').textContent = diffs.map(function (e) {
+    return ARM_NAME[e.arm] + ', game ' + e.seed + ': this recording lasted ' + e.n + ' tics; the scored run recorded ' + e.first + '.';
+  }).join(' ') + ' The other recordings match the scored run exactly.';
+}
+
+// ---------------------------------------------------------------- pickers
+function meta(arm, seed) { return M.episodes.filter(function (e) { return e.arm === arm && e.seed === seed; })[0]; }
+function buildPickers() {
+  var h = '';
+  SEEDS.forEach(function (s) { h += '<button class="ch" data-ep="' + s + '" aria-pressed="' + (s === S.seed) + '">' + EP_NAME[s] + '</button>'; });
+  $('eps').innerHTML = h; h = '';
+  var still = M.still_first[S.seed], mx = Math.max.apply(null, ARMS.map(function (a) { return meta(a, S.seed).n; }).concat([still]));
+  ARMS.forEach(function (a) {
+    var e = meta(a, S.seed);
+    h += '<button class="ch arm" data-arm="' + a + '" aria-pressed="' + (a === S.arm) + '"><span class="nm">' + ARM_NAME[a] + '</span>' +
+      '<span class="bar"><i style="width:' + (100 * e.n / mx).toFixed(1) + '%"></i></span><span class="val"><span class="x">survived </span>' + e.n + ' tics<span class="x">, ' + secs(e.n) +
+      (e.n !== e.first ? ' (scored run: ' + e.first + ')' : '') + '</span></span></button>';
+  });
+  h += '<div class="arm ref"><span class="nm">Never moves</span><span class="bar"><i style="width:' + (100 * still / mx).toFixed(1) + '%"></i></span><span class="val">' + still + ' tics<span class="x"> in the scored run; not recorded here</span></span></div>';
+  $('arms').innerHTML = h;
+}
+$('eps').addEventListener('click', function (e) { var b = e.target.closest('[data-ep]'); if (b) { S.seed = +b.dataset.ep; choose(); } });
+$('arms').addEventListener('click', function (e) { var b = e.target.closest('[data-arm]'); if (b) { S.arm = b.dataset.arm; choose(); } });
+
+// ---------------------------------------------------------------- loading a recording
+function loadScript(src) { return new Promise(function (res, rej) { var s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = function () { rej(new Error('could not load ' + src)); }; document.head.appendChild(s); }); }
+function prep(key) {
+  if (eps[key]) return eps[key];
+  var d = window.FLYDATA[key], n = d.n, e = { d: d, n: n, key: key, sheets: [], hasN: !!d.sp_n };
+  e.hits = []; for (var i = 1; i < n; i++) if (d.health[i] < d.health[i - 1]) e.hits.push(i);
+  e.dL = new Uint16Array(n); e.dR = new Uint16Array(n); e.count = new Uint32Array(n); e.start = new Uint32Array(n + 1);
+  if (e.hasN) {
+    e.st = b64(d.sp_tic, Uint16Array); e.ss = b64(d.sp_sub, Uint8Array); e.sn = b64(d.sp_n, Uint32Array);
+    var L = {}, R = {}; M.dna02_local.left.forEach(function (x) { L[x] = 1; }); M.dna02_local.right.forEach(function (x) { R[x] = 1; });
+    for (i = 0; i < e.st.length; i++) { var k = e.st[i]; if (k < n) { e.count[k]++; if (L[e.sn[i]]) e.dL[k]++; else if (R[e.sn[i]]) e.dR[k]++; } }
+    var c = 0; for (i = 0; i < n; i++) { e.start[i] = c; c += e.count[i]; } e.start[n] = c;
+  }
+  // DNa02 spikes the loop had read in the four-tic window ending at each tic: the counts its step was decided
+  // from (d.dL, d.dR as recorded). Not e.dL/e.dR: the dots are drawn one loop period early, on the frame they answer.
+  e.wL = new Uint16Array(n); e.wR = new Uint16Array(n);
+  if (e.hasN) for (i = 0; i < n; i++) for (var j = Math.max(0, i - 3); j <= i; j++) { e.wL[i] += d.dL[j]; e.wR[i] += d.dR[j]; }
+  d.sheets.forEach(function (name, si) {
+    var im = new Image(); im.onload = function () { e.sheets[si] = im; if (S.ep === e) { lastTic = -1; tlDirty = true; } }; im.src = 'data/' + name;
+  });
+  eps[key] = e; return e;
+}
+function choose() {
+  var key = S.arm + '_' + S.seed; S.ready = false; S.playing = false; setPlayLabel(); buildPickers();
+  var p = window.FLYDATA && window.FLYDATA[key] ? Promise.resolve() : loadScript('data/' + key + '.js');
+  p.then(function () {
+    if (key !== S.arm + '_' + S.seed) return;
+    var e = prep(key); S.ep = e; S.key = key; S.over = false;
+    $('scrub').max = e.n - 1; $('nobrain').style.display = e.hasN ? 'none' : 'block';
+    $('chain').classList.toggle('noneurons', !e.hasN);
+    $('stepcap').textContent = e.hasN ? 'Taken on this tic, from the DNa02 spikes read over four tics' : 'Taken on this tic, straight from the eye';
+    tlDirty = true; seek(0);
+    var wait = function () { if (S.ep !== e) return; if (e.sheets[0]) { S.ready = true; lastTic = -1; } else setTimeout(wait, 30); }; wait();
+  }).catch(function (err) { $('clock').innerHTML = '<span id="loadmsg">' + err.message + '</span>'; });
+}
+
+// ---------------------------------------------------------------- playback
+function tic() { return Math.min(S.ep.n - 1, Math.max(0, Math.floor(S.t))); }
+function lightWholeTic(d) {
+  lit.fill(0); var e = S.ep; if (e.hasN) for (var i = e.start[d]; i < e.start[d + 1]; i++) lit[e.sn[i]] = 1;
+  cursor = e.start[d + 1]; litDirty = true;
+}
+function seek(v) {
+  var e = S.ep; if (!e) return; S.t = Math.min(e.n - 1, Math.max(0, Math.round(v))); S.over = false;
+  if (S.playing) { lit.fill(0); cursor = e.start[tic()]; litDirty = true; } else lightWholeTic(tic());
+  lastTic = -1;
+}
+function setPlaying(p) {
+  var e = S.ep; if (!e || !S.ready) return;
+  if (p && S.over) { S.t = 0; S.over = false; }
+  S.playing = p; setPlayLabel();
+  if (p) { S.t = tic(); lit.fill(0); cursor = e.start[tic()]; litDirty = true; } else { S.t = tic(); lightWholeTic(tic()); }
+  lastTic = -1;
+}
+function setPlayLabel() { $('play').textContent = S.playing ? 'Pause' : (S.over ? 'Replay' : 'Play'); }
+$('play').addEventListener('click', function () { setPlaying(!S.playing); });
+$('speeds').addEventListener('click', function (ev) {
+  var b = ev.target.closest('[data-speed]'); if (!b) return; S.speed = +b.dataset.speed;
+  [].forEach.call($('speeds').children, function (c) { c.setAttribute('aria-pressed', c === b); });
+});
+$('scrub').addEventListener('input', function () { seek(+this.value); });
+document.addEventListener('keydown', function (ev) {
+  if (ev.target === $('scrub')) return;
+  if (ev.code === 'Space' && !(ev.target.tagName === 'BUTTON')) { ev.preventDefault(); setPlaying(!S.playing); }
+  else if (ev.code === 'ArrowRight') { ev.preventDefault(); if (S.playing) setPlaying(false); seek(tic() + 1); }
+  else if (ev.code === 'ArrowLeft') { ev.preventDefault(); if (S.playing) setPlaying(false); seek(tic() - 1); }
+});
+
+// ---------------------------------------------------------------- game frame and map
+var fc = $('frame'), fx = fc.getContext('2d');
+function drawFrame(d) {
+  var e = S.ep, D = e.d, W = fc.width, H = fc.height, im = e.sheets[Math.floor(d / M.sheet[1])];
+  fx.fillStyle = '#000'; fx.fillRect(0, 0, W, H);
+  if (im) { var i = d % M.sheet[1]; fx.imageSmoothingEnabled = true; fx.drawImage(im, (i % M.sheet[0]) * 320, Math.floor(i / M.sheet[0]) * 240, 320, 240, 0, 0, W, H); }
+  else { fx.fillStyle = 'rgba(255,255,255,.4)'; fx.font = '300 16px IBM Plex Mono, monospace'; fx.textAlign = 'center'; fx.fillText('loading frames', W / 2, H / 2); }
+  // what the eye reports: a glow on the half of the frame that is looming
+  var l = eyeLevel(D.eL[d]), r = eyeLevel(D.eR[d]), g;
+  if (l > 0) { g = fx.createLinearGradient(0, 0, W * .32, 0); g.addColorStop(0, 'rgba(0,229,255,' + (.5 * l).toFixed(3) + ')'); g.addColorStop(1, 'rgba(0,229,255,0)'); fx.fillStyle = g; fx.fillRect(0, 0, W * .32, H); }
+  if (r > 0) { g = fx.createLinearGradient(W, 0, W * .68, 0); g.addColorStop(0, 'rgba(0,229,255,' + (.5 * r).toFixed(3) + ')'); g.addColorStop(1, 'rgba(0,229,255,0)'); fx.fillStyle = g; fx.fillRect(W * .68, 0, W * .32, H); }
+  fx.strokeStyle = 'rgba(255,255,255,.14)'; fx.setLineDash([4, 6]); fx.beginPath(); fx.moveTo(W / 2, 0); fx.lineTo(W / 2, H); fx.stroke(); fx.setLineDash([]);
+  // health
+  fx.fillStyle = 'rgba(255,255,255,.14)'; fx.fillRect(14, 14, 120, 4);
+  fx.fillStyle = D.health[d] < 100 ? COL.hit : 'rgba(255,255,255,.75)'; fx.fillRect(14, 14, 120 * Math.max(0, D.health[d]) / 100, 4);
+  fx.font = '300 13px IBM Plex Mono, monospace'; fx.textAlign = 'left'; fx.fillStyle = 'rgba(255,255,255,.7)'; fx.fillText('HEALTH', 14, 36);
+  var hitNow = e.hits.some(function (h) { return d >= h && d < h + 12; });
+  if (hitNow) { fx.strokeStyle = COL.hit; fx.lineWidth = 6; fx.strokeRect(3, 3, W - 6, H - 6); fx.lineWidth = 1; fx.fillStyle = COL.hit; fx.textAlign = 'right'; fx.fillText('HIT', W - 14, 26); }
+  // the step being taken
+  var a = D.act[d]; if (a) { fx.fillStyle = COL.out; fx.beginPath(); var cx = W / 2 + a * 70, cy = H - 30; fx.moveTo(cx + a * 16, cy); fx.lineTo(cx - a * 8, cy - 12); fx.lineTo(cx - a * 8, cy + 12); fx.closePath(); fx.fill(); }
+  if (S.over) {
+    fx.fillStyle = 'rgba(5,5,16,.62)'; fx.fillRect(0, 0, W, H); fx.textAlign = 'center';
+    fx.fillStyle = COL.hit; fx.font = '300 34px Space Grotesk, Helvetica Neue, sans-serif'; fx.fillText('Hit. Game over.', W / 2, H / 2 - 6);
+    fx.fillStyle = 'rgba(255,255,255,.75)'; fx.font = '300 15px IBM Plex Mono, monospace'; fx.fillText('survived ' + e.n + ' tics, ' + secs(e.n), W / 2, H / 2 + 26);
+  }
+}
+var mc = $('map'), mx2 = mc.getContext('2d');
+function sizeCanvas(c) { var r = c.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1), w = Math.round(r.width * dpr), h = Math.round(r.height * dpr); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; return true; } return false; }
+function drawMap(d) {
+  sizeCanvas(mc); var D = S.ep.d, W = mc.width, H = mc.height, k = W / mc.getBoundingClientRect().width, p = 10 * k;
+  // the room: the player's left is +y in the game's units, so +y is drawn on the left
+  var X = function (y) { return p + (1 - (y - 0) / 750) * (W - 2 * p); }, Y = function (x) { return p + (80 - x) / 540 * (H - 2 * p); };
+  mx2.clearRect(0, 0, W, H);
+  var px = X(D.py[d]), py = Y(D.px[d]);
+  mx2.strokeStyle = 'rgba(255,255,255,.1)'; mx2.setLineDash([3 * k, 5 * k]); mx2.beginPath(); mx2.moveTo(px, py); mx2.lineTo(px, p); mx2.stroke(); mx2.setLineDash([]);
+  mx2.fillStyle = 'rgba(255,255,255,.55)'; D.imps[d].forEach(function (m) { mx2.fillRect(X(m[0]) - 3 * k, Y(m[1]) - 3 * k, 6 * k, 6 * k); });
+  mx2.fillStyle = COL.ball; mx2.shadowColor = COL.ball; mx2.shadowBlur = 8 * k;
+  D.balls[d].forEach(function (b) { mx2.beginPath(); mx2.arc(X(b[0]), Y(b[1]), 3.2 * k, 0, 6.3); mx2.fill(); });
+  mx2.shadowBlur = 0; mx2.fillStyle = COL.out; mx2.beginPath(); mx2.moveTo(px, py - 7 * k); mx2.lineTo(px - 6 * k, py + 5 * k); mx2.lineTo(px + 6 * k, py + 5 * k); mx2.closePath(); mx2.fill();
+  mx2.font = '300 ' + (9 * k) + 'px IBM Plex Mono, monospace'; mx2.fillStyle = 'rgba(255,255,255,.32)';
+  if (H / k > 60) { mx2.textAlign = 'left'; mx2.fillText('MONSTERS', p, p + 8 * k); mx2.fillText('PLAYER', p, H - p); mx2.textAlign = 'right'; mx2.fillText('FROM ABOVE, LOGGED POSITIONS', W - p, H - p); }
+}
+
+// ---------------------------------------------------------------- chain
+function eyeLevel(e) { return e < 0.005 ? 0 : Math.min(1, e / 0.18); }   // the encoder's own floor and full-rate constants
+function pips(el, n) { var c = el.children; for (var i = 0; i < c.length; i++) c[i].className = i < n ? 'on' : ''; }
+function drawChain(d) {
+  var e = S.ep, D = e.d;
+  $('eyeL').style.width = (100 * eyeLevel(D.eL[d])).toFixed(1) + '%'; $('eyeR').style.width = (100 * eyeLevel(D.eR[d])).toFixed(1) + '%';
+  pips($('pulL'), e.hasN ? D.sL[d] : 0); pips($('pulR'), e.hasN ? D.sR[d] : 0);
+  pips($('dnL'), e.wL[d]); pips($('dnR'), e.wR[d]);
+  var a = D.act[d]; $('stL').className = a < 0 ? 'on' : ''; $('stR').className = a > 0 ? 'on' : ''; $('stS').className = 'mid' + (a === 0 ? ' on' : '');
+  $('clock').innerHTML = '<span class="x">tic ' + (d + 1) + ' of ' + e.n + ' &middot; </span>' + secs(d + 1) + '<small>' + ARM_NAME[e.d.arm] + ', game ' + e.d.seed + '</small>';
+  $('scrub').value = d;
+}
+
+// ---------------------------------------------------------------- timeline
+var tc = $('timeline'), tx = tc.getContext('2d'), tlLayer = document.createElement('canvas'), tlDirty = true, GUT = 0;
+function tlX(d, W) { return GUT + (d + .5) / S.ep.n * (W - GUT); }
+function buildTimeline() {
+  sizeCanvas(tc); var W = tlLayer.width = tc.width, H = tlLayer.height = tc.height, g = tlLayer.getContext('2d'), e = S.ep, D = e.d, n = e.n;
+  var k = W / tc.getBoundingClientRect().width, bw = Math.max(1, (W - GUT) / n);
+  var r1 = H * .30, r2 = H * .64, r3 = H * .88, h1 = H * .24, h2 = H * .09, h3 = H * .07;   // row centres and half-heights
+  g.clearRect(0, 0, W, H);
+  g.strokeStyle = 'rgba(255,255,255,.08)'; [r1, r2, r3].forEach(function (y) { g.beginPath(); g.moveTo(GUT, y); g.lineTo(W, y); g.stroke(); });
+  var mxw = 1; for (var i = 0; i < n; i++) mxw = Math.max(mxw, e.dL[i], e.dR[i]);
+  for (i = 0; i < n; i++) {
+    var x = GUT + i / n * (W - GUT), l = eyeLevel(D.eL[i]), r = eyeLevel(D.eR[i]);
+    g.fillStyle = 'rgba(0,229,255,.8)'; if (l) g.fillRect(x, r1 - l * h1, bw, l * h1); if (r) g.fillRect(x, r1, bw, r * h1);
+    g.fillStyle = COL.out; if (e.dL[i]) g.fillRect(x, r2 - h2 * (0.4 + 0.6 * e.dL[i] / mxw), Math.max(bw, 1.5 * k), h2 * (0.4 + 0.6 * e.dL[i] / mxw)); if (e.dR[i]) g.fillRect(x, r2, Math.max(bw, 1.5 * k), h2 * (0.4 + 0.6 * e.dR[i] / mxw));
+    g.fillStyle = 'rgba(255,171,0,.55)'; if (D.act[i] < 0) g.fillRect(x, r3 - h3, bw + .5, h3); else if (D.act[i] > 0) g.fillRect(x, r3, bw + .5, h3);
+  }
+  g.fillStyle = COL.hit; e.hits.forEach(function (h) { g.fillRect(tlX(h, W) - k, 0, 2 * k, H); }); g.fillRect(W - 2 * k, 0, 2 * k, H);
+  g.font = '300 ' + (9 * k) + 'px IBM Plex Mono, monospace'; g.fillStyle = 'rgba(255,255,255,.4)'; g.textAlign = 'left';
+  g.fillText('EYE', 4 * k, 10 * k); g.fillText(e.hasN ? 'DNA02' : 'DNA02 (NONE)', 4 * k, r2 - h2 - 3 * k); g.fillText('STEP', 4 * k, r3 - h3 - 2 * k);
+  tlDirty = false;
+}
+function drawTimeline() {
+  if (tlDirty || sizeCanvas(tc)) buildTimeline();
+  var W = tc.width, H = tc.height, k = W / tc.getBoundingClientRect().width; tx.clearRect(0, 0, W, H); tx.drawImage(tlLayer, 0, 0);
+  var x = GUT + Math.min(S.ep.n, S.t + (S.playing ? 0 : .5)) / S.ep.n * (W - GUT);
+  tx.fillStyle = 'rgba(255,255,255,.06)'; tx.fillRect(GUT, 0, x - GUT, H); tx.fillStyle = '#fff'; tx.fillRect(x - k * .75, 0, 1.5 * k, H);
+}
+function tlSeek(ev) { var r = tc.getBoundingClientRect(); if (S.playing) setPlaying(false); seek(Math.floor((ev.clientX - r.left) / r.width * S.ep.n)); }
+tc.addEventListener('pointerdown', function (ev) { if (!S.ep) return; tc.setPointerCapture(ev.pointerId); tlSeek(ev); tc._drag = true; });
+tc.addEventListener('pointermove', function (ev) { if (tc._drag) tlSeek(ev); });
+['pointerup', 'pointercancel'].forEach(function (n) { tc.addEventListener(n, function () { tc._drag = false; }); });
+
+// ---------------------------------------------------------------- brain (three.js r128)
+var stage = $('stage'), renderer, scene, camera, pivot, points, litAttr, brainOK = false, yaw = 0, pitch = 0;
+var FOV = 26, HALF_W = 425, HALF_H = 262;
+function initBrain() {
+  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); } catch (err) { $('drawn').textContent = 'WebGL is not available in this browser'; return; }
+  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1)); renderer.setClearColor(0x000000, 0);
+  stage.insertBefore(renderer.domElement, stage.firstChild);
+  scene = new THREE.Scene(); camera = new THREE.PerspectiveCamera(FOV, 1, 10, 8000); pivot = new THREE.Group(); scene.add(pivot);
+  var P = new Float32Array(NP * 3), C = new Float32Array(NP * 3), F = new Float32Array(NP * 3), Z = new Float32Array(NP), A = new Float32Array(NP);
+  // base colour, flash colour, size in micrometres, resting brightness; by group: 0 other, 1 looming detectors, 2 DNa02, 3 other descending
+  var base = [[.36, .43, .74], [0, .9, 1], [1, .67, 0], [.70, .62, 1]], flash = [[1, 1, 1], [.35, .95, 1], [1, .8, .3], [.78, .7, 1]];
+  for (var i = 0; i < NP; i++) {
+    P[3 * i] = pos[3 * i] / 10; P[3 * i + 1] = pos[3 * i + 1] / 10; P[3 * i + 2] = pos[3 * i + 2] / 10;
+    var g = grp[i]; C.set(base[g], 3 * i); F.set(flash[g], 3 * i);
+    Z[i] = g === 2 ? 14 : g === 1 ? 4.5 : g === 3 ? 6 : act[i] ? 5.5 : 4.2;
+    A[i] = g === 2 ? .95 : g === 1 ? .34 : g === 3 ? .32 : act[i] ? .36 : .2;       // the sample that never fired: small and faint, so that together they are the brain's shape
+  }
+  var geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(P, 3)); geo.setAttribute('aCol', new THREE.BufferAttribute(C, 3));
+  geo.setAttribute('aFlash', new THREE.BufferAttribute(F, 3)); geo.setAttribute('aSize', new THREE.BufferAttribute(Z, 1));
+  geo.setAttribute('aRest', new THREE.BufferAttribute(A, 1));
+  litAttr = new THREE.BufferAttribute(lit, 1); litAttr.setUsage(THREE.DynamicDrawUsage); geo.setAttribute('aLit', litAttr);
+  var mat = new THREE.ShaderMaterial({
+    uniforms: { uScale: { value: 1 }, uMute: { value: 1 } }, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: 'attribute vec3 aCol;attribute vec3 aFlash;attribute float aSize;attribute float aRest;attribute float aLit;uniform float uScale;uniform float uMute;varying vec3 vC;varying float vA;' +
+      'void main(){vec4 mv=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mv;float l=clamp(aLit,0.,1.);' +
+      'gl_PointSize=max(1.6,aSize*(1.+2.4*l)*uScale/-mv.z);vC=mix(aCol,aFlash,l);vA=mix(aRest*uMute,1.,l);}',
+    fragmentShader: 'varying vec3 vC;varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,.08,d);gl_FragColor=vec4(vC,a*vA);}'
+  });
+  points = new THREE.Points(geo, mat); pivot.add(points); brainOK = true;
+  new ResizeObserver(sizeBrain).observe(stage); sizeBrain();
+  // drag to turn; vertical touch drags still scroll the page (touch-action: pan-y)
+  var drag = null;
+  stage.addEventListener('pointerdown', function (ev) { drag = { x: ev.clientX, y: ev.clientY, yaw: yaw, pitch: pitch, touch: ev.pointerType === 'touch' }; });
+  window.addEventListener('pointermove', function (ev) { if (!drag) return; yaw = drag.yaw + (ev.clientX - drag.x) * .008; if (!drag.touch) pitch = Math.max(-1.2, Math.min(1.2, drag.pitch + (ev.clientY - drag.y) * .008)); });
+  ['pointerup', 'pointercancel'].forEach(function (n) { window.addEventListener(n, function () { drag = null; }); });
+  stage.addEventListener('dblclick', function () { yaw = 0; pitch = 0; });
+}
+function sizeBrain() {
+  var w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return;
+  renderer.setSize(w, h, false); camera.aspect = w / h;
+  var t = Math.tan(FOV * Math.PI / 360), dist = Math.max(HALF_H / t, HALF_W / (t * camera.aspect));
+  camera.position.set(0, 0, dist); camera.lookAt(0, 0, 0); camera.updateProjectionMatrix();
+  points.material.uniforms.uScale.value = h * renderer.getPixelRatio() / (2 * t);
+}
+var LBL = [['lb-ll', M.labels.loom_left, 0, 150], ['lb-lr', M.labels.loom_right, 0, 150]];
+var DNL = [['dl', M.labels.dna02_left, M.dna02_local.left, -120], ['dr', M.labels.dna02_right, M.dna02_local.right, 120]];
+var v3;
+function drawBrain() {
+  if (!brainOK) return;
+  pivot.rotation.set(pitch, yaw, 0); pivot.updateMatrixWorld();
+  points.material.uniforms.uMute.value = S.ep && !S.ep.hasN ? .4 : 1;
+  if (litDirty) { litAttr.needsUpdate = true; litDirty = false; }
+  renderer.render(scene, camera);
+  var w = stage.clientWidth, h = stage.clientHeight; v3 = v3 || new THREE.Vector3();
+  LBL.forEach(function (L) {
+    v3.set(L[1][0], L[1][1] + L[3], L[1][2]).applyMatrix4(pivot.matrixWorld).project(camera);
+    var el = $(L[0]), x = (v3.x + 1) / 2 * w, y = (1 - v3.y) / 2 * h;
+    x = Math.max(el.offsetWidth / 2 + 4, Math.min(w - el.offsetWidth / 2 - 4, x)) - el.offsetWidth / 2; y = Math.max(4, y - el.offsetHeight);
+    el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
+  });
+  // DNa02: a ring on the neuron, its name below the brain, a line between; the ring glows with the neuron
+  DNL.forEach(function (L) {
+    v3.set(L[1][0], L[1][1], L[1][2]).applyMatrix4(pivot.matrixWorld).project(camera);
+    var x = (v3.x + 1) / 2 * w, y = (1 - v3.y) / 2 * h, el = $('lb-' + L[0]), ring = $('rg-' + L[0]), ln = $('ln-' + L[0]);
+    ring.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
+    v3.set(L[3], -205, 0).project(camera);
+    var lx = Math.max(el.offsetWidth / 2 + 4, Math.min(w - el.offsetWidth / 2 - 4, (v3.x + 1) / 2 * w)), ly = Math.min(h - el.offsetHeight - 22, (1 - v3.y) / 2 * h);
+    el.style.transform = 'translate(' + (lx - el.offsetWidth / 2).toFixed(1) + 'px,' + ly.toFixed(1) + 'px)';
+    var dx = lx - x, dy = ly - 3 - y, len = Math.sqrt(dx * dx + dy * dy) || 1;
+    ln.setAttribute('x1', x + dx / len * 12); ln.setAttribute('y1', y + dy / len * 12); ln.setAttribute('x2', lx); ln.setAttribute('y2', ly - 3);
+    var l = 0; L[2].forEach(function (i) { l = Math.max(l, lit[i]); }); var r = ring.firstChild;
+    r.style.boxShadow = '0 0 ' + (18 * l).toFixed(0) + 'px ' + (4 * l).toFixed(1) + 'px rgba(255,171,0,' + (.8 * l).toFixed(2) + ')';
+    r.style.borderColor = 'rgba(255,171,0,' + (.5 + .5 * l).toFixed(2) + ')';
+    el.style.opacity = (.7 + .3 * l).toFixed(2);
+  });
+}
+
+// ---------------------------------------------------------------- the loop
+var prev = 0;
+document.addEventListener('visibilitychange', function () { prev = 0; });   // a hidden tab resumes where it was
+function frame(now) {
+  requestAnimationFrame(frame);
+  var dt = prev ? (now - prev) / 1000 : 0; prev = now;   // real elapsed time, so a slow device still keeps game speed
+  var e = S.ep; if (!e) return;
+  if (S.playing) {
+    S.t += dt * TPS * S.speed;
+    if (S.t >= e.n) { S.t = e.n - 1; S.playing = false; S.over = true; setPlayLabel(); lightWholeTic(e.n - 1); lastTic = -1; }
+    else if (e.hasN) {
+      var decay = Math.exp(-dt / .11), i;
+      for (i = 0; i < NP; i++) if (lit[i] > 0) lit[i] = lit[i] < .02 ? 0 : lit[i] * decay;
+      while (cursor < e.sn.length && e.st[cursor] + e.ss[cursor] / SUBS <= S.t) { lit[e.sn[cursor]] = 1; cursor++; }
+      litDirty = true;
+    }
+  }
+  var d = tic();
+  if (d !== lastTic) { drawFrame(d); drawMap(d); drawChain(d); lastTic = d; }
+  drawTimeline(); drawBrain();
+}
+
+// ---------------------------------------------------------------- hooks for the headless check
+window.flyviz = {
+  state: function () {
+    var n = 0, dn = 0, i; for (i = 0; i < NP; i++) if (lit[i] > .05) n++; DN.forEach(function (x) { if (lit[x] > .05) dn++; });
+    return { ready: S.ready, key: S.key, tic: S.ep ? tic() : 0, t: S.t, n: S.ep ? S.ep.n : 0, playing: S.playing, speed: S.speed, over: S.over, wall: prev, lit: n, dna02Lit: dn, spikes: S.ep && S.ep.hasN ? S.ep.sn.length : 0, brain: brainOK };
+  },
+  seek: function (v) { if (S.playing) setPlaying(false); seek(v); },
+  keys: function () { return M.episodes.map(function (e) { return e.key; }); },
+  firstTicWith: function () { var e = S.ep; for (var i = 0; i < e.n; i++) if (e.dL[i] || e.dR[i]) return i; return -1; }
+};
+
+if (window.THREE) initBrain(); else $('drawn').textContent = 'three.js did not load; the brain is not drawn';
+window.addEventListener('resize', function () { tlDirty = true; lastTic = -1; });
+buildPickers(); choose(); requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

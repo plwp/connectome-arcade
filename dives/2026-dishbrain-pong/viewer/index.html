@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulated neurons and Pong, side by side</title>
+<meta name="claude:search" content="A replay viewer for simulated neurons playing Pong in a software reproduction of the DishBrain experiment. Pick a recorded twenty-minute session of a simulated dish culture or a worm's wiring, then play, pause or scrub to watch the Pong court beside the neurons flashing as they fire, with the stimulation the game sends after hits and misses. The worm is drawn to scale and bends as its motor neurons fire. Also called the Pong replay or DishBrain viewer.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+/* plwp.net system, as the Doom dive's viewer: #050510, cyan and violet, Space Grotesk display, IBM Plex Mono labels.
+   Cyan is what the game sends in, amber and pink are the two halves of what the neurons send out. */
+:root{
+  --accent:#00e5ff; --accent2:#7c4dff; --bg:#050510;
+  --up:#ffab00; --down:#ff4081; --ball:#ffffff; --miss:#ff6e40;
+  --font-main:'Helvetica Neue',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font-display:'Space Grotesk','Helvetica Neue',-apple-system,sans-serif;
+  --font-mono:'IBM Plex Mono','SF Mono','Menlo',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--bg);color:#fff}
+body{font:16px/1.5 var(--font-main);overflow-x:hidden;min-height:100vh}
+#vignette{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,transparent 52%,rgba(2,2,10,.55) 100%)}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:1.25rem 16px 2rem}
+@media (min-width:821px){.wrap{padding:2rem 2.25rem 2.5rem}}
+header.site{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:1.5rem}
+.identity{display:block;text-decoration:none}
+.id-name{font-family:var(--font-display);font-weight:300;font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.92);white-space:nowrap}
+.id-rule{width:72px;height:1px;margin:.7rem 0 .65rem;background:linear-gradient(90deg,var(--accent),var(--accent2) 70%,transparent)}
+.id-role{font-family:var(--font-mono);font-weight:300;font-size:.58rem;letter-spacing:.32em;text-transform:uppercase;color:rgba(0,229,255,.75);white-space:nowrap}
+.rec{display:flex;align-items:center;gap:.7em;font-family:var(--font-mono);font-size:.6rem;color:rgba(255,255,255,.5);letter-spacing:.28em;text-transform:uppercase;margin-top:.35rem;text-align:right}
+.rec::before{content:'';width:5px;height:5px;border-radius:50%;flex-shrink:0;background:var(--accent);box-shadow:0 0 8px var(--accent)}
+.eyebrow{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.34em;line-height:1.7;text-transform:uppercase;color:var(--accent);opacity:.85;margin-bottom:.6rem}
+h1{font-family:var(--font-display);font-weight:300;font-size:clamp(1.6rem,3.4vw,2.1rem);line-height:1.12;letter-spacing:.01em;color:rgba(255,255,255,.96)}
+.h-rule{height:1px;max-width:420px;margin:.9rem 0 1.1rem;opacity:.7;background:linear-gradient(90deg,var(--accent),var(--accent2) 55%,transparent)}
+.dek{max-width:74ch;font-size:.92rem;line-height:1.75;color:rgba(255,255,255,.72);margin-bottom:1.4rem}
+
+.pick{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;align-items:start;margin-bottom:18px}
+.pick .lab{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.4);padding-top:12px;white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button{font-family:var(--font-mono)}
+button.ch{font:400 .62rem/1.3 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;padding:10px 13px;border:1px solid rgba(255,255,255,.14);background:none;color:rgba(255,255,255,.6);border-radius:6px;cursor:pointer;transition:color .25s,border-color .25s;text-align:left}
+button.ch:hover{color:var(--accent);border-color:rgba(0,229,255,.5)}
+button.ch:focus-visible,input:focus-visible{outline:1px solid var(--accent);outline-offset:2px}
+button.ch[aria-pressed="true"]{background:rgba(4,6,16,.85);border-color:rgba(0,229,255,.35);color:var(--accent);box-shadow:0 0 18px rgba(0,229,255,.12)}
+button.sess{flex:1 1 210px;min-width:0}
+.sess .nm{display:block}
+.sess .val{display:block;font-size:.56rem;letter-spacing:.1em;text-transform:none;color:rgba(255,255,255,.45);margin-top:6px}
+
+.stagegrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.pane{display:flex;flex-direction:column;min-width:0;padding:14px;border:1px solid rgba(0,229,255,.14);border-radius:14px;background:linear-gradient(165deg,rgba(13,16,32,.86),rgba(5,6,18,.78));box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.pane-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.pane-head b{font-family:var(--font-display);font-weight:500;font-size:1rem;color:rgba(255,255,255,.95)}
+.pane-head span{font-family:var(--font-mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(0,229,255,.7)}
+canvas.sq{display:block;width:min(100%,calc(100vh - 380px));min-width:min(100%,300px);aspect-ratio:1/1;margin:0 auto;border-radius:6px;background:#03040c}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font:400 .58rem/1.6 var(--font-mono);letter-spacing:.05em;color:rgba(255,255,255,.55);margin-top:10px}
+.legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px}
+.say{min-height:2.9em;margin-top:10px;font:400 .62rem/1.5 var(--font-mono);letter-spacing:.08em;color:rgba(255,255,255,.55)}
+.say b{font-weight:400;color:var(--accent)}.say b.miss{color:var(--miss)}
+
+.chain{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid rgba(255,255,255,.08);border-radius:14px;background:rgba(13,16,32,.5)}
+.link{position:relative;padding:10px 16px;min-width:0}
+.link + .link{border-left:1px solid rgba(255,255,255,.07)}
+.link h3{font:400 .56rem/1.4 var(--font-mono);letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:2px}
+.link p{font:300 .54rem/1.5 var(--font-mono);letter-spacing:.04em;color:rgba(255,255,255,.4);margin-bottom:8px;min-height:1.6em}
+.big{font:300 1.5rem/1.1 var(--font-display);color:rgba(255,255,255,.95)}
+.big small{font:300 .56rem/1 var(--font-mono);letter-spacing:.1em;color:rgba(255,255,255,.4);margin-left:.5em}
+.pips{display:flex;gap:3px}
+.pips i{flex:1;height:10px;border-radius:2px;background:rgba(255,255,255,.06)}
+.pips i.on{background:var(--accent);box-shadow:0 0 8px rgba(0,229,255,.6)}
+.duel{display:grid;grid-template-columns:auto 1fr;gap:5px 10px;align-items:center;font:300 .5rem/1 var(--font-mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+.meter{height:10px;background:rgba(255,255,255,.06);border-radius:2px;overflow:hidden}
+.meter i{display:block;height:100%;width:0}
+#m-up{background:var(--up);box-shadow:0 0 10px rgba(255,171,0,.6)}#m-down{background:var(--down);box-shadow:0 0 10px rgba(255,64,129,.6)}
+
+.transport{position:sticky;bottom:10px;z-index:5;margin-top:16px;padding:12px 14px 10px;border:1px solid rgba(0,229,255,.2);border-radius:14px;background:#090b18;box-shadow:0 -12px 40px rgba(2,2,10,.6)}
+.tbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:10px}
+#play{min-width:92px;text-align:center;color:var(--accent);border-color:rgba(0,229,255,.35)}
+.speeds{display:flex;gap:4px;flex-wrap:wrap}
+.speeds button.ch{padding:10px 9px;letter-spacing:.08em}
+#clock{margin-left:auto;font:400 .68rem/1.3 var(--font-mono);letter-spacing:.08em;color:rgba(255,255,255,.75);text-align:right}
+#clock small{display:block;font-size:.54rem;color:rgba(255,255,255,.4);letter-spacing:.1em}
+#timeline{display:block;width:100%;height:70px;touch-action:none;cursor:pointer;border-radius:4px}
+input[type=range]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.keys{font:300 .54rem/1.7 var(--font-mono);letter-spacing:.08em;color:rgba(255,255,255,.38);margin-top:4px}
+
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 32px;margin-top:2rem}
+.notes h2{grid-column:1/-1;font-family:var(--font-display);font-weight:300;font-size:1.35rem;color:rgba(255,255,255,.96);margin-bottom:.6rem}
+.entry{margin-bottom:1.1rem;padding-left:1rem;border-left:1px solid rgba(0,229,255,.2)}
+.entry b{display:block;font-family:var(--font-mono);font-weight:400;font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(0,229,255,.75);margin-bottom:.35rem}
+.entry p{font-size:.84rem;line-height:1.65;color:rgba(255,255,255,.62)}
+.entry.warn{border-left-color:var(--up)}.entry.warn b{color:var(--up)}
+#loadmsg{font:400 .6rem/1.5 var(--font-mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+@media (max-width:820px){
+  .id-name{font-size:.8rem;letter-spacing:.32em}.id-role{font-size:.5rem;letter-spacing:.2em}.rec{display:none}
+  .pick{grid-template-columns:1fr;gap:6px}.pick .lab{display:none}
+  .stagegrid{grid-template-columns:minmax(0,1fr);gap:8px}.pane{padding:10px}
+  canvas.sq{width:100%}
+  .chain{grid-template-columns:repeat(2,minmax(0,1fr))}.link:nth-child(3){border-left:0}.link:nth-child(n+3){border-top:1px solid rgba(255,255,255,.07)}
+  .transport{bottom:0;margin:10px -16px 0;border-radius:14px 14px 0 0;border-width:1px 0 0;padding:10px 16px 12px}
+  .tbar{flex-wrap:nowrap}.speeds{flex-wrap:nowrap}#play{min-width:64px;padding:9px 8px}.speeds button.ch{padding:9px 6px;letter-spacing:.02em}
+  #clock small{display:none}.notes{grid-template-columns:minmax(0,1fr)}
+}
+.letout{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.letout[hidden],.letout [hidden]{display:none}
+.letout span{font-size:.72rem;line-height:1.5;color:rgba(255,255,255,.5);flex:1 1 220px}
+.letout a{color:inherit}
+#loose{position:fixed;left:0;top:0;width:100vw;height:100vh;pointer-events:none;z-index:40;display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="vignette"></div>
+<canvas id="loose" aria-hidden="true"></canvas>
+<div class="wrap">
+  <header class="site">
+    <a class="identity" href="https://plwp.net">
+      <div class="id-name">Pat Prendergast</div>
+      <div class="id-rule"></div>
+      <div class="id-role">DishBrain Pong in software &middot; data dive</div>
+    </a>
+    <div class="rec">Recording, not live</div>
+  </header>
+
+  <div class="eyebrow">Scored sessions of a simulation, replayed</div>
+  <h1>The game and the neurons, tic by tic</h1>
+  <div class="h-rule"></div>
+  <p class="dek">In 2022 Cortical Labs reported that neurons in a dish got better at Pong when the game answered a hit with a
+    regular burst of stimulation and a miss with four seconds of random stimulation. These are sessions from a software
+    reproduction: model neurons, no living cells. The game tells the neurons where the ball is; the neurons' own spikes move
+    the paddle. They are from the reproduction's second pass, in which the game follows Cortical Labs' own: the paddle
+    carries momentum and is pushed by how far each side's firing is above its usual rate.</p>
+
+  <div class="pick">
+    <div class="lab">Session</div><div class="row" id="sessions"><span id="loadmsg">Loading recordings</span></div>
+  </div>
+
+  <section class="stagegrid">
+    <figure class="pane">
+      <div class="pane-head"><b>The game</b><span id="gamehead">Pong &middot; 100 tics a second</span></div>
+      <canvas id="court" class="sq" width="720" height="720" aria-label="The Pong court, drawn from the recorded positions"></canvas>
+      <div class="say" id="say" aria-live="off"></div>
+    </figure>
+    <figure class="pane">
+      <div class="pane-head"><b id="brainname">The neurons</b><span id="drawn">loading</span></div>
+      <canvas id="cells" class="sq" width="720" height="720" aria-label="The model's neurons, each flashing when it fires"></canvas>
+      <div class="legend">
+        <span><i style="background:var(--accent)"></i>sensory sites: where the game's pulses land</span>
+        <span><i style="background:var(--up)"></i>&ldquo;up&rdquo; neurons</span>
+        <span><i style="background:var(--down)"></i>&ldquo;down&rdquo; neurons</span>
+        <span><i style="background:#8f97c4"></i>the rest</span>
+      </div>
+      <div class="letout" id="letout" hidden>
+        <button class="ch" id="release" aria-pressed="false">Release the worm</button>
+        <span id="loosenote" hidden>Not a drawing: this worm is run live by <a href="https://github.com/heyseth/worm-sim" rel="noopener">worm-sim</a> (Seth Miller and contributors, MIT licence), a model of the worm's nervous system built from its published wiring, whose muscles bend a body on a surface that resists sideways slip. Nothing on this page steers it. It has the whole page to crawl on, not just the part in view, so scroll to find it; at the page's edge its touch neurons are excited, as at the window's edge on worm-sim's own page. Parts of that model are built in by hand, not read from the wiring: the head's rhythm, the stretch sensing that passes a bend along the body, and the rule that ends a long reversal in a turn. It is not the model that played Pong: the dots are that model's 299 cells, and 272 of them are lit by worm-sim's neuron of the same name. The other 27 (the pharynx's cells, HSN and the VC cells) have none in worm-sim and stay dim. Escape calls it back.</span>
+      </div>
+    </figure>
+
+    <div class="chain" aria-hidden="true">
+      <div class="link"><h3>Where the ball is</h3><p>one of eight sites, counted from the paddle's centre; faster pulses as the ball nears</p>
+        <div class="pips" id="sites"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="link"><h3>What the neurons say</h3><p>spikes in the last tenth of a second</p>
+        <div class="duel"><span>up</span><div class="meter"><i id="m-up"></i></div><span>down</span><div class="meter"><i id="m-down"></i></div></div></div>
+      <div class="link"><h3>Score so far</h3><p>hits and misses up to the playhead</p>
+        <div class="big"><span id="hits">0</span><small>hits</small> <span id="misses">0</span><small>misses</small></div></div>
+      <div class="link"><h3>Share of balls returned</h3><p>minutes 0 to 5, then 6 to 20, as the paper splits a session</p>
+        <div class="big"><span id="hr1">&ndash;</span><small>early</small> <span id="hr2">&ndash;</span><small>late</small></div></div>
+    </div>
+  </section>
+
+  <div class="transport">
+    <div class="tbar">
+      <button class="ch" id="play" aria-label="Play or pause">Play</button>
+      <div class="speeds" id="speeds" role="group" aria-label="Playback speed"></div>
+      <div id="clock">00:00.0<small>of 20:00</small></div>
+    </div>
+    <canvas id="timeline" aria-hidden="true"></canvas>
+    <input type="range" id="seek" min="0" max="119999" value="0" aria-label="Position in the session, in tics">
+    <div class="keys">Timeline: each rising mark is a hit, each falling mark a miss; the line is the share of balls returned over the last minute. Click or drag to move. Space plays and pauses, arrow keys step ten seconds.</div>
+  </div>
+
+  <section class="notes">
+    <h2>What you are looking at</h2>
+    <div class="entry"><b>The recording</b><p id="n-rec"></p></div>
+    <div class="entry"><b>The neurons drawn</b><p id="n-drawn"></p></div>
+    <div class="entry"><b>The stimulation</b><p>While the ball is in play, one of eight sites is pulsed, chosen by where the ball is along the paddle's wall
+      relative to the paddle, at 4 pulses a second when the ball is far and 40 when it is close. After a hit every site gets ten
+      pulses in a tenth of a second. After a miss every site gets random pulses for four seconds, the game waits, and the ball is
+      served again. Conditions other than full feedback leave parts of this out; the session's label says which.</p></div>
+    <div class="entry warn"><b>What this is not</b><p>Nothing here is a living neuron, and nothing was run on Cortical Labs' hardware. Whether these
+      model networks learned anything is a question for the scored sessions and the read-out, not for the eye: a paddle that
+      never moves also returns about half the balls in this game. In the scored second pass neither the model culture nor the worm's wiring beat its own controls. The worm wired by its head sensors is from later tinkering, kept apart from that result.</p></div>
+  </section>
+</div>
+
+<script src="data/manifest.js"></script>
+<script>
+(function(){
+'use strict';
+var TPS=100, T1=30000, COURT=600, PADDLE=250, FREEZE=822, RANDOM=400, BURST=10;
+var LABEL={culture:'Simulated dish culture',worm:'Worm wiring',fly:'Fly wiring'};
+var COND={stim:'full feedback',frozen:'full feedback, learning off',silent:'silence after a miss',nofb:'no feedback',rest:'no game input',swap:'feedback swapped',reward:'reward rule'};
+var ROLE=['#8f97c4','#00e5ff','#ffab00','#ff4081'];
+var $=function(id){return document.getElementById(id)};
+var S=null, t=0, playing=false, speed=1, lastNow=0, glow=null, shownT=-1, played=0, applied=0;   /* played: tics already applied; applied: how many times a tic has been applied since the last jump */
+var SEGS=24, PTS=97, back=new Float32Array(SEGS), belly=new Float32Array(SEGS), bend=new Float32Array(SEGS), wires=null;   /* the worm's muscles and bends */
+var court=$('court').getContext('2d'), cells=$('cells').getContext('2d'), tl=$('timeline');
+
+function unpack(b64, Type){
+  var bin=atob(b64), bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+  var stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  return new Response(stream).arrayBuffer().then(function(buf){return new Type(buf)});
+}
+function loadScript(src){return new Promise(function(ok,bad){var s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=bad;document.head.appendChild(s)})}
+
+var asked=0; var settled=0;      /* asked: the latest choice; settled: the choice now on screen */            /* each choice of session; a load that finishes after a later choice is dropped */
+function open(name){
+  var mine=++asked;
+  playing=false; $('play').textContent='Play'; recall();
+  [].forEach.call(document.querySelectorAll('button.sess'),function(b){b.setAttribute('aria-pressed',b.dataset.name===name)});
+  $('drawn').textContent='loading';
+  var ready=(window.PONG&&window.PONG[name])?Promise.resolve():loadScript('data/'+name+'.js');
+  return ready.then(function(){
+    var d=window.PONG[name];
+    return Promise.all([unpack(d.ball_x,Int16Array),unpack(d.ball_y,Int16Array),unpack(d.paddle,Int16Array),unpack(d.up,Uint8Array),
+      unpack(d.down,Uint8Array),unpack(d.stim_site,Int8Array),unpack(d.event,Uint8Array),unpack(d.spike_count,Uint16Array),
+      unpack(d.spike_who,Uint16Array),unpack(d.random_sites,Uint8Array)]).then(function(a){
+        if(mine!==asked) return false;       /* resolves true only for the load that was shown */
+        var n=d.tics, at=new Uint32Array(n+1), hitsTo=new Uint16Array(n+1), missTo=new Uint16Array(n+1), lastEvent=new Int32Array(n), kind=new Uint8Array(n);
+        var le=-1, lk=0;
+        for(var i=0;i<n;i++){
+          at[i+1]=at[i]+a[7][i];
+          hitsTo[i+1]=hitsTo[i]+(a[6][i]===1?1:0); missTo[i+1]=missTo[i]+(a[6][i]===2?1:0);
+          if(a[6][i]){le=i;lk=a[6][i]} lastEvent[i]=le; kind[i]=lk;
+        }
+        recall(); settled=mine;
+        S={d:d,bx:a[0],by:a[1],pad:a[2],up:a[3],down:a[4],site:a[5],ev:a[6],at:at,who:a[8],rnd:a[9],hitsTo:hitsTo,missTo:missTo,lastEvent:lastEvent,kind:kind,tics:n};
+        glow=new Float32Array(d.shown); back.fill(0); belly.fill(0); bend.fill(0); t=0; played=0; applied=0; shownT=-1; wires=null;
+        if(d.body){wires=[]; for(var q=0;q<d.shown;q++) wires.push([]); d.body.junctions.forEach(function(j){wires[j[0]].push(j)})}
+        $('seek').max=n-1;
+        $('brainname').textContent=d.label||LABEL[d.brain]||d.brain; $('letout').hidden=!d.body;
+        $('drawn').textContent=d.shown.toLocaleString('en-AU')+' of '+d.neurons.toLocaleString('en-AU')+' neurons drawn';
+        $('gamehead').textContent='Pong · '+(COND[d.condition]||d.condition)+' · session seed '+d.seed;
+        $('n-rec').textContent='This is '+(d.label||LABEL[d.brain]||d.brain).toLowerCase()+', condition “'+(COND[d.condition]||d.condition)+'”, session seed '+d.seed+
+          ': a twenty-minute session of '+d.tics.toLocaleString('en-AU')+' tics with '+d.hits+' hits and '+d.misses+' misses. '+(d.source==='confirm'?
+          'It is not one of the registered sessions. After they were scored, the game was wired to the worm’s own dorsal and ventral head sensors, each on the side it already drives, with the learning rule three times as fast. That worm plays by reflex and gets better with experience, and it ends up playing just as well when the stimulation comes at times unrelated to the game. This session is from the confirming run of that finding and was played again with every spike kept; the build checked it against the stored session hit for hit.':
+          'It was played again with every spike logged, and the build checked that the re-recording matches the scored session hit for hit and spike for spike at the paddle.');
+        $('n-drawn').textContent=d.brain==='culture'?
+          ('The model culture has '+d.neurons.toLocaleString('en-AU')+' neurons scattered over an 8 by 8 electrode array. '+d.shown.toLocaleString('en-AU')+' are drawn where they sit: a sample of those under each sensory and motor electrode, and a sample of the rest. '+
+           d.spikes_shown.toLocaleString('en-AU')+' of the session’s '+d.spikes_all.toLocaleString('en-AU')+' spikes are theirs.'):
+          ('All '+d.neurons+' neurons of the worm are drawn at their published cell-body positions, seen from the side with the nose at the left and the back uppermost. The worm is drawn to scale: an adult is about a millimetre long and seventy thousandths of a millimetre wide, more than half its neurons are in the head, a line of motor neurons runs along the belly, and a few cells are in the tail. '+
+           'The bending is the model’s own. Each motor neuron’s spike adds to the muscles it has junctions on, from the published table of the worm’s neuromuscular junctions (acetylcholine contracts a muscle, GABA relaxes it); the muscles lie in 24 rows from nose to tail, and each stretch of the body bends towards the back or the belly as one side’s muscles outdo the other’s. Three things here are not from the worm: how strongly activation bends the body is set by eye; there is no ground, so the worm bends but does not crawl; and the model’s neurons are driven by a Pong game, with none of the stretch sensing a real worm uses to make its travelling wave, so do not expect a crawling gait. The bending has no bearing on the game: the paddle is moved by eight head motor neurons only. '+
+           'Real worm neurons mostly do not spike; these are spiking stand-ins on the worm’s wiring.');
+        drawTimeline(); render(true);
+        return true;
+      });
+  });
+}
+
+function stimNow(i){
+  /* what the game is sending at tic i, from the events and the session's condition */
+  var c=S.d.condition, e=S.lastEvent[i], k=S.kind[i], since=i-e;
+  if(e<0) return 'place';
+  var hitKind=(c==='stim'||c==='frozen')?'burst':(c==='swap'?'random':'none');
+  var missKind=(c==='stim'||c==='frozen')?'random':(c==='swap'?'burst':'none');
+  if(k===1){ if(hitKind==='burst'&&since<BURST) return 'burst'; if(hitKind==='random'&&since<RANDOM) return 'random-hit'; return 'place'; }
+  if(c==='nofb') return 'place';
+  if(since<FREEZE){ if(missKind==='random'&&since<RANDOM) return 'random'; if(missKind==='burst'&&since<BURST) return 'burst-miss'; return 'wait'; }
+  return 'place';
+}
+
+function drawCourt(i){
+  var c=court, W=720, m=60, s=(W-2*m)/COURT;
+  c.clearRect(0,0,W,W);
+  c.strokeStyle='rgba(255,255,255,.14)'; c.lineWidth=1; c.strokeRect(m+.5,m+.5,COURT*s,COURT*s);
+  var what=stimNow(i), pad=S.pad[i], site=S.site[i];
+  /* the eight sites, measured from the paddle's centre, along the paddle's wall */
+  var centre=pad+PADDLE/2;
+  for(var k=0;k<8;k++){
+    var y0=centre-300+75*k, on=(what==='place'&&site===k)||what==='burst'||what==='burst-miss'||((what==='random'||what==='random-hit')&&(((S.rnd[i]|S.rnd[Math.max(0,i-1)]|S.rnd[Math.max(0,i-2)]|S.rnd[Math.max(0,i-3)])>>k)&1));   /* the session's own random pulses, each shown for four tics so it can be seen */
+    var a=Math.max(0,y0), b=Math.min(COURT,y0+75);
+    if(b<=a) continue;
+    c.fillStyle=on?'rgba(0,229,255,.85)':'rgba(0,229,255,.10)';
+    c.fillRect(m-26,m+a*s+1,10,(b-a)*s-2);
+  }
+  c.fillStyle='rgba(255,255,255,.92)'; c.fillRect(m-10,m+pad*s,8,PADDLE*s);
+  var frozen=(what==='random'||what==='wait'||what==='burst-miss');
+  c.beginPath(); c.arc(m+S.bx[i]*s,m+S.by[i]*s,7,0,6.2832);
+  c.fillStyle=frozen?'rgba(255,255,255,.3)':'#fff'; c.fill();
+  if(S.ev[i]===1||(S.kind[i]===1&&i-S.lastEvent[i]<12)){c.strokeStyle='rgba(0,229,255,.8)';c.lineWidth=2;c.strokeRect(m-11,m+pad*s-1,10,PADDLE*s+2)}
+  var say=$('say'), txt;
+  if(what==='place') txt=S.d.condition==='rest'?'The game sends nothing in this condition.':'Sending: where the ball is, on site <b>'+(site>=0?site+1:'–')+'</b> of 8.';
+  else if(what==='burst') txt='<b>Hit.</b> Every site gets the same ten pulses in a tenth of a second.';
+  else if(what==='random') txt='<b class="miss">Miss.</b> Every site gets random pulses for four seconds; the ball waits.';
+  else if(what==='random-hit') txt='<b>Hit.</b> In this condition a hit gets the random pulses.';
+  else if(what==='burst-miss') txt='<b class="miss">Miss.</b> In this condition a miss gets the regular burst.';
+  else txt='<b class="miss">Miss.</b> The ball waits to be served again.';
+  if(say.dataset.t!==txt){say.innerHTML=txt;say.dataset.t=txt}
+  var pips=$('sites').children;
+  for(k=0;k<8;k++) pips[k].className=((what==='place'&&site===k)||what==='burst'||what==='burst-miss')?'on':'';
+}
+
+/* A stretch's bend in radians: the back's muscles against the belly's. 0.3 is about the deepest bend of a crawling worm over a twenty-fourth of its length; the 150 that turns activation into bend is set by eye, because the model has no muscle to calibrate it. */
+function want(g){return .3*Math.tanh((Math.max(0,back[g])-Math.max(0,belly[g]))/150)}
+var BODY=.9, MID=.27;     /* the worm's length and height on the panel */
+function halfWidth(body,s){return body.slender*Math.min(1,Math.pow(Math.max(0,Math.min(s/.05,(1-s)/.25)),.6))}
+function wormNow(body){
+  /* the worm's midline now: straight at rest, each stretch turned by its bend. Up on the page is the worm's back. */
+  var x=new Float32Array(PTS), y=new Float32Array(PTS), nx=new Float32Array(PTS), ny=new Float32Array(PTS), h=new Float32Array(PTS);
+  var turn=0, k, mean=0, ang=new Float32Array(PTS);
+  for(k=0;k<PTS;k++){
+    var s=k/(PTS-1), g=s*SEGS-.5, g0=Math.max(0,Math.min(SEGS-1,Math.floor(g))), g1=Math.min(SEGS-1,g0+1), u=Math.max(0,Math.min(1,g-g0));
+    turn-=(bend[g0]*(1-u)+bend[g1]*u)*SEGS/(PTS-1);            /* shortening the back's muscles turns the body upward */
+    ang[k]=turn; mean+=turn/PTS; h[k]=BODY*halfWidth(body,s);
+  }
+  var px=0, py=0, sx=0, sy=0, len=BODY/(PTS-1);
+  for(k=0;k<PTS;k++){
+    var th=ang[k]-mean; x[k]=px; y[k]=py; nx[k]=-Math.sin(th); ny[k]=Math.cos(th); sx+=px/PTS; sy+=py/PTS;
+    px+=len*Math.cos(th); py+=len*Math.sin(th);
+  }
+  for(k=0;k<PTS;k++){x[k]+=.5-sx; y[k]+=MID-sy}
+  return {x:x,y:y,nx:nx,ny:ny,h:h};
+}
+
+/* wild:begin */
+/* The worm let out on the page is not drawn by this page: it is run, live, by worm-sim (Seth Miller and contributors,
+   MIT; vendor/worm-sim, where the README says what was taken and what that model builds in by hand). Its nervous
+   system model is stepped sixty times a second; its muscles bend a chain-of-segments body on a surface that resists
+   sideways slip; the bends that come back feed its stretch sensing. This page gives it the whole page to live on,
+   top to bottom, not the part in view, in the way worm-sim's own page gives it the window: neither the midline nor (given the body's half-width) the outline
+   passes the page's edge, a nose at the edge excites the nose touch neurons for two seconds and a tail at the edge
+   the tail touch neurons for one. It goes on crawling where it cannot be seen. Nothing here steers it. It is not
+   the model that played Pong. Lengths given to and by Wild are pixels of the page, from its top left corner. */
+var WILD=['vendor/worm-sim/constants.js','vendor/worm-sim/connectome.js','vendor/worm-sim/body.js','data/worm_names.js'];
+function Wild(len,pts,pad){                   /* pad: the body's half-width, so that its outline and not only its midline stays on the page */
+  var NODES=35, SEG=6, k=len/(SEG*(NODES-1)), in0=(pad||0)/k, nose=0, rear=0, owed=0, touches=0, me={};
+  BRAIN.setup(); BRAIN.reversing=false; BRAIN.reversalTicks=0; BRAIN.turning=0; BRAIN.reverseDrive=0;
+  BRAIN.headRhythm={phase:1,ticks:0}; BRAIN.tailRhythm={phase:1,ticks:0};
+  var body=new PhysicsWorm(NODES,SEG);
+  me.place=function(hx,hy,tx,ty,w,h){        /* laid straight from head toward tail, moved if need be to lie inside the page */
+    var d=Math.hypot(tx-hx,ty-hy)||1, ux=(tx-hx)/d, uy=(ty-hy)/d, ex=hx+ux*len, ey=hy+uy*len, m=(pad||0)+.04*len;
+    var dx=Math.max(m-Math.min(hx,ex),0)+Math.min(w-m-Math.max(hx,ex),0), dy=Math.max(m-Math.min(hy,ey),0)+Math.min(h-m-Math.max(hy,ey),0);
+    for(var i=0;i<NODES;i++){var n=body.nodes[i]; n.x=(hx+dx)/k+ux*SEG*i; n.y=(hy+dy)/k+uy*SEG*i; n.vx=0; n.vy=0}
+    body.segmentBends=[]; nose=0; rear=0; owed=0;
+  };
+  function hold(w,h){                         /* keep the body on the page; a nose or a tail at the edge is felt */
+    for(var i=0,last=NODES-1;i<=last;i++){
+      var n=body.nodes[i], x=Math.max(in0,Math.min(w/k-in0,n.x)), y=Math.max(in0,Math.min(h/k-in0,n.y));
+      if(x===n.x&&y===n.y) continue;
+      n.x=x; n.y=y;
+      if(i===0){if(!nose) touches++; nose=120} else if(i>=last-2) rear=60;
+    }
+  }
+  function tick(w,h){                         /* one sixtieth of a second, as worm-sim's own update() does it */
+    hold(w,h);
+    BRAIN.foodGradient=0;
+    BRAIN.stimulateNoseTouchNeurons=nose>0; if(nose>0) nose--;
+    BRAIN.stimulateTailTouchNeurons=rear>0; if(rear>0) rear--;
+    BRAIN.stimulateHungerNeurons=true;
+    BRAIN.update(body.segmentBends);
+    for(var q=0;q<4;q++) body.update(BRAIN.segmentActivations);
+    hold(w,h);                                /* added here: worm-sim holds it at the start of a tick only, and draws it a little over the edge */
+  }
+  me.step=function(dt,w,h){                  /* real time, and never more than four ticks a frame */
+    owed+=Math.min(.25,dt)*60;
+    for(var n=0;owed>=1&&n<4;n++){tick(w,h); owed--}
+    if(n===4) owed=0;
+  };
+  me.shape=function(){                       /* the midline, head first, evenly spaced, and the normal that points to the belly */
+    var x=new Float32Array(pts), y=new Float32Array(pts), nx=new Float32Array(pts), ny=new Float32Array(pts), N=body.nodes;
+    for(var q=0;q<pts;q++){
+      var f=q/(pts-1)*(NODES-1), i=Math.min(NODES-2,Math.floor(f)), u=f-i;
+      x[q]=(N[i].x+(N[i+1].x-N[i].x)*u)*k; y[q]=(N[i].y+(N[i+1].y-N[i].y)*u)*k;
+    }
+    for(q=0;q<pts;q++){var a=Math.max(0,q-1), b=Math.min(pts-1,q+1), dx=x[b]-x[a], dy=y[b]-y[a], d=Math.hypot(dx,dy)||1; nx[q]=-dy/d; ny[q]=dx/d}
+    return {x:x,y:y,nx:nx,ny:ny};
+  };
+  me.head=function(){return {x:body.nodes[0].x*k,y:body.nodes[0].y*k}};
+  me.doing=function(){return BRAIN.reversing?'back':BRAIN.turning>0?'omega':'forward'};
+  me.lit=function(name){return BRAIN.activity(name)};      /* a neuron's output now, 0 to 1 */
+  me.touched=function(){return {times:touches,nose:nose>0,tail:rear>0}};
+  me.bends=function(){return Array.from(body.segmentBends||[])};      /* worm-sim's own reading of each joint: positive toward the belly */
+  me.len=len;
+  return me;
+}
+/* wild:end */
+var loose=null, page=$('loose'), fetching=null, bid=0;           /* loose: the worm while it is out on the page */
+function ground(){                             /* the whole page, in pixels: what scrolling can bring into view */
+  var e=document.documentElement;
+  return {w:Math.max(e.scrollWidth||0,window.innerWidth), h:Math.max(e.scrollHeight||0,window.innerHeight), x:window.scrollX||0, y:window.scrollY||0};
+}
+function release(){
+  if(!S||!S.d.body||loose||asked!==settled) return Promise.resolve(false);      /* not while another session is on its way */
+  var mine=asked, my=++bid;                    /* my: this press; calling the worm back before it is out withdraws it */
+  $('release').disabled=true;
+  fetching=fetching||WILD.reduce(function(sofar,src){return sofar.then(function(){return loadScript(src)})},Promise.resolve());
+  return fetching.then(function(){
+    $('release').disabled=false;
+    if(loose||my!==bid||asked!==mine||asked!==settled||!S||!S.d.body) return false;
+    var r=$('cells').getBoundingClientRect(), k=r.width/720, m=24, B=wormNow(S.d.body), G=ground();
+    var at=function(q){return {x:G.x+r.left+(m+B.x[q]*(720-2*m))*k, y:G.y+r.top+(m+B.y[q]*(720-2*m))*k}}, hd=at(0), tail=at(PTS-1);
+    var len=Math.max(120,Math.min(BODY*(720-2*m)*k,.6*Math.min(window.innerWidth,window.innerHeight)));
+    loose=Wild(len,PTS,len*S.d.body.slender); loose.place(hd.x,hd.y,tail.x,tail.y,G.w,G.h);
+    page.style.display='block'; $('release').textContent='Call the worm back'; $('release').setAttribute('aria-pressed','true'); $('loosenote').hidden=false;
+    return true;
+  },function(){fetching=null; $('release').disabled=false; $('release').textContent='The worm could not be fetched. Try again'; return false});
+}
+function recall(){
+  bid++;
+  if(!loose) return;
+  loose=null; page.style.display='none'; $('release').textContent='Release the worm'; $('release').setAttribute('aria-pressed','false'); $('loosenote').hidden=true;
+}
+function drawLoose(){
+  var dpr=window.devicePixelRatio||1, w=window.innerWidth, h=window.innerHeight, d=S.d, L=loose.len, names=window.PONG_WORM_NAMES||[];
+  if(page.width!==Math.round(w*dpr)||page.height!==Math.round(h*dpr)){page.width=Math.round(w*dpr); page.height=Math.round(h*dpr)}
+  var c=page.getContext('2d'), G=ground(); c.setTransform(dpr,0,0,dpr,0,0); c.clearRect(0,0,w,h);
+  var B=loose.shape(), q, hw=new Float32Array(PTS), named=names.length===d.shown;
+  c.translate(-G.x,-G.y);                    /* the canvas covers the window; the worm is on the page, which scrolls under it */
+  for(q=0;q<PTS;q++) hw[q]=L*halfWidth(d.body,q/(PTS-1));
+  c.beginPath();
+  for(q=0;q<PTS;q++){if(q)c.lineTo(B.x[q]+B.nx[q]*hw[q],B.y[q]+B.ny[q]*hw[q]); else c.moveTo(B.x[q]+B.nx[q]*hw[q],B.y[q]+B.ny[q]*hw[q])}
+  for(q=PTS-1;q>=0;q--) c.lineTo(B.x[q]-B.nx[q]*hw[q],B.y[q]-B.ny[q]*hw[q]);
+  c.closePath(); c.fillStyle='rgba(18,20,34,.72)'; c.fill(); c.strokeStyle='rgba(255,255,255,.34)'; c.lineWidth=1.5; c.stroke();
+  for(var j=0;j<d.shown;j++){               /* each cell where the panel has it, lit by worm-sim's neuron of the same name */
+    var f=d.body.s[j]*(PTS-1), i0=Math.min(PTS-2,Math.floor(f)), u=f-i0, a=d.body.across[j], gl=named?loose.lit(names[j]):0;
+    var hh=hw[i0]+(hw[i0+1]-hw[i0])*u;
+    c.globalAlpha=.45+.55*gl; c.fillStyle=ROLE[d.role[j]];
+    c.beginPath(); c.arc(B.x[i0]+(B.x[i0+1]-B.x[i0])*u-B.nx[i0]*a*hh, B.y[i0]+(B.y[i0+1]-B.y[i0])*u-B.ny[i0]*a*hh, (1.2+2.2*gl)*Math.max(.6,L/600), 0, 6.2832); c.fill();
+  }
+  c.globalAlpha=1;
+}
+
+function drawCells(){
+  var c=cells, W=720, m=24, d=S.d, n=d.shown;
+  c.clearRect(0,0,W,W);
+  if(d.brain==='culture'){
+    c.strokeStyle='rgba(255,255,255,.05)'; c.lineWidth=1;
+    for(var g=0;g<=8;g++){var p=m+(W-2*m)*g/8+.5;c.beginPath();c.moveTo(p,m);c.lineTo(p,W-m);c.moveTo(m,p);c.lineTo(W-m,p);c.stroke()}
+  }
+  var B=d.body?wormNow(d.body):null;
+  if(B){
+    c.beginPath();
+    for(var q=0;q<PTS;q++){var ox=m+(B.x[q]+B.nx[q]*B.h[q])*(W-2*m), oy=m+(B.y[q]+B.ny[q]*B.h[q])*(W-2*m); if(q)c.lineTo(ox,oy); else c.moveTo(ox,oy)}
+    for(q=PTS-1;q>=0;q--) c.lineTo(m+(B.x[q]-B.nx[q]*B.h[q])*(W-2*m), m+(B.y[q]-B.ny[q]*B.h[q])*(W-2*m));
+    c.closePath(); c.fillStyle='rgba(255,255,255,.035)'; if(!loose) c.fill(); c.strokeStyle='rgba(255,255,255,.16)'; c.lineWidth=1.5; if(loose) c.setLineDash([6,7]); c.stroke(); c.setLineDash([]);
+    c.font='300 15px IBM Plex Mono, monospace'; c.fillStyle='rgba(255,255,255,.4)';
+    if(loose){c.textAlign='center'; c.fillText('out on the page',m+.5*(W-2*m),m+(MID-.06)*(W-2*m)); c.textAlign='left'}
+    else {
+    c.fillText('head',m+(B.x[0])*(W-2*m)-14,m+(B.y[0]-.03)*(W-2*m)-8);
+    c.fillText('tail',m+(B.x[PTS-1])*(W-2*m)-18,m+(B.y[PTS-1]-.03)*(W-2*m)-8);
+    }
+    /* the head again, enlarged and drawn straight, so its cells can be told apart */
+    var HEAD=.17, mag=1/HEAD, top=.555, hy=m+(top+.215)*(W-2*m);
+    c.beginPath();
+    for(q=0;q<=40;q++){var hs=HEAD*q/40; var hx=m+(q/40)*(W-2*m); var hw=halfWidth(d.body,hs)*mag*(W-2*m); if(q)c.lineTo(hx,hy-hw); else c.moveTo(hx,hy-hw)}
+    for(q=40;q>=0;q--){hs=HEAD*q/40; c.lineTo(m+(q/40)*(W-2*m),hy+halfWidth(d.body,hs)*mag*(W-2*m))}
+    c.fillStyle='rgba(255,255,255,.03)'; c.fill(); c.strokeStyle='rgba(255,255,255,.12)'; c.lineWidth=1; c.stroke();
+    c.fillStyle='rgba(255,255,255,.4)'; c.fillText('the head, enlarged about six times and drawn straight',m+2,m+top*(W-2*m)-8);
+    c.textAlign='right'; c.fillText('back',W-m,hy-halfWidth(d.body,HEAD)*mag*(W-2*m)-8); c.fillText('belly',W-m,hy+halfWidth(d.body,HEAD)*mag*(W-2*m)+20); c.textAlign='left';
+  }
+  for(var j=0;j<n;j++){
+    var x,y,gl=glow[j], r=d.role[j];
+    if(B){
+      var f=d.body.s[j]*(PTS-1), i0=Math.min(PTS-2,Math.floor(f)), u=f-i0, a=d.body.across[j];
+      var cx=B.x[i0]+(B.x[i0+1]-B.x[i0])*u, cy=B.y[i0]+(B.y[i0+1]-B.y[i0])*u, hh=B.h[i0]+(B.h[i0+1]-B.h[i0])*u;
+      x=m+(cx-B.nx[i0]*a*hh)*(W-2*m); y=m+(cy-B.ny[i0]*a*hh)*(W-2*m);
+    } else { x=m+d.x[j]*(W-2*m); y=m+d.y[j]*(W-2*m); }
+    c.globalAlpha=(B?.45:.22)+(B?.55:.78)*gl; c.fillStyle=ROLE[r];
+    var rad=B?1.6+2.6*gl:2.1+3.2*gl;
+    if(!(B&&loose)){c.beginPath(); c.arc(x,y,rad,0,6.2832); c.fill()}
+    if(B&&d.body.s[j]<HEAD){
+      c.beginPath(); c.arc(m+(d.body.s[j]/HEAD)*(W-2*m), hy-a*halfWidth(d.body,d.body.s[j])*mag*(W-2*m), 3.4+4.5*gl, 0, 6.2832); c.fill();
+    }
+  }
+  c.globalAlpha=1;
+}
+
+function drawTimeline(){
+  var dpr=window.devicePixelRatio||1, w=tl.clientWidth, h=tl.clientHeight;
+  tl.width=w*dpr; tl.height=h*dpr;
+  var off=document.createElement('canvas'); off.width=tl.width; off.height=tl.height;
+  var c=off.getContext('2d'); c.scale(dpr,dpr);
+  c.fillStyle='rgba(255,255,255,.03)'; c.fillRect(0,0,w,h);
+  c.fillStyle='rgba(124,77,255,.10)'; c.fillRect(0,0,w*T1/S.tics,h);
+  var mid=h/2;
+  for(var i=0;i<S.tics;i++){
+    if(!S.ev[i]) continue;
+    var x=w*i/S.tics;
+    if(S.ev[i]===1){c.fillStyle='rgba(0,229,255,.75)';c.fillRect(x,mid-14,1,14)} else {c.fillStyle='rgba(255,110,64,.75)';c.fillRect(x,mid,1,14)}
+  }
+  c.strokeStyle="rgba(255,255,255,.5)"; c.lineWidth=1; c.beginPath();
+  var first=true, win=6000;
+  for(var px=0;px<w;px+=2){
+    var e=Math.min(S.tics,Math.round(S.tics*px/w)), b=Math.max(0,e-win), hh=S.hitsTo[e]-S.hitsTo[b], mm=S.missTo[e]-S.missTo[b];
+    if(hh+mm<3) continue;
+    var yv=h-4-(h-8)*hh/(hh+mm);
+    if(first){c.moveTo(px,yv);first=false} else c.lineTo(px,yv);
+  }
+  c.stroke();
+  c.font='300 10px IBM Plex Mono, monospace'; c.fillStyle='rgba(255,255,255,.4)';
+  c.fillText('minutes 0 to 5',6,12); c.fillText('minutes 6 to 20',w*T1/S.tics+6,12);
+  tl._base=off;
+}
+function drawPlayhead(){
+  var c=tl.getContext('2d'); c.setTransform(1,0,0,1,0,0); c.clearRect(0,0,tl.width,tl.height);
+  if(tl._base) c.drawImage(tl._base,0,0);
+  var x=tl.width*t/S.tics; c.fillStyle='#fff'; c.fillRect(x-1,0,2,tl.height);
+}
+
+function pct(h,m){return h+m?Math.round(100*h/(h+m))+'%':'–'}
+function render(force){
+  if(!S) return;
+  var i=Math.min(S.tics-1,Math.floor(t));
+  if(i===shownT&&!force&&!playing) return;
+  shownT=i;
+  drawCourt(i); drawCells(); drawPlayhead();
+  var u=0,dn=0; for(var k=Math.max(0,i-9);k<=i;k++){u+=S.up[k];dn+=S.down[k]}
+  var top=Math.max(8,u,dn); $('m-up').style.width=(100*u/top)+'%'; $('m-down').style.width=(100*dn/top)+'%';
+  $('hits').textContent=S.hitsTo[i+1]; $('misses').textContent=S.missTo[i+1];
+  var e1=Math.min(i+1,T1); $('hr1').textContent=pct(S.hitsTo[e1],S.missTo[e1]);
+  $('hr2').textContent=i+1>T1?pct(S.hitsTo[i+1]-S.hitsTo[T1],S.missTo[i+1]-S.missTo[T1]):'–';
+  var sec=i/TPS, mm=Math.floor(sec/60), ss=(sec%60).toFixed(1);
+  $('clock').firstChild.nodeValue=(mm<10?'0':'')+mm+':'+(ss<10?'0':'')+ss;
+  $('seek').value=i;
+}
+function advance(a,b){
+  a=Math.max(0,a); b=Math.min(S.tics,b); applied+=Math.max(0,b-a);
+  var body=S.d.body;
+  if(!body){ var k0=S.at[a], k1=S.at[b]; if(k1-k0>400000) k0=k1-400000; for(var k=k0;k<k1;k++) glow[S.who[k]]=1; return; }
+  /* the worm: a motor neuron's spike adds to the muscles it has junctions on (takes away, where it relaxes them); a muscle's activation fades with a time constant of a tenth of a second of game time */
+  if(b-a>600) {back.fill(0); belly.fill(0); a=b-600}
+  for(var i=a;i<b;i++){
+    for(var g=0;g<SEGS;g++){back[g]*=.905; belly[g]*=.905}
+    for(var k2=S.at[i];k2<S.at[i+1];k2++){
+      var n=S.who[k2], w=wires[n]; glow[n]=1;
+      for(var q=0;q<w.length;q++){back[w[q][1]]+=w[q][2]; belly[w[q][1]]+=w[q][3]}
+    }
+  }
+}
+
+function frame(now){
+  requestAnimationFrame(frame);
+  if(!S) return;
+  var dt=Math.min(.1,(now-lastNow)/1000); lastNow=now;
+  var fade=Math.exp(-dt*12);
+  for(var j=0;j<glow.length;j++) glow[j]*=fade;
+  if(S.d.body&&playing){var ease=1-Math.exp(-dt*Math.min(speed,4)*8); for(var g=0;g<SEGS;g++) bend[g]+=(want(g)-bend[g])*ease}
+  if(playing){
+    t+=dt*TPS*speed;
+    if(t>=S.tics){t=S.tics-1;playing=false;$('play').textContent='Play'}
+    var upTo=Math.floor(t)+1; advance(played,upTo); played=upTo;      /* each tic's spikes are applied once */
+  }
+  render(playing);
+  if(!playing) {drawCells()}
+  if(loose){var G=ground(); loose.step(dt,G.w,G.h); drawLoose()}
+}
+function seek(to){t=Math.max(0,Math.min(S.tics-1,to)); glow.fill(0); if(S.d.body){back.fill(0); belly.fill(0); advance(Math.floor(t)-200,Math.floor(t)-3); glow.fill(0)} advance(Math.floor(t)-3,Math.floor(t)+1); played=Math.floor(t)+1; applied=0; for(var g=0;g<SEGS;g++) bend[g]=want(g); render(true)}
+
+/* controls */
+[1,4,16,60].forEach(function(x){
+  var b=document.createElement('button'); b.className='ch'; b.textContent=x+'×'; b.setAttribute('aria-pressed',x===1);
+  b.onclick=function(){speed=x;[].forEach.call($('speeds').children,function(o){o.setAttribute('aria-pressed',o===b)})};
+  $('speeds').appendChild(b);
+});
+$('play').onclick=function(){ if(!S) return; if(t>=S.tics-1) seek(0); playing=!playing; this.textContent=playing?'Pause':'Play' };
+function fromPointer(e){var r=tl.getBoundingClientRect(); seek(S.tics*(e.clientX-r.left)/r.width)}
+tl.addEventListener('pointerdown',function(e){if(!S)return;tl.setPointerCapture(e.pointerId);fromPointer(e);tl._drag=true});
+tl.addEventListener('pointermove',function(e){if(tl._drag)fromPointer(e)});
+tl.addEventListener('pointerup',function(){tl._drag=false});
+$('seek').addEventListener('input',function(){if(S)seek(+this.value)});
+document.addEventListener('keydown',function(e){
+  if(!S||e.target.tagName==='BUTTON'&&e.key===' ') return;
+  if(e.key===' '){e.preventDefault();$('play').click()}
+  else if(e.key==='ArrowRight'){seek(t+1000)} else if(e.key==='ArrowLeft'){seek(t-1000)}
+  else if(e.key==='Escape'){recall()}
+});
+$('release').onclick=function(){ if(loose) recall(); else release() };
+window.addEventListener('resize',function(){if(S){drawTimeline();render(true)}});
+
+/* session picker */
+var box=$('sessions'), M=window.PONG_MANIFEST||[];
+box.textContent='';
+if(!M.length){box.innerHTML='<span id="loadmsg">No recordings found beside this page</span>'}
+M.forEach(function(m){
+  var b=document.createElement('button'); b.className='ch sess'; b.dataset.name=m.name; b.setAttribute('aria-pressed','false');
+  b.innerHTML='<span class="nm">'+(m.label||LABEL[m.brain]||m.brain)+'</span><span class="val">'+(COND[m.condition]||m.condition)+' · '+m.hits+' hits, '+m.misses+' misses</span>';
+  b.onclick=function(){open(m.name)};
+  box.appendChild(b);
+});
+window.PONG_VIEW={release:release,recall:recall,loose:function(){return loose?{head:loose.head(),len:loose.len,shape:loose.shape(),doing:loose.doing(),ground:ground()}:null},open:open,seek:function(x){seek(x)},state:function(){return {t:t,played:played,applied:applied,playing:playing,name:S&&S.d.name,shown:S&&S.d.shown,bend:S&&S.d.body?Array.from(bend):null,target:S&&S.d.body?Array.from(bend,function(_,g){return want(g)}):null}}};
+function first(){var want=location.hash.replace('#',''), pick=M.filter(function(r){return r.brain===want})[0]||M[0]; return pick.name}
+if(M.length) open(first()).then(function(shown){ if(shown&&/[?&]t=(\d+)/.test(location.search)) seek(+RegExp.$1) });
+window.addEventListener('hashchange',function(){if(M.length&&S&&first()!==S.d.name) open(first())});
+requestAnimationFrame(function(n){lastNow=n;requestAnimationFrame(frame)});
+})();
+</script>
+</body>
+</html>

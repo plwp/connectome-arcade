@@ -1,0 +1,32 @@
+{
+ "fly.straight.frozen": {
+  "sessions": 6,
+  "follows": -0.526,
+  "off_centre": 88.4
+ },
+ "fly.straight.silent": {
+  "sessions": 6,
+  "follows": -0.542,
+  "off_centre": 87.9
+ },
+ "fly.straight.stim": {
+  "sessions": 6,
+  "follows": -0.619,
+  "off_centre": 105.1
+ },
+ "fly.swapped.frozen": {
+  "sessions": 6,
+  "follows": 0.8,
+  "off_centre": 80.0
+ },
+ "fly.swapped.silent": {
+  "sessions": 6,
+  "follows": 0.896,
+  "off_centre": 56.7
+ },
+ "fly.swapped.stim": {
+  "sessions": 6,
+  "follows": 0.868,
+  "off_centre": 62.0
+ }
+}

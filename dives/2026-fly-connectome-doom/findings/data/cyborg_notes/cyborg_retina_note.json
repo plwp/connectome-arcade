@@ -1,0 +1,14 @@
+{
+ "arm": "cyborg_retina",
+ "cells": 18914,
+ "teacher_mean": 380.6333333333333,
+ "own_mean": 298.9,
+ "tics": 20386,
+ "cells_used": 9080,
+ "fit_agreed": 0.8776,
+ "said": {
+  "-1": 4125,
+  "0": 13091,
+  "1": 3170
+ }
+}

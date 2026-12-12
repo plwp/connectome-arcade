@@ -1,0 +1,1847 @@
+{
+ "arms": {
+  "cl_random": {
+   "label": "Cortical Labs random source",
+   "mean": 256.5,
+   "median": 226.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.113,
+   "share_stay": 0.767,
+   "share_right": 0.12,
+   "pulses": 4724,
+   "spikes_left": 448,
+   "spikes_right": 473
+  },
+  "cl_random_draw1": {
+   "label": "Cortical Labs random source, extra draw 1 (exploratory)",
+   "mean": 231.9,
+   "median": 199.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.117,
+   "share_stay": 0.777,
+   "share_right": 0.106,
+   "pulses": 4632,
+   "spikes_left": 414,
+   "spikes_right": 392
+  },
+  "cl_random_draw2": {
+   "label": "Cortical Labs random source, extra draw 2 (exploratory)",
+   "mean": 241.4,
+   "median": 236.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.114,
+   "share_stay": 0.767,
+   "share_right": 0.119,
+   "pulses": 4261,
+   "spikes_left": 429,
+   "spikes_right": 447
+  },
+  "cl_random_draw3": {
+   "label": "Cortical Labs random source, extra draw 3 (exploratory)",
+   "mean": 209.6,
+   "median": 175.0,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.114,
+   "share_stay": 0.773,
+   "share_right": 0.113,
+   "pulses": 4555,
+   "spikes_left": 363,
+   "spikes_right": 355
+  },
+  "cl_random_draw4": {
+   "label": "Cortical Labs random source, extra draw 4 (exploratory)",
+   "mean": 226.1,
+   "median": 209.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.126,
+   "share_stay": 0.755,
+   "share_right": 0.118,
+   "pulses": 4011,
+   "spikes_left": 440,
+   "spikes_right": 420
+  },
+  "cl_random_relog": {
+   "label": "Cortical Labs random source",
+   "mean": 202.3,
+   "median": 170.0,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.113,
+   "share_stay": 0.772,
+   "share_right": 0.115,
+   "pulses": 3962,
+   "spikes_left": 345,
+   "spikes_right": 347
+  },
+  "culture_dish": {
+   "label": "Simulated culture: trained, DishBrain",
+   "mean": 254.6,
+   "median": 249.0,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.599,
+   "share_stay": 0.089,
+   "share_right": 0.312,
+   "pulses": 13594,
+   "spikes_left": 177714,
+   "spikes_right": 167381
+  },
+  "culture_frozen": {
+   "label": "Simulated culture: learning off",
+   "mean": 244.6,
+   "median": 249.5,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.625,
+   "share_stay": 0.088,
+   "share_right": 0.287,
+   "pulses": 12992,
+   "spikes_left": 175342,
+   "spikes_right": 166241
+  },
+  "culture_rstdp": {
+   "label": "Simulated culture: trained, reward",
+   "mean": 268.4,
+   "median": 261.5,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.595,
+   "share_stay": 0.088,
+   "share_right": 0.317,
+   "pulses": 14432,
+   "spikes_left": 180599,
+   "spikes_right": 167019
+  },
+  "fly": {
+   "label": "Fly model (first run)",
+   "mean": 269.4,
+   "median": 257.0,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.074,
+   "share_stay": 0.834,
+   "share_right": 0.091,
+   "pulses": 5767,
+   "spikes_left": 828,
+   "spikes_right": 525
+  },
+  "fly_dish": {
+   "label": "Fly model: trained, DishBrain",
+   "mean": 293.9,
+   "median": 265.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.149,
+   "share_stay": 0.74,
+   "share_right": 0.111,
+   "pulses": 5614,
+   "spikes_left": 1192,
+   "spikes_right": 762
+  },
+  "fly_frozen": {
+   "label": "Fly model: learning off",
+   "mean": 268.0,
+   "median": 258.0,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.08,
+   "share_stay": 0.842,
+   "share_right": 0.078,
+   "pulses": 5161,
+   "spikes_left": 879,
+   "spikes_right": 456
+  },
+  "fly_lateral_dish": {
+   "label": "Fly model, sides scrambled: trained, DishBrain",
+   "mean": 174.5,
+   "median": 155.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.065,
+   "share_stay": 0.932,
+   "share_right": 0.003,
+   "pulses": 4546,
+   "spikes_left": 246,
+   "spikes_right": 16
+  },
+  "fly_lateral_rstdp": {
+   "label": "Fly model, sides scrambled: trained, reward",
+   "mean": 155.7,
+   "median": 128.0,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.009,
+   "share_stay": 0.96,
+   "share_right": 0.031,
+   "pulses": 5177,
+   "spikes_left": 37,
+   "spikes_right": 136
+  },
+  "fly_rstdp": {
+   "label": "Fly model: trained, reward",
+   "mean": 240.0,
+   "median": 244.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.052,
+   "share_stay": 0.872,
+   "share_right": 0.076,
+   "pulses": 5025,
+   "spikes_left": 392,
+   "spikes_right": 331
+  },
+  "generic_dish": {
+   "label": "Random 299-neuron network: trained, DishBrain",
+   "mean": 187.1,
+   "median": 164.0,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.044,
+   "share_stay": 0.93,
+   "share_right": 0.026,
+   "pulses": 9746,
+   "spikes_left": 2502,
+   "spikes_right": 2061
+  },
+  "generic_frozen": {
+   "label": "Random 299-neuron network: learning off",
+   "mean": 171.5,
+   "median": 165.8,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.461,
+   "share_stay": 0.081,
+   "share_right": 0.458,
+   "pulses": 11584,
+   "spikes_left": 384045,
+   "spikes_right": 412155
+  },
+  "generic_rstdp": {
+   "label": "Random 299-neuron network: trained, reward",
+   "mean": 158.4,
+   "median": 145.8,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.006,
+   "share_stay": 0.546,
+   "share_right": 0.448,
+   "pulses": 10371,
+   "spikes_left": 50777,
+   "spikes_right": 56239
+  },
+  "random": {
+   "label": "Random steps",
+   "mean": 194.7,
+   "median": 178.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.326,
+   "share_stay": 0.336,
+   "share_right": 0.338,
+   "pulses": 0,
+   "spikes_left": 0,
+   "spikes_right": 0
+  },
+  "reflex": {
+   "label": "Software reflex, no neurons",
+   "mean": 378.4,
+   "median": 350.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.212,
+   "share_stay": 0.642,
+   "share_right": 0.146,
+   "pulses": 0,
+   "spikes_left": 0,
+   "spikes_right": 0
+  },
+  "reflex_relog": {
+   "label": "Software reflex, no neurons",
+   "mean": 378.4,
+   "median": 350.5,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.212,
+   "share_stay": 0.642,
+   "share_right": 0.146,
+   "pulses": 0,
+   "spikes_left": 0,
+   "spikes_right": 0
+  },
+  "still": {
+   "label": "Never moves",
+   "mean": 147.6,
+   "median": 128.0,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.0,
+   "share_stay": 1.0,
+   "share_right": 0.0,
+   "pulses": 0,
+   "spikes_left": 0,
+   "spikes_right": 0
+  },
+  "worm_dish": {
+   "label": "Worm model: trained, DishBrain",
+   "mean": 176.4,
+   "median": 153.5,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.021,
+   "share_stay": 0.916,
+   "share_right": 0.063,
+   "pulses": 8242,
+   "spikes_left": 13569,
+   "spikes_right": 14014
+  },
+  "worm_frozen": {
+   "label": "Worm model: learning off",
+   "mean": 185.6,
+   "median": 183.0,
+   "seeds": 50,
+   "replicates": 1,
+   "share_left": 0.007,
+   "share_stay": 0.27,
+   "share_right": 0.724,
+   "pulses": 6717,
+   "spikes_left": 16709,
+   "spikes_right": 19378
+  },
+  "worm_lateral_dish": {
+   "label": "Worm model, sides scrambled: trained, DishBrain",
+   "mean": 182.2,
+   "median": 160.0,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.102,
+   "share_stay": 0.881,
+   "share_right": 0.017,
+   "pulses": 9594,
+   "spikes_left": 15769,
+   "spikes_right": 11256
+  },
+  "worm_lateral_rstdp": {
+   "label": "Worm model, sides scrambled: trained, reward",
+   "mean": 147.6,
+   "median": 128.0,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.0,
+   "share_stay": 1.0,
+   "share_right": 0.0,
+   "pulses": 8314,
+   "spikes_left": 0,
+   "spikes_right": 0
+  },
+  "worm_rstdp": {
+   "label": "Worm model: trained, reward",
+   "mean": 147.6,
+   "median": 128.0,
+   "seeds": 50,
+   "replicates": 2,
+   "share_left": 0.0,
+   "share_stay": 1.0,
+   "share_right": 0.0,
+   "pulses": 8314,
+   "spikes_left": 0,
+   "spikes_right": 0
+  }
+ },
+ "tests": [
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "fly_rstdp",
+   "second": "fly_frozen on the training games",
+   "first_third": 57.8,
+   "last_third": -92.0,
+   "change": -149.8,
+   "ci_low": -273.4,
+   "ci_high": -47.9,
+   "n_first": 10,
+   "n_last": 10,
+   "verdict": "falls"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "fly_rstdp",
+   "second": "fly_frozen",
+   "mean_difference": -28.0,
+   "ci_low": -51.8,
+   "ci_high": -6.9,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 11,
+   "seeds_equal": 19
+  },
+  {
+   "test": "L3",
+   "question": "real wiring learns better than the same wiring with sides scrambled",
+   "first": "fly_rstdp",
+   "second": "fly_lateral_rstdp",
+   "mean_difference": 84.3,
+   "ci_low": 59.3,
+   "ci_high": 111.8,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 33,
+   "seeds_equal": 16
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source",
+   "first": "fly_rstdp",
+   "second": "cl_random",
+   "mean_difference": -16.5,
+   "ci_low": -49.6,
+   "ci_high": 18.1,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 24,
+   "seeds_equal": 1
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "fly_rstdp",
+   "second": "reflex",
+   "mean_difference": -138.4,
+   "ci_low": -181.5,
+   "ci_high": -98.8,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 6,
+   "seeds_equal": 1
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "fly_dish",
+   "second": "fly_frozen on the training games",
+   "first_third": -5.1,
+   "last_third": 19.9,
+   "change": 25.0,
+   "ci_low": -103.5,
+   "ci_high": 153.4,
+   "n_first": 10,
+   "n_last": 10,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "fly_dish",
+   "second": "fly_frozen",
+   "mean_difference": 25.9,
+   "ci_low": -3.7,
+   "ci_high": 59.7,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 21,
+   "seeds_equal": 16
+  },
+  {
+   "test": "L3",
+   "question": "real wiring learns better than the same wiring with sides scrambled",
+   "first": "fly_dish",
+   "second": "fly_lateral_dish",
+   "mean_difference": 119.4,
+   "ci_low": 83.0,
+   "ci_high": 159.7,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 37,
+   "seeds_equal": 12
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source",
+   "first": "fly_dish",
+   "second": "cl_random",
+   "mean_difference": 37.4,
+   "ci_low": -4.9,
+   "ci_high": 83.0,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 29,
+   "seeds_equal": 1
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "fly_dish",
+   "second": "reflex",
+   "mean_difference": -84.5,
+   "ci_low": -131.5,
+   "ci_high": -35.9,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 11,
+   "seeds_equal": 2
+  },
+  {
+   "test": "F",
+   "question": "learning off against Cortical Labs' random source",
+   "first": "fly_frozen",
+   "second": "cl_random",
+   "mean_difference": 11.5,
+   "ci_low": -21.8,
+   "ci_high": 45.9,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 29,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "worm_rstdp",
+   "second": "worm_frozen on the training games",
+   "first_third": -16.3,
+   "last_third": -30.5,
+   "change": -14.2,
+   "ci_low": -40.6,
+   "ci_high": 9.7,
+   "n_first": 40,
+   "n_last": 40,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "worm_rstdp",
+   "second": "worm_frozen",
+   "mean_difference": -38.0,
+   "ci_low": -48.9,
+   "ci_high": -27.2,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 8,
+   "seeds_equal": 3
+  },
+  {
+   "test": "L3",
+   "question": "real wiring learns better than the same wiring with sides scrambled",
+   "first": "worm_rstdp",
+   "second": "worm_lateral_rstdp",
+   "mean_difference": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 50
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source",
+   "first": "worm_rstdp",
+   "second": "cl_random",
+   "mean_difference": -108.9,
+   "ci_low": -132.6,
+   "ci_high": -85.9,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 4,
+   "seeds_equal": 1
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "worm_rstdp",
+   "second": "reflex",
+   "mean_difference": -230.8,
+   "ci_low": -273.3,
+   "ci_high": -191.5,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 1
+  },
+  {
+   "test": "G",
+   "question": "worm wiring against a random network of the same size, both trained",
+   "first": "worm_rstdp",
+   "second": "generic_rstdp",
+   "mean_difference": -10.8,
+   "ci_low": -15.7,
+   "ci_high": -6.3,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 12,
+   "seeds_equal": 7
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "worm_dish",
+   "second": "worm_frozen on the training games",
+   "first_third": 73.5,
+   "last_third": 46.1,
+   "change": -27.4,
+   "ci_low": -75.1,
+   "ci_high": 21.9,
+   "n_first": 40,
+   "n_last": 40,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "worm_dish",
+   "second": "worm_frozen",
+   "mean_difference": -9.2,
+   "ci_low": -25.6,
+   "ci_high": 8.7,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 19,
+   "seeds_equal": 2
+  },
+  {
+   "test": "L3",
+   "question": "real wiring learns better than the same wiring with sides scrambled",
+   "first": "worm_dish",
+   "second": "worm_lateral_dish",
+   "mean_difference": -5.8,
+   "ci_low": -16.6,
+   "ci_high": 5.0,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 18,
+   "seeds_equal": 15
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source",
+   "first": "worm_dish",
+   "second": "cl_random",
+   "mean_difference": -80.1,
+   "ci_low": -103.0,
+   "ci_high": -57.5,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 9,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "worm_dish",
+   "second": "reflex",
+   "mean_difference": -202.0,
+   "ci_low": -245.1,
+   "ci_high": -162.7,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 2,
+   "seeds_equal": 1
+  },
+  {
+   "test": "G",
+   "question": "worm wiring against a random network of the same size, both trained",
+   "first": "worm_dish",
+   "second": "generic_dish",
+   "mean_difference": -10.7,
+   "ci_low": -26.9,
+   "ci_high": 5.5,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 21,
+   "seeds_equal": 13
+  },
+  {
+   "test": "F",
+   "question": "learning off against Cortical Labs' random source",
+   "first": "worm_frozen",
+   "second": "cl_random",
+   "mean_difference": -70.9,
+   "ci_low": -96.4,
+   "ci_high": -46.0,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 12,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "culture_rstdp",
+   "second": "culture_frozen on the training games",
+   "first_third": 42.4,
+   "last_third": 39.7,
+   "change": -2.7,
+   "ci_low": -41.7,
+   "ci_high": 37.0,
+   "n_first": 40,
+   "n_last": 40,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "culture_rstdp",
+   "second": "culture_frozen",
+   "mean_difference": 23.8,
+   "ci_low": 4.1,
+   "ci_high": 44.1,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 34,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source",
+   "first": "culture_rstdp",
+   "second": "cl_random",
+   "mean_difference": 11.9,
+   "ci_low": -14.9,
+   "ci_high": 38.2,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 30,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "culture_rstdp",
+   "second": "reflex",
+   "mean_difference": -110.0,
+   "ci_low": -155.6,
+   "ci_high": -66.7,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 12,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "culture_dish",
+   "second": "culture_frozen on the training games",
+   "first_third": -18.0,
+   "last_third": -7.9,
+   "change": 10.1,
+   "ci_low": -20.9,
+   "ci_high": 41.6,
+   "n_first": 40,
+   "n_last": 40,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "culture_dish",
+   "second": "culture_frozen",
+   "mean_difference": 10.0,
+   "ci_low": -7.9,
+   "ci_high": 27.7,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 27,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source",
+   "first": "culture_dish",
+   "second": "cl_random",
+   "mean_difference": -1.9,
+   "ci_low": -27.6,
+   "ci_high": 22.8,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 26,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "culture_dish",
+   "second": "reflex",
+   "mean_difference": -123.8,
+   "ci_low": -168.7,
+   "ci_high": -83.7,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 8,
+   "seeds_equal": 0
+  },
+  {
+   "test": "F",
+   "question": "learning off against Cortical Labs' random source",
+   "first": "culture_frozen",
+   "second": "cl_random",
+   "mean_difference": -11.9,
+   "ci_low": -39.4,
+   "ci_high": 15.0,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 25,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "generic_rstdp",
+   "second": "generic_frozen",
+   "mean_difference": -13.1,
+   "ci_low": -21.1,
+   "ci_high": -5.7,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 15,
+   "seeds_equal": 3
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source",
+   "first": "generic_rstdp",
+   "second": "cl_random",
+   "mean_difference": -98.1,
+   "ci_low": -122.6,
+   "ci_high": -73.8,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 6,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "generic_rstdp",
+   "second": "reflex",
+   "mean_difference": -220.0,
+   "ci_low": -262.4,
+   "ci_high": -180.9,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 2,
+   "seeds_equal": 1
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "generic_dish",
+   "second": "generic_frozen",
+   "mean_difference": 15.6,
+   "ci_low": -3.3,
+   "ci_high": 34.7,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 24,
+   "seeds_equal": 4
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source",
+   "first": "generic_dish",
+   "second": "cl_random",
+   "mean_difference": -69.4,
+   "ci_low": -95.8,
+   "ci_high": -42.3,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 12,
+   "seeds_equal": 1
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "generic_dish",
+   "second": "reflex",
+   "mean_difference": -191.3,
+   "ci_low": -234.1,
+   "ci_high": -151.1,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 2,
+   "seeds_equal": 1
+  },
+  {
+   "test": "F",
+   "question": "learning off against Cortical Labs' random source",
+   "first": "generic_frozen",
+   "second": "cl_random",
+   "mean_difference": -85.0,
+   "ci_low": -111.5,
+   "ci_high": -59.0,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 10,
+   "seeds_equal": 0
+  }
+ ],
+ "checks": {
+  "fly_frozen_reproduces_first_run_fly": {
+   "seeds_identical": 28,
+   "of": 50,
+   "mean_new": 268.0,
+   "mean_first_run": 269.4,
+   "largest_difference": 252,
+   "seeds_within_2_tics": 35,
+   "paired_mean_difference": -1.4,
+   "paired_ci_low": -19.8,
+   "paired_ci_high": 17.6,
+   "paired_verdict": "no difference shown",
+   "paired_n": 50,
+   "paired_seeds_first_higher": 11,
+   "paired_seeds_equal": 28
+  },
+  "reflex_relog_reproduces_first_run": {
+   "seeds_identical": 50,
+   "of": 50,
+   "mean_new": 378.4,
+   "mean_first_run": 378.4,
+   "largest_difference": 0
+  },
+  "cl_random_relog_reproduces_first_run": {
+   "seeds_identical": 0,
+   "of": 50,
+   "mean_new": 202.3,
+   "mean_first_run": 256.5,
+   "largest_difference": 274
+  }
+ },
+ "training": {
+  "culture_dish": {
+   "games": 120,
+   "replicates": 2,
+   "mean": 249.7,
+   "hits": 200,
+   "good_events": 753,
+   "held_tics": 38812,
+   "pulses_lost": 0,
+   "control_games": 120,
+   "control_mean": 261.7,
+   "gap_all_games": {
+    "mean_difference": -12.0,
+    "ci_low": -25.7,
+    "ci_high": 1.5,
+    "verdict": "no difference shown",
+    "n": 120,
+    "seeds_first_higher": 44,
+    "seeds_equal": 24
+   }
+  },
+  "culture_rstdp": {
+   "games": 120,
+   "replicates": 2,
+   "mean": 273.8,
+   "hits": 200,
+   "good_events": 839,
+   "held_tics": 0,
+   "pulses_lost": 0,
+   "control_games": 120,
+   "control_mean": 245.2,
+   "gap_all_games": {
+    "mean_difference": 28.6,
+    "ci_low": 12.5,
+    "ci_high": 45.1,
+    "verdict": "higher",
+    "n": 120,
+    "seeds_first_higher": 67,
+    "seeds_equal": 7
+   }
+  },
+  "fly_dish": {
+   "games": 30,
+   "replicates": 1,
+   "mean": 349.3,
+   "hits": 52,
+   "good_events": 278,
+   "held_tics": 10420,
+   "pulses_lost": 0,
+   "control_games": 30,
+   "control_mean": 313.2,
+   "gap_all_games": {
+    "mean_difference": 36.1,
+    "ci_low": -20.7,
+    "ci_high": 100.0,
+    "verdict": "no difference shown",
+    "n": 30,
+    "seeds_first_higher": 9,
+    "seeds_equal": 9
+   }
+  },
+  "fly_lateral_dish": {
+   "games": 30,
+   "replicates": 1,
+   "mean": 216.7,
+   "hits": 52,
+   "good_events": 162,
+   "held_tics": 9956,
+   "pulses_lost": 0,
+   "control_games": 0,
+   "control_mean": null
+  },
+  "fly_lateral_rstdp": {
+   "games": 30,
+   "replicates": 1,
+   "mean": 178.0,
+   "hits": 52,
+   "good_events": 128,
+   "held_tics": 0,
+   "pulses_lost": 0,
+   "control_games": 0,
+   "control_mean": null
+  },
+  "fly_rstdp": {
+   "games": 30,
+   "replicates": 1,
+   "mean": 301.3,
+   "hits": 52,
+   "good_events": 233,
+   "held_tics": 0,
+   "pulses_lost": 0,
+   "control_games": 30,
+   "control_mean": 328.0,
+   "gap_all_games": {
+    "mean_difference": -26.7,
+    "ci_low": -76.9,
+    "ci_high": 20.5,
+    "verdict": "no difference shown",
+    "n": 30,
+    "seeds_first_higher": 7,
+    "seeds_equal": 7
+   }
+  },
+  "generic_dish": {
+   "games": 120,
+   "replicates": 2,
+   "mean": 195.2,
+   "hits": 201,
+   "good_events": 566,
+   "held_tics": 38243,
+   "pulses_lost": 0,
+   "control_games": 0,
+   "control_mean": null
+  },
+  "generic_rstdp": {
+   "games": 120,
+   "replicates": 2,
+   "mean": 203.4,
+   "hits": 200,
+   "good_events": 594,
+   "held_tics": 0,
+   "pulses_lost": 0,
+   "control_games": 0,
+   "control_mean": null
+  },
+  "worm_dish": {
+   "games": 120,
+   "replicates": 2,
+   "mean": 250.9,
+   "hits": 201,
+   "good_events": 761,
+   "held_tics": 39023,
+   "pulses_lost": 0,
+   "control_games": 120,
+   "control_mean": 192.4,
+   "gap_all_games": {
+    "mean_difference": 58.5,
+    "ci_low": 39.3,
+    "ci_high": 79.0,
+    "verdict": "higher",
+    "n": 120,
+    "seeds_first_higher": 74,
+    "seeds_equal": 2
+   }
+  },
+  "worm_lateral_dish": {
+   "games": 120,
+   "replicates": 2,
+   "mean": 326.9,
+   "hits": 199,
+   "good_events": 1018,
+   "held_tics": 39693,
+   "pulses_lost": 0,
+   "control_games": 0,
+   "control_mean": null
+  },
+  "worm_lateral_rstdp": {
+   "games": 120,
+   "replicates": 2,
+   "mean": 160.1,
+   "hits": 201,
+   "good_events": 448,
+   "held_tics": 0,
+   "pulses_lost": 0,
+   "control_games": 0,
+   "control_mean": null
+  },
+  "worm_rstdp": {
+   "games": 120,
+   "replicates": 2,
+   "mean": 165.3,
+   "hits": 201,
+   "good_events": 465,
+   "held_tics": 0,
+   "pulses_lost": 0,
+   "control_games": 120,
+   "control_mean": 191.2,
+   "gap_all_games": {
+    "mean_difference": -25.9,
+    "ci_low": -35.0,
+    "ci_high": -16.3,
+    "verdict": "lower",
+    "n": 120,
+    "seeds_first_higher": 24,
+    "seeds_equal": 3
+   }
+  }
+ },
+ "exploratory": {
+  "l2_resampling_sessions": [
+   {
+    "first": "fly_rstdp",
+    "second": "fly_frozen",
+    "mean_difference": -28.0,
+    "ci_low": -63.2,
+    "ci_high": 7.3,
+    "verdict": "no difference shown",
+    "sessions": 5
+   },
+   {
+    "first": "fly_dish",
+    "second": "fly_frozen",
+    "mean_difference": 25.9,
+    "ci_low": -4.3,
+    "ci_high": 50.3,
+    "verdict": "no difference shown",
+    "sessions": 5
+   },
+   {
+    "first": "worm_rstdp",
+    "second": "worm_frozen",
+    "mean_difference": -38.0,
+    "ci_low": -47.1,
+    "ci_high": -27.7,
+    "verdict": "lower",
+    "sessions": 5
+   },
+   {
+    "first": "worm_dish",
+    "second": "worm_frozen",
+    "mean_difference": -9.2,
+    "ci_low": -24.6,
+    "ci_high": 6.1,
+    "verdict": "no difference shown",
+    "sessions": 5
+   },
+   {
+    "first": "culture_rstdp",
+    "second": "culture_frozen",
+    "mean_difference": 23.8,
+    "ci_low": 9.8,
+    "ci_high": 38.1,
+    "verdict": "higher",
+    "sessions": 5
+   },
+   {
+    "first": "culture_dish",
+    "second": "culture_frozen",
+    "mean_difference": 10.0,
+    "ci_low": 2.1,
+    "ci_high": 22.8,
+    "verdict": "higher",
+    "sessions": 5
+   },
+   {
+    "first": "generic_rstdp",
+    "second": "generic_frozen",
+    "mean_difference": -13.1,
+    "ci_low": -20.7,
+    "ci_high": -5.1,
+    "verdict": "lower",
+    "sessions": 5
+   },
+   {
+    "first": "generic_dish",
+    "second": "generic_frozen",
+    "mean_difference": 15.6,
+    "ci_low": 3.1,
+    "ci_high": 29.6,
+    "verdict": "higher",
+    "sessions": 5
+   }
+  ],
+  "matched_baseline": {
+   "culture_dish": {
+    "games": 120,
+    "mean": 260.1,
+    "l1": {
+     "first_third": -24.8,
+     "last_third": -24.7,
+     "change": 0.1,
+     "ci_low": -36.1,
+     "ci_high": 36.2,
+     "n_first": 40,
+     "n_last": 40,
+     "verdict": "no change shown"
+    },
+    "gap_all_games": {
+     "mean_difference": -10.4,
+     "ci_low": -25.0,
+     "ci_high": 4.3,
+     "verdict": "no difference shown",
+     "n": 120,
+     "seeds_first_higher": 48,
+     "seeds_equal": 16
+    }
+   },
+   "culture_rstdp": {
+    "games": 120,
+    "mean": 258.0,
+    "l1": {
+     "first_third": 21.9,
+     "last_third": 24.8,
+     "change": 2.9,
+     "ci_low": -34.2,
+     "ci_high": 39.6,
+     "n_first": 40,
+     "n_last": 40,
+     "verdict": "no change shown"
+    },
+    "gap_all_games": {
+     "mean_difference": 15.8,
+     "ci_low": -0.3,
+     "ci_high": 31.4,
+     "verdict": "no difference shown",
+     "n": 120,
+     "seeds_first_higher": 60,
+     "seeds_equal": 7
+    }
+   },
+   "fly_dish": {
+    "games": 30,
+    "mean": 313.2,
+    "l1": {
+     "first_third": -5.1,
+     "last_third": 19.9,
+     "change": 25.0,
+     "ci_low": -103.5,
+     "ci_high": 153.4,
+     "n_first": 10,
+     "n_last": 10,
+     "verdict": "no change shown"
+    },
+    "gap_all_games": {
+     "mean_difference": 36.1,
+     "ci_low": -20.7,
+     "ci_high": 100.0,
+     "verdict": "no difference shown",
+     "n": 30,
+     "seeds_first_higher": 9,
+     "seeds_equal": 9
+    }
+   },
+   "fly_rstdp": {
+    "games": 30,
+    "mean": 326.1,
+    "l1": {
+     "first_third": 57.8,
+     "last_third": -92.0,
+     "change": -149.8,
+     "ci_low": -273.4,
+     "ci_high": -47.9,
+     "n_first": 10,
+     "n_last": 10,
+     "verdict": "falls"
+    },
+    "gap_all_games": {
+     "mean_difference": -24.8,
+     "ci_low": -77.3,
+     "ci_high": 24.0,
+     "verdict": "no difference shown",
+     "n": 30,
+     "seeds_first_higher": 8,
+     "seeds_equal": 9
+    }
+   },
+   "worm_dish": {
+    "games": 120,
+    "mean": 197.4,
+    "l1": {
+     "first_third": 73.2,
+     "last_third": 38.3,
+     "change": -35.0,
+     "ci_low": -84.4,
+     "ci_high": 15.6,
+     "n_first": 40,
+     "n_last": 40,
+     "verdict": "no change shown"
+    },
+    "gap_all_games": {
+     "mean_difference": 53.5,
+     "ci_low": 33.8,
+     "ci_high": 74.1,
+     "verdict": "higher",
+     "n": 120,
+     "seeds_first_higher": 71,
+     "seeds_equal": 2
+    }
+   },
+   "worm_rstdp": {
+    "games": 120,
+    "mean": 192.9,
+    "l1": {
+     "first_third": -14.2,
+     "last_third": -29.0,
+     "change": -14.8,
+     "ci_low": -40.8,
+     "ci_high": 8.9,
+     "n_first": 40,
+     "n_last": 40,
+     "verdict": "no change shown"
+    },
+    "gap_all_games": {
+     "mean_difference": -27.6,
+     "ci_low": -37.0,
+     "ci_high": -17.5,
+     "verdict": "lower",
+     "n": 120,
+     "seeds_first_higher": 25,
+     "seeds_equal": 5
+    }
+   }
+  },
+  "carry": {
+   "worm_dish": {
+    "games": 120,
+    "mean": 228.6,
+    "against_never_trained_same_feedback": {
+     "mean_difference": 31.3,
+     "ci_low": 15.3,
+     "ci_high": 48.7,
+     "verdict": "higher",
+     "n": 120,
+     "seeds_first_higher": 64,
+     "seeds_equal": 0
+    },
+    "learning_on_against_carry": {
+     "mean_difference": 22.3,
+     "ci_low": 4.4,
+     "ci_high": 41.2,
+     "verdict": "higher",
+     "n": 120,
+     "seeds_first_higher": 63,
+     "seeds_equal": 10
+    }
+   }
+  },
+  "cl_random_draws": {
+   "cl_random": 256.5,
+   "cl_random_relog": 202.3,
+   "cl_random_draw1": 231.9,
+   "cl_random_draw2": 241.4,
+   "cl_random_draw3": 209.6,
+   "cl_random_draw4": 226.1
+  },
+  "cl_random_all_draws_mean": 228.0,
+  "against_all_draws": [
+   {
+    "first": "fly",
+    "mean_difference": 41.4,
+    "ci_low": 11.7,
+    "ci_high": 73.9,
+    "verdict": "higher",
+    "n": 50,
+    "seeds_first_higher": 28,
+    "seeds_equal": 0
+   },
+   {
+    "first": "reflex",
+    "mean_difference": 150.5,
+    "ci_low": 111.1,
+    "ci_high": 193.5,
+    "verdict": "higher",
+    "n": 50,
+    "seeds_first_higher": 45,
+    "seeds_equal": 0
+   },
+   {
+    "first": "culture_dish",
+    "mean_difference": 26.7,
+    "ci_low": 7.5,
+    "ci_high": 45.1,
+    "verdict": "higher",
+    "n": 50,
+    "seeds_first_higher": 33,
+    "seeds_equal": 0
+   },
+   {
+    "first": "culture_frozen",
+    "mean_difference": 16.7,
+    "ci_low": -3.4,
+    "ci_high": 36.2,
+    "verdict": "no difference shown",
+    "n": 50,
+    "seeds_first_higher": 31,
+    "seeds_equal": 0
+   },
+   {
+    "first": "culture_rstdp",
+    "mean_difference": 40.4,
+    "ci_low": 20.7,
+    "ci_high": 60.0,
+    "verdict": "higher",
+    "n": 50,
+    "seeds_first_higher": 33,
+    "seeds_equal": 0
+   },
+   {
+    "first": "fly_dish",
+    "mean_difference": 66.0,
+    "ci_low": 27.0,
+    "ci_high": 108.5,
+    "verdict": "higher",
+    "n": 50,
+    "seeds_first_higher": 28,
+    "seeds_equal": 0
+   },
+   {
+    "first": "fly_frozen",
+    "mean_difference": 40.0,
+    "ci_low": 12.3,
+    "ci_high": 69.1,
+    "verdict": "higher",
+    "n": 50,
+    "seeds_first_higher": 28,
+    "seeds_equal": 0
+   },
+   {
+    "first": "fly_lateral_dish",
+    "mean_difference": -53.5,
+    "ci_low": -67.4,
+    "ci_high": -39.8,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 6,
+    "seeds_equal": 0
+   },
+   {
+    "first": "fly_lateral_rstdp",
+    "mean_difference": -72.2,
+    "ci_low": -85.3,
+    "ci_high": -59.0,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 2,
+    "seeds_equal": 0
+   },
+   {
+    "first": "fly_rstdp",
+    "mean_difference": 12.1,
+    "ci_low": -12.9,
+    "ci_high": 39.4,
+    "verdict": "no difference shown",
+    "n": 50,
+    "seeds_first_higher": 21,
+    "seeds_equal": 0
+   },
+   {
+    "first": "generic_dish",
+    "mean_difference": -40.9,
+    "ci_low": -58.3,
+    "ci_high": -23.2,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 11,
+    "seeds_equal": 0
+   },
+   {
+    "first": "generic_frozen",
+    "mean_difference": -56.4,
+    "ci_low": -71.4,
+    "ci_high": -41.8,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 8,
+    "seeds_equal": 0
+   },
+   {
+    "first": "generic_rstdp",
+    "mean_difference": -69.5,
+    "ci_low": -83.6,
+    "ci_high": -55.6,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 2,
+    "seeds_equal": 0
+   },
+   {
+    "first": "worm_dish",
+    "mean_difference": -51.6,
+    "ci_low": -66.1,
+    "ci_high": -36.5,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 6,
+    "seeds_equal": 0
+   },
+   {
+    "first": "worm_frozen",
+    "mean_difference": -42.3,
+    "ci_low": -58.5,
+    "ci_high": -27.0,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 12,
+    "seeds_equal": 0
+   },
+   {
+    "first": "worm_lateral_dish",
+    "mean_difference": -45.7,
+    "ci_low": -58.2,
+    "ci_high": -33.2,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 7,
+    "seeds_equal": 0
+   },
+   {
+    "first": "worm_lateral_rstdp",
+    "mean_difference": -80.3,
+    "ci_low": -93.2,
+    "ci_high": -67.9,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 0,
+    "seeds_equal": 0
+   },
+   {
+    "first": "worm_rstdp",
+    "mean_difference": -80.3,
+    "ci_low": -93.2,
+    "ci_high": -67.9,
+    "verdict": "lower",
+    "n": 50,
+    "seeds_first_higher": 0,
+    "seeds_equal": 0
+   }
+  ],
+  "movement": {
+   "cl_random": {
+    "tics": 10063,
+    "share_step_commanded": 0.228,
+    "share_of_steps_rounded_position_unchanged": 0.131
+   },
+   "culture_dish": {
+    "tics": 25363,
+    "share_step_commanded": 0.911,
+    "share_of_steps_rounded_position_unchanged": 0.205
+   },
+   "culture_frozen": {
+    "tics": 24364,
+    "share_step_commanded": 0.912,
+    "share_of_steps_rounded_position_unchanged": 0.226
+   },
+   "culture_rstdp": {
+    "tics": 26739,
+    "share_step_commanded": 0.912,
+    "share_of_steps_rounded_position_unchanged": 0.202
+   },
+   "fly_dish": {
+    "tics": 14646,
+    "share_step_commanded": 0.258,
+    "share_of_steps_rounded_position_unchanged": 0.06
+   },
+   "fly_frozen": {
+    "tics": 13350,
+    "share_step_commanded": 0.155,
+    "share_of_steps_rounded_position_unchanged": 0.062
+   },
+   "fly_lateral_dish": {
+    "tics": 8674,
+    "share_step_commanded": 0.065,
+    "share_of_steps_rounded_position_unchanged": 0.03
+   },
+   "fly_lateral_rstdp": {
+    "tics": 7736,
+    "share_step_commanded": 0.037,
+    "share_of_steps_rounded_position_unchanged": 0.049
+   },
+   "fly_rstdp": {
+    "tics": 11952,
+    "share_step_commanded": 0.126,
+    "share_of_steps_rounded_position_unchanged": 0.044
+   },
+   "generic_dish": {
+    "tics": 18611,
+    "share_step_commanded": 0.067,
+    "share_of_steps_rounded_position_unchanged": 0.039
+   },
+   "generic_frozen": {
+    "tics": 17054,
+    "share_step_commanded": 0.918,
+    "share_of_steps_rounded_position_unchanged": 0.655
+   },
+   "generic_rstdp": {
+    "tics": 15745,
+    "share_step_commanded": 0.454,
+    "share_of_steps_rounded_position_unchanged": 0.641
+   },
+   "reflex": {
+    "tics": 18871,
+    "share_step_commanded": 0.357,
+    "share_of_steps_rounded_position_unchanged": 0.059
+   },
+   "worm_dish": {
+    "tics": 17540,
+    "share_step_commanded": 0.081,
+    "share_of_steps_rounded_position_unchanged": 0.086
+   },
+   "worm_frozen": {
+    "tics": 9232,
+    "share_step_commanded": 0.729,
+    "share_of_steps_rounded_position_unchanged": 0.597
+   },
+   "worm_lateral_dish": {
+    "tics": 18124,
+    "share_step_commanded": 0.115,
+    "share_of_steps_rounded_position_unchanged": 0.048
+   },
+   "worm_lateral_rstdp": {
+    "tics": 14664,
+    "share_step_commanded": 0.0,
+    "share_of_steps_rounded_position_unchanged": null
+   },
+   "worm_rstdp": {
+    "tics": 14664,
+    "share_step_commanded": 0.0,
+    "share_of_steps_rounded_position_unchanged": null
+   }
+  }
+ },
+ "weights": {
+  "fly_rstdp.r0": {
+   "input_connections": 1526,
+   "input_strength_left": 0.995,
+   "plastic": 1654,
+   "mean_abs_change": 0.3381,
+   "share_moved_over_5pct": 0.3912,
+   "share_weaker": 0.1832,
+   "share_stronger": 0.208,
+   "share_at_zero": 0.1239,
+   "share_at_ceiling": 0.0726
+  },
+  "fly_dish.r0": {
+   "input_connections": 1526,
+   "input_strength_left": 1.0,
+   "plastic": 1654,
+   "mean_abs_change": 0.019,
+   "share_moved_over_5pct": 0.1119,
+   "share_weaker": 0.055,
+   "share_stronger": 0.0568,
+   "share_at_zero": 0.0,
+   "share_at_ceiling": 0.0
+  },
+  "fly_lateral_rstdp.r0": {
+   "input_connections": 1499,
+   "input_strength_left": 1.0,
+   "plastic": 1623,
+   "mean_abs_change": 0.3674,
+   "share_moved_over_5pct": 0.4954,
+   "share_weaker": 0.2471,
+   "share_stronger": 0.2483,
+   "share_at_zero": 0.0,
+   "share_at_ceiling": 0.0
+  },
+  "fly_lateral_dish.r0": {
+   "input_connections": 1499,
+   "input_strength_left": 1.0,
+   "plastic": 1623,
+   "mean_abs_change": 0.0142,
+   "share_moved_over_5pct": 0.0801,
+   "share_weaker": 0.0388,
+   "share_stronger": 0.0413,
+   "share_at_zero": 0.0,
+   "share_at_ceiling": 0.0
+  },
+  "worm_rstdp.r0": {
+   "input_connections": 70,
+   "input_strength_left": 0.365,
+   "plastic": 2190,
+   "mean_abs_change": 0.277,
+   "share_moved_over_5pct": 0.5626,
+   "share_weaker": 0.2466,
+   "share_stronger": 0.316,
+   "share_at_zero": 0.0251,
+   "share_at_ceiling": 0.0164
+  },
+  "worm_rstdp.r1": {
+   "input_connections": 70,
+   "input_strength_left": 0.359,
+   "plastic": 2190,
+   "mean_abs_change": 0.3048,
+   "share_moved_over_5pct": 0.6027,
+   "share_weaker": 0.263,
+   "share_stronger": 0.3397,
+   "share_at_zero": 0.0324,
+   "share_at_ceiling": 0.0224
+  },
+  "worm_dish.r0": {
+   "input_connections": 70,
+   "input_strength_left": 1.344,
+   "plastic": 2190,
+   "mean_abs_change": 0.2019,
+   "share_moved_over_5pct": 0.447,
+   "share_weaker": 0.2479,
+   "share_stronger": 0.1991,
+   "share_at_zero": 0.0073,
+   "share_at_ceiling": 0.0046
+  },
+  "worm_dish.r1": {
+   "input_connections": 70,
+   "input_strength_left": 1.32,
+   "plastic": 2190,
+   "mean_abs_change": 0.1945,
+   "share_moved_over_5pct": 0.4393,
+   "share_weaker": 0.2411,
+   "share_stronger": 0.1982,
+   "share_at_zero": 0.0046,
+   "share_at_ceiling": 0.0018
+  },
+  "worm_lateral_rstdp.r0": {
+   "input_connections": 70,
+   "input_strength_left": 0.299,
+   "plastic": 2190,
+   "mean_abs_change": 0.3136,
+   "share_moved_over_5pct": 0.5607,
+   "share_weaker": 0.2205,
+   "share_stronger": 0.3402,
+   "share_at_zero": 0.0397,
+   "share_at_ceiling": 0.0201
+  },
+  "worm_lateral_rstdp.r1": {
+   "input_connections": 70,
+   "input_strength_left": 0.294,
+   "plastic": 2190,
+   "mean_abs_change": 0.2889,
+   "share_moved_over_5pct": 0.5813,
+   "share_weaker": 0.2616,
+   "share_stronger": 0.3196,
+   "share_at_zero": 0.0018,
+   "share_at_ceiling": 0.0128
+  },
+  "worm_lateral_dish.r0": {
+   "input_connections": 70,
+   "input_strength_left": 1.244,
+   "plastic": 2190,
+   "mean_abs_change": 0.185,
+   "share_moved_over_5pct": 0.4452,
+   "share_weaker": 0.2726,
+   "share_stronger": 0.1726,
+   "share_at_zero": 0.0105,
+   "share_at_ceiling": 0.0032
+  },
+  "worm_lateral_dish.r1": {
+   "input_connections": 70,
+   "input_strength_left": 1.578,
+   "plastic": 2190,
+   "mean_abs_change": 0.1979,
+   "share_moved_over_5pct": 0.5114,
+   "share_weaker": 0.2904,
+   "share_stronger": 0.221,
+   "share_at_zero": 0.0096,
+   "share_at_ceiling": 0.0023
+  },
+  "generic_rstdp.r0": {
+   "input_connections": 51,
+   "input_strength_left": 1.167,
+   "plastic": 3079,
+   "mean_abs_change": 0.9026,
+   "share_moved_over_5pct": 0.9669,
+   "share_weaker": 0.6002,
+   "share_stronger": 0.3667,
+   "share_at_zero": 0.0422,
+   "share_at_ceiling": 0.063
+  },
+  "generic_rstdp.r1": {
+   "input_connections": 74,
+   "input_strength_left": 0.175,
+   "plastic": 3078,
+   "mean_abs_change": 0.542,
+   "share_moved_over_5pct": 0.8879,
+   "share_weaker": 0.6352,
+   "share_stronger": 0.2528,
+   "share_at_zero": 0.001,
+   "share_at_ceiling": 0.0253
+  },
+  "generic_dish.r0": {
+   "input_connections": 51,
+   "input_strength_left": 0.59,
+   "plastic": 3079,
+   "mean_abs_change": 0.6029,
+   "share_moved_over_5pct": 0.937,
+   "share_weaker": 0.5749,
+   "share_stronger": 0.3621,
+   "share_at_zero": 0.0065,
+   "share_at_ceiling": 0.0127
+  },
+  "generic_dish.r1": {
+   "input_connections": 74,
+   "input_strength_left": 1.535,
+   "plastic": 3078,
+   "mean_abs_change": 0.5655,
+   "share_moved_over_5pct": 0.9321,
+   "share_weaker": 0.6049,
+   "share_stronger": 0.3272,
+   "share_at_zero": 0.0065,
+   "share_at_ceiling": 0.0013
+  },
+  "culture_rstdp.r0": {
+   "input_connections": 5602,
+   "input_strength_left": 0.73,
+   "plastic": 153363,
+   "mean_abs_change": 0.0714,
+   "share_moved_over_5pct": 0.4572,
+   "share_weaker": 0.2078,
+   "share_stronger": 0.2494,
+   "share_at_zero": 0.0004,
+   "share_at_ceiling": 0.0
+  },
+  "culture_rstdp.r1": {
+   "input_connections": 4607,
+   "input_strength_left": 0.765,
+   "plastic": 153969,
+   "mean_abs_change": 0.0551,
+   "share_moved_over_5pct": 0.3779,
+   "share_weaker": 0.1747,
+   "share_stronger": 0.2032,
+   "share_at_zero": 0.0022,
+   "share_at_ceiling": 0.0
+  },
+  "culture_dish.r0": {
+   "input_connections": 5602,
+   "input_strength_left": 1.01,
+   "plastic": 153363,
+   "mean_abs_change": 0.0469,
+   "share_moved_over_5pct": 0.3433,
+   "share_weaker": 0.1709,
+   "share_stronger": 0.1724,
+   "share_at_zero": 0.0,
+   "share_at_ceiling": 0.0
+  },
+  "culture_dish.r1": {
+   "input_connections": 4607,
+   "input_strength_left": 1.01,
+   "plastic": 153969,
+   "mean_abs_change": 0.04,
+   "share_moved_over_5pct": 0.2914,
+   "share_weaker": 0.1474,
+   "share_stronger": 0.144,
+   "share_at_zero": 0.0,
+   "share_at_ceiling": 0.0
+  }
+ }
+}

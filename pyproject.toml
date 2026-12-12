@@ -1,0 +1,40 @@
+[project]
+name = "connectome-arcade"
+version = "0.1.0"
+description = "Simulated brains playing games: a dish culture, a worm's wiring and a fly's wiring, in Pong and Doom"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "numba>=0.63",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+# The registered Pong and Doom runs, the charts and the page builders.
+fly = [
+    "cl-sdk>=1.0",
+    "matplotlib>=3.8",
+    "pillow>=10.0",
+    "pyarrow>=16",
+    "vizdoom>=1.2",
+]
+# The worm wired to a language model.
+lm = [
+    "torch>=2.2",
+    "transformers>=4.56",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dives"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,14 @@
+{
+ "arm": "cyborg_shuffled",
+ "cells": 9352,
+ "teacher_mean": 380.6333333333333,
+ "own_mean": 300.6666666666667,
+ "tics": 20439,
+ "cells_used": 6030,
+ "fit_agreed": 0.8509,
+ "said": {
+  "-1": 4238,
+  "0": 13332,
+  "1": 2869
+ }
+}

@@ -1,0 +1,137 @@
+# Source register for the DishBrain Pong reproduction. Written 9 December 2026 at pre-registration.
+# Copies sit under data/2026-dishbrain-pong/raw/ and never enter git; sha256
+# values were taken from the files on disk that day. Nothing from these sources is redistributed here:
+# the dive uses facts and numbers read from them, and short quotations.
+# licence_tag: cc-by, non-commercial, read-only (read and cited, nothing stored in git or reused).
+# The numbers in `cited_as` are the README's source numbers.
+# The networks, the simulator source and their own sources (FlyWire, the worm's wiring, cl-sdk) are
+# registered in dives/2026-fly-connectome-doom/sources.yaml.
+
+- id: kagan_2022
+  cited_as: [1]
+  title: In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (with Document S1)
+  publisher: Kagan et al., Neuron 110(23), 3952 (2022)
+  url: https://doi.org/10.1016/j.neuron.2022.09.001
+  url_2: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9747182/fullTextXML
+  url_3: https://ars.els-cdn.com/content/image/1-s2.0-S0896627322008066-mmc1.pdf
+  licence: CC BY 4.0
+  licence_tag: cc-by
+  licence_quote: '"This is an open access article under the CC BY license".'
+  fetched: '2026-12-09'
+  files:
+  - path: raw/paper/pmc.txt
+    sha256: 4af4f358184ee138a15102fb03cac7049c0be4fbd51c729868062e26ae62ec44
+  - path: raw/paper/mmc1.pdf
+    sha256: 826440ff4d0da92cbe0b145f49cd8772bfdc1a5075a2541cc305b638f9811e36
+  - path: raw/paper/mmc1.txt
+    sha256: d60c486acffe3e43cfda91d9a3ee10ba14121155ceb01d281286a71dbb5690ac
+  notes: >
+    Full text read from the Europe PMC copy (cell.com and bioRxiv refused automated reading). Main-text
+    figure images were not viewed, only their captions; supplement Figures S2 to S6 and Tables S1 to S4
+    were. Every quotation in the README is from this text. Table S2 gives the rally lengths, aces and long
+    rallies quoted in README section 1. The paper's Figure 5B gives p = 5.27e-08 for the mouse cells' change
+    in rally length; the authors' notebook prints 1.58e-08 with the same t.
+
+- id: kagan_2022_osf
+  cited_as: [3]
+  title: Deposited data and analysis code for Kagan et al. 2022
+  publisher: Cortical Labs, on the Open Science Framework
+  url: https://doi.org/10.17605/OSF.IO/5U6QV
+  url_2: https://osf.io/download/vbguf/
+  licence: CC BY-NC-ND 4.0
+  licence_tag: non-commercial
+  licence_quote: 'license.txt: "Creative Commons Attribution Non Commercial No Derivatives 4.0 International"; "For
+    derivatives and commercial use contact info@CorticalLabs.com".'
+  fetched: '2026-12-09'
+  files:
+  - path: raw/osf/main_df.csv
+    sha256: 2b2745e178cd226a0fbe180dd91c36409e1f597da6d4b2ee9d0bdbb4a6603617
+  - path: raw/osf/main.ipynb
+    sha256: 58c5d1387e6417815bce244c4f61faa9ff8bc635edf1169c48c0c08133ae882b
+  - path: raw/osf/license.txt
+    sha256: def52474fa81fec352805c91972fc81daaa0b51d2af0757a2e860a15adf35be2
+  notes: >
+    main_df.csv has one row a rally (34,046 rows). Used for three facts only, none of them a copy of the
+    data: (a) the time from the end of one rally to the end of the next in the media-only sessions has a
+    median of 12.6 s when the later rally has no hit, 18.4 s with one hit and 24.2 s with two (recomputed
+    here on 9 December); (b) the long-rally flag is set for three hits or more; (c) the notebook splits a
+    session at 300 seconds. No file from the deposit is in git and no derivative of it is published.
+
+- id: spikestream_replay
+  cited_as: [4]
+  title: SpikeStream (browser visualiser) with the replay of one pilot session
+  publisher: Cortical Labs
+  url: https://github.com/Cortical-Labs/SpikeStream
+  licence: none stated in the repository
+  licence_tag: read-only
+  licence_quote: 'No licence file. events.txt: "experiment tag: NPC_mergedpilot_motorstim", "recording started:
+    2020-12-04".'
+  fetched: '2026-12-09'
+  files:
+  - path: raw/spikestream/replay.bin
+    sha256: b1cf74334bf6b80a812702d3536ebe32e9b026b6bc90ddc4a2caf5f854a4c6e6
+  - path: raw/spikestream/events.txt
+    sha256: 9f370436d8563982dfee1908be51b6e7a4a07dc9307ec531e3718d306fb1c48e
+  - path: raw/spikestream/pongVis.js
+    sha256: a9c87effd682d470905aff359ef3ee6fa22037300a1cd417b460af16d033530c
+  notes: >
+    The only public record of the game's geometry. Read from it: the court is drawn 600 by 600 and the
+    paddle 10 by 250 at the left wall, starting with its top at 175 (pongVis.js); in the replay the ball
+    moves 2 units a 10 ms tick along the court with a sideways speed fixed within a rally, serves go away
+    from the paddle from the centre, a paddle contact reverses the ball without changing its angle, a miss
+    resets ball and paddle and is followed by 8.21 s before the next serve, and the paddle's median step is
+    about 1.1 units a tick. It is a pilot of December 2020, not a main-study session; the main study's
+    rally timing (kagan_2022_osf) matches it. The replay's ball and paddle track was read by a research
+    agent in this session and its figures were not all recomputed by hand; the drawn sizes in pongVis.js
+    were checked directly. No code or data from the repository is used or stored in git.
+
+- id: balci_2023
+  cited_as: [5]
+  title: A response to claims of emergent intelligence and sentience in a dish; and the authors' reply
+  publisher: Balci et al., Neuron 111(5), 604 (2023); Kagan et al., Neuron 111(5), 606 (2023)
+  url: https://doi.org/10.1016/j.neuron.2023.02.009
+  url_2: https://doi.org/10.1016/j.neuron.2023.02.008
+  licence: publisher copyright
+  licence_tag: read-only
+  licence_quote: 'Abstract of the response: "We raise concerns about the key claim of the article".'
+  fetched: '2026-12-09'
+  files: []
+  notes: >
+    Only the abstract of the response was read (the full texts refused automated reading), so this dive
+    does not say whether the response disputes the learning statistics or only the framing.
+
+- id: cl_sdk
+  cited_as: [2]
+  title: cl-sdk 1.0.0, the CL1 simulator and API
+  publisher: Cortical Labs
+  url: https://github.com/Cortical-Labs/cl-sdk
+  licence: CC BY-NC 4.0
+  licence_tag: non-commercial
+  licence_quote: See dives/2026-fly-connectome-doom/sources.yaml (cl_sdk) for the licence text read.
+  fetched: '2026-12-04'
+  files: []
+  notes: >
+    Installed from PyPI by the project's `fly` extra. It ships no Pong environment and no DishBrain
+    protocol (a search of the repository for "pong" and "dishbrain" on 9 December found one sentence in
+    the docs and one test docstring).
+
+- id: openworm_c302_positions
+  cited_as: [6]
+  title: c302, the cell-body position of each C. elegans neuron and the table of neuromuscular junctions
+  publisher: OpenWorm
+  url: https://github.com/openworm/c302/tree/d542a44bf2662f79e0ad23342a959a181a920877/c302
+  licence: MIT (repository licence, "Copyright (c) 2024 OpenWorm")
+  licence_tag: open
+  licence_quote: '"Permission is hereby granted, free of charge, to any person obtaining a copy of this software".'
+  fetched: '2026-12-09'
+  files:
+  - path: dives/2026-dishbrain-pong/viewer/build/worm_soma.csv
+    sha256: bdba67ea9854d67e2006c899685e2e67451994a2b9494ef14366ace739bd5402
+  - path: dives/2026-dishbrain-pong/viewer/build/worm_muscles.csv
+    sha256: fd59b1f3c7c0ebe819f52ad30d9044b76af6e08a5eb4e15d64c920914d1061fd
+  notes: >
+    Used only to draw the worm in the replay viewer and to bend it; no session or score depends on
+    either. Both tables in git are derived: the soma segment's position from each of 303 cell files
+    (c302/NeuroML2), and the NeuronsToMuscle sheet of c302/data/CElegansNeuronTables.xls, reformatted.
+    The repository's MIT licence is the only stated licence; the junction table was compiled by others
+    (WormAtlas) and c302 does not state its terms separately. Neither was checked against WormAtlas.

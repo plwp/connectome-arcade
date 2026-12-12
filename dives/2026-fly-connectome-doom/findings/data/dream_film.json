@@ -1,0 +1,56 @@
+{
+ "step_ms": 2,
+ "neurons": 138639,
+ "feedback": 524,
+ "four": 4,
+ "showings": {
+  "gentle": {
+   "hz": 100.0,
+   "ms": 300,
+   "frames": 150,
+   "fired": 524,
+   "spikes": 27814,
+   "neurons_firing": 2241,
+   "left": {
+    "columns_lit": 1,
+    "spikes": 1
+   },
+   "right": {
+    "columns_lit": 3,
+    "spikes": 3
+   }
+  },
+  "hard": {
+   "hz": 400.0,
+   "ms": 500,
+   "frames": 250,
+   "fired": 524,
+   "spikes": 256004,
+   "neurons_firing": 9119,
+   "left": {
+    "columns_lit": 303,
+    "spikes": 2658
+   },
+   "right": {
+    "columns_lit": 285,
+    "spikes": 2401
+   }
+  },
+  "four": {
+   "hz": 400.0,
+   "ms": 500,
+   "frames": 250,
+   "fired": 4,
+   "spikes": 45901,
+   "neurons_firing": 3506,
+   "left": {
+    "columns_lit": 394,
+    "spikes": 3553
+   },
+   "right": {
+    "columns_lit": 388,
+    "spikes": 3392
+   }
+  }
+ }
+}

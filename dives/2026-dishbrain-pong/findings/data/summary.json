@@ -1,0 +1,1838 @@
+{
+ "brains": {
+  "cl_random.straight": {
+   "sessions": 20,
+   "seeds": [
+    1,
+    20
+   ],
+   "conditions": {
+    "stim": {
+     "t1_rally_length": 0.7181,
+     "t1_aces": 0.5948,
+     "t1_long": 0.0652,
+     "t1_hit_rate": 0.4165,
+     "t2_rally_length": 0.8176,
+     "t2_aces": 0.5653,
+     "t2_long": 0.0768,
+     "t2_hit_rate": 0.4359,
+     "rallies_a_session": 69.3,
+     "gain": {
+      "mean": 0.0995,
+      "ci_low": -0.1078,
+      "ci_high": 0.3404,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0194,
+      "ci_low": -0.0343,
+      "ci_high": 0.087,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    }
+   },
+   "tests": {
+    "L1": {
+     "mean": 0.0995,
+     "ci_low": -0.1078,
+     "ci_high": 0.3404,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "L1_hit_rate": {
+     "mean": 0.0194,
+     "ci_low": -0.0343,
+     "ci_high": 0.087,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 9
+    }
+   }
+  },
+  "culture.straight": {
+   "sessions": 20,
+   "seeds": [
+    1,
+    20
+   ],
+   "conditions": {
+    "stim": {
+     "t1_rally_length": 0.8003,
+     "t1_aces": 0.582,
+     "t1_long": 0.0727,
+     "t1_hit_rate": 0.434,
+     "t2_rally_length": 1.0853,
+     "t2_aces": 0.5462,
+     "t2_long": 0.0967,
+     "t2_hit_rate": 0.4926,
+     "rallies_a_session": 65.3,
+     "gain": {
+      "mean": 0.2851,
+      "ci_low": 0.0269,
+      "ci_high": 0.5805,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 15
+     },
+     "hit_rate_gain": {
+      "mean": 0.0586,
+      "ci_low": -0.0128,
+      "ci_high": 0.133,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 12
+     }
+    },
+    "silent": {
+     "t1_rally_length": 0.8008,
+     "t1_aces": 0.5762,
+     "t1_long": 0.0713,
+     "t1_hit_rate": 0.4237,
+     "t2_rally_length": 0.9869,
+     "t2_aces": 0.5566,
+     "t2_long": 0.0845,
+     "t2_hit_rate": 0.4769,
+     "rallies_a_session": 66.5,
+     "gain": {
+      "mean": 0.186,
+      "ci_low": -0.0642,
+      "ci_high": 0.4999,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 13
+     },
+     "hit_rate_gain": {
+      "mean": 0.0532,
+      "ci_low": -0.0088,
+      "ci_high": 0.1219,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 14
+     }
+    },
+    "nofb": {
+     "t1_rally_length": 0.7017,
+     "t1_aces": 0.569,
+     "t1_long": 0.0422,
+     "t1_hit_rate": 0.423,
+     "t2_rally_length": 0.7242,
+     "t2_aces": 0.5657,
+     "t2_long": 0.0494,
+     "t2_hit_rate": 0.4167,
+     "rallies_a_session": 116.3,
+     "gain": {
+      "mean": 0.0225,
+      "ci_low": -0.0448,
+      "ci_high": 0.0808,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 12
+     },
+     "hit_rate_gain": {
+      "mean": -0.0063,
+      "ci_low": -0.0267,
+      "ci_high": 0.0123,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     }
+    },
+    "rest": {
+     "t1_rally_length": 0.9048,
+     "t1_aces": 0.5503,
+     "t1_long": 0.0841,
+     "t1_hit_rate": 0.4564,
+     "t2_rally_length": 0.9285,
+     "t2_aces": 0.5557,
+     "t2_long": 0.0827,
+     "t2_hit_rate": 0.4655,
+     "rallies_a_session": 66.6,
+     "gain": {
+      "mean": 0.0237,
+      "ci_low": -0.1963,
+      "ci_high": 0.2458,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 11
+     },
+     "hit_rate_gain": {
+      "mean": 0.009,
+      "ci_low": -0.0622,
+      "ci_high": 0.0839,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     }
+    },
+    "frozen": {
+     "t1_rally_length": 1.0274,
+     "t1_aces": 0.5601,
+     "t1_long": 0.0977,
+     "t1_hit_rate": 0.4854,
+     "t2_rally_length": 1.0738,
+     "t2_aces": 0.5524,
+     "t2_long": 0.0884,
+     "t2_hit_rate": 0.4879,
+     "rallies_a_session": 64.4,
+     "gain": {
+      "mean": 0.0464,
+      "ci_low": -0.2911,
+      "ci_high": 0.399,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0025,
+      "ci_low": -0.0826,
+      "ci_high": 0.0915,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    },
+    "swap": {
+     "t1_rally_length": 0.8269,
+     "t1_aces": 0.5688,
+     "t1_long": 0.077,
+     "t1_hit_rate": 0.4641,
+     "t2_rally_length": 1.1152,
+     "t2_aces": 0.5517,
+     "t2_long": 0.1033,
+     "t2_hit_rate": 0.5018,
+     "rallies_a_session": 53.3,
+     "gain": {
+      "mean": 0.2883,
+      "ci_low": -0.0134,
+      "ci_high": 0.5985,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 11
+     },
+     "hit_rate_gain": {
+      "mean": 0.0378,
+      "ci_low": -0.0504,
+      "ci_high": 0.1303,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 11
+     }
+    },
+    "reward": {
+     "t1_rally_length": 0.8676,
+     "t1_aces": 0.5708,
+     "t1_long": 0.0766,
+     "t1_hit_rate": 0.4625,
+     "t2_rally_length": 0.9919,
+     "t2_aces": 0.5388,
+     "t2_long": 0.0935,
+     "t2_hit_rate": 0.4801,
+     "rallies_a_session": 65.7,
+     "gain": {
+      "mean": 0.1243,
+      "ci_low": -0.1245,
+      "ci_high": 0.3635,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 11
+     },
+     "hit_rate_gain": {
+      "mean": 0.0176,
+      "ci_low": -0.0436,
+      "ci_high": 0.0768,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 11
+     }
+    }
+   },
+   "tests": {
+    "L1": {
+     "mean": 0.2851,
+     "ci_low": 0.0269,
+     "ci_high": 0.5805,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 15
+    },
+    "L2": {
+     "mean": 0.2387,
+     "ci_low": -0.0071,
+     "ci_high": 0.4848,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 13
+    },
+    "L1_hit_rate": {
+     "mean": 0.0586,
+     "ci_low": -0.0128,
+     "ci_high": 0.133,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 12
+    },
+    "L2_hit_rate": {
+     "mean": 0.0561,
+     "ci_low": 0.0109,
+     "ci_high": 0.1064,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 14
+    },
+    "F1_hit_rate": {
+     "mean": 0.0053,
+     "ci_low": -0.045,
+     "ci_high": 0.0483,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 13
+    },
+    "F2_hit_rate": {
+     "mean": 0.0649,
+     "ci_low": -0.004,
+     "ci_high": 0.134,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 14
+    },
+    "F3_hit_rate": {
+     "mean": 0.0596,
+     "ci_low": 0.0009,
+     "ci_high": 0.1297,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 12
+    },
+    "F1": {
+     "mean": 0.099,
+     "ci_low": -0.1356,
+     "ci_high": 0.3301,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 16
+    },
+    "F2": {
+     "mean": 0.2625,
+     "ci_low": 0.0122,
+     "ci_high": 0.5468,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 15
+    },
+    "F3": {
+     "mean": 0.1635,
+     "ci_low": -0.0805,
+     "ci_high": 0.4949,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "level_vs_frozen": {
+     "mean": 0.0116,
+     "ci_low": -0.1767,
+     "ci_high": 0.1701,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 14,
+     "hedges_g": 0.0216
+    },
+    "level_vs_rest": {
+     "mean": 0.1569,
+     "ci_low": 0.0317,
+     "ci_high": 0.3127,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 15,
+     "hedges_g": 0.3484
+    },
+    "silent_gain": {
+     "mean": 0.186,
+     "ci_low": -0.0642,
+     "ci_high": 0.4999,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 13
+    },
+    "nofb_gain": {
+     "mean": 0.0225,
+     "ci_low": -0.0448,
+     "ci_high": 0.0808,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 12
+    },
+    "frozen_gain": {
+     "mean": 0.0464,
+     "ci_low": -0.2911,
+     "ci_high": 0.399,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "rest_gain": {
+     "mean": 0.0237,
+     "ci_low": -0.1963,
+     "ci_high": 0.2458,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 11
+    },
+    "swap_gain": {
+     "mean": 0.2883,
+     "ci_low": -0.0134,
+     "ci_high": 0.5985,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 11
+    },
+    "swap_vs_stim": {
+     "mean": 0.0032,
+     "ci_low": -0.2404,
+     "ci_high": 0.2459,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 11
+    },
+    "reward_gain": {
+     "mean": 0.1243,
+     "ci_low": -0.1245,
+     "ci_high": 0.3635,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 11
+    },
+    "reward_vs_frozen": {
+     "mean": 0.0779,
+     "ci_low": -0.16,
+     "ci_high": 0.337,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 9
+    }
+   },
+   "learns": false,
+   "ordering_as_paper": false,
+   "responds_to_feedback": false
+  },
+  "noise.straight": {
+   "sessions": 20,
+   "seeds": [
+    1,
+    20
+   ],
+   "conditions": {
+    "stim": {
+     "t1_rally_length": 0.6673,
+     "t1_aces": 0.6019,
+     "t1_long": 0.0588,
+     "t1_hit_rate": 0.4073,
+     "t2_rally_length": 0.9891,
+     "t2_aces": 0.5558,
+     "t2_long": 0.0909,
+     "t2_hit_rate": 0.4775,
+     "rallies_a_session": 66.9,
+     "gain": {
+      "mean": 0.3218,
+      "ci_low": 0.1277,
+      "ci_high": 0.5458,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 16
+     },
+     "hit_rate_gain": {
+      "mean": 0.0702,
+      "ci_low": 0.0187,
+      "ci_high": 0.1269,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 13
+     }
+    },
+    "silent": {
+     "t1_rally_length": 0.6673,
+     "t1_aces": 0.6019,
+     "t1_long": 0.0588,
+     "t1_hit_rate": 0.4073,
+     "t2_rally_length": 0.9891,
+     "t2_aces": 0.5558,
+     "t2_long": 0.0909,
+     "t2_hit_rate": 0.4775,
+     "rallies_a_session": 66.9,
+     "gain": {
+      "mean": 0.3218,
+      "ci_low": 0.1277,
+      "ci_high": 0.5458,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 16
+     },
+     "hit_rate_gain": {
+      "mean": 0.0702,
+      "ci_low": 0.0187,
+      "ci_high": 0.1269,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 13
+     }
+    },
+    "nofb": {
+     "t1_rally_length": 0.6706,
+     "t1_aces": 0.5541,
+     "t1_long": 0.0393,
+     "t1_hit_rate": 0.406,
+     "t2_rally_length": 0.7043,
+     "t2_aces": 0.5649,
+     "t2_long": 0.0443,
+     "t2_hit_rate": 0.4107,
+     "rallies_a_session": 118.1,
+     "gain": {
+      "mean": 0.0336,
+      "ci_low": -0.0237,
+      "ci_high": 0.087,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 13
+     },
+     "hit_rate_gain": {
+      "mean": 0.0047,
+      "ci_low": -0.0167,
+      "ci_high": 0.0243,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 12
+     }
+    }
+   },
+   "tests": {
+    "L1": {
+     "mean": 0.3218,
+     "ci_low": 0.1277,
+     "ci_high": 0.5458,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 16
+    },
+    "L1_hit_rate": {
+     "mean": 0.0702,
+     "ci_low": 0.0187,
+     "ci_high": 0.1269,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 13
+    },
+    "F1_hit_rate": {
+     "mean": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 0
+    },
+    "F2_hit_rate": {
+     "mean": 0.0655,
+     "ci_low": 0.0053,
+     "ci_high": 0.1322,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 12
+    },
+    "F3_hit_rate": {
+     "mean": 0.0655,
+     "ci_low": 0.0053,
+     "ci_high": 0.1322,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 12
+    },
+    "F1": {
+     "mean": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 0
+    },
+    "F2": {
+     "mean": 0.2882,
+     "ci_low": 0.0621,
+     "ci_high": 0.542,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 12
+    },
+    "F3": {
+     "mean": 0.2882,
+     "ci_low": 0.0621,
+     "ci_high": 0.542,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 12
+    },
+    "silent_gain": {
+     "mean": 0.3218,
+     "ci_low": 0.1277,
+     "ci_high": 0.5458,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 16
+    },
+    "nofb_gain": {
+     "mean": 0.0336,
+     "ci_low": -0.0237,
+     "ci_high": 0.087,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 13
+    }
+   },
+   "ordering_as_paper": false,
+   "responds_to_feedback": false
+  },
+  "still.straight": {
+   "sessions": 20,
+   "seeds": [
+    1,
+    20
+   ],
+   "conditions": {
+    "stim": {
+     "t1_rally_length": 0.6896,
+     "t1_aces": 0.5634,
+     "t1_long": 0.062,
+     "t1_hit_rate": 0.4351,
+     "t2_rally_length": 1.3028,
+     "t2_aces": 0.56,
+     "t2_long": 0.1045,
+     "t2_hit_rate": 0.5352,
+     "rallies_a_session": 61.9,
+     "gain": {
+      "mean": 0.6131,
+      "ci_low": 0.3069,
+      "ci_high": 0.9687,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 18
+     },
+     "hit_rate_gain": {
+      "mean": 0.1001,
+      "ci_low": 0.022,
+      "ci_high": 0.1736,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 15
+     }
+    },
+    "silent": {
+     "t1_rally_length": 0.6896,
+     "t1_aces": 0.5634,
+     "t1_long": 0.062,
+     "t1_hit_rate": 0.4351,
+     "t2_rally_length": 1.3028,
+     "t2_aces": 0.56,
+     "t2_long": 0.1045,
+     "t2_hit_rate": 0.5352,
+     "rallies_a_session": 61.9,
+     "gain": {
+      "mean": 0.6131,
+      "ci_low": 0.3069,
+      "ci_high": 0.9687,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 18
+     },
+     "hit_rate_gain": {
+      "mean": 0.1001,
+      "ci_low": 0.022,
+      "ci_high": 0.1736,
+      "verdict": "higher",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 15
+     }
+    },
+    "nofb": {
+     "t1_rally_length": 0.6845,
+     "t1_aces": 0.5386,
+     "t1_long": 0.0359,
+     "t1_hit_rate": 0.4,
+     "t2_rally_length": 0.7088,
+     "t2_aces": 0.5297,
+     "t2_long": 0.0339,
+     "t2_hit_rate": 0.417,
+     "rallies_a_session": 117.5,
+     "gain": {
+      "mean": 0.0243,
+      "ci_low": -0.0088,
+      "ci_high": 0.0562,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 13
+     },
+     "hit_rate_gain": {
+      "mean": 0.017,
+      "ci_low": -0.0037,
+      "ci_high": 0.046,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 11
+     }
+    }
+   },
+   "tests": {
+    "L1": {
+     "mean": 0.6131,
+     "ci_low": 0.3069,
+     "ci_high": 0.9687,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 18
+    },
+    "L1_hit_rate": {
+     "mean": 0.1001,
+     "ci_low": 0.022,
+     "ci_high": 0.1736,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 15
+    },
+    "F1_hit_rate": {
+     "mean": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 0
+    },
+    "F2_hit_rate": {
+     "mean": 0.0831,
+     "ci_low": 0.0048,
+     "ci_high": 0.1616,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 13
+    },
+    "F3_hit_rate": {
+     "mean": 0.0831,
+     "ci_low": 0.0048,
+     "ci_high": 0.1616,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 13
+    },
+    "F1": {
+     "mean": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 0
+    },
+    "F2": {
+     "mean": 0.5889,
+     "ci_low": 0.2812,
+     "ci_high": 0.9505,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 16
+    },
+    "F3": {
+     "mean": 0.5889,
+     "ci_low": 0.2812,
+     "ci_high": 0.9505,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 16
+    },
+    "silent_gain": {
+     "mean": 0.6131,
+     "ci_low": 0.3069,
+     "ci_high": 0.9687,
+     "verdict": "higher",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 18
+    },
+    "nofb_gain": {
+     "mean": 0.0243,
+     "ci_low": -0.0088,
+     "ci_high": 0.0562,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 13
+    }
+   },
+   "ordering_as_paper": false,
+   "responds_to_feedback": false
+  },
+  "tracker.straight": {
+   "sessions": 20,
+   "seeds": [
+    1,
+    20
+   ],
+   "conditions": {
+    "stim": {
+     "t1_rally_length": null,
+     "t1_aces": null,
+     "t1_long": null,
+     "t1_hit_rate": 1.0,
+     "t2_rally_length": null,
+     "t2_aces": null,
+     "t2_long": null,
+     "t2_hit_rate": 1.0,
+     "rallies_a_session": 0.0,
+     "gain": {
+      "mean": null,
+      "ci_low": null,
+      "ci_high": null,
+      "verdict": "not scorable",
+      "n": 0,
+      "dropped": 20
+     },
+     "hit_rate_gain": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "verdict": "no difference shown",
+      "n": 20,
+      "dropped": 0,
+      "sessions_above_zero": 0
+     }
+    }
+   },
+   "tests": {
+    "L1": {
+     "mean": null,
+     "ci_low": null,
+     "ci_high": null,
+     "verdict": "not scorable",
+     "n": 0,
+     "dropped": 20
+    },
+    "L1_hit_rate": {
+     "mean": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "verdict": "no difference shown",
+     "n": 20,
+     "dropped": 0,
+     "sessions_above_zero": 0
+    }
+   }
+  },
+  "worm.straight": {
+   "sessions": 12,
+   "seeds": [
+    1,
+    12
+   ],
+   "conditions": {
+    "stim": {
+     "t1_rally_length": 1.0071,
+     "t1_aces": 0.5568,
+     "t1_long": 0.0789,
+     "t1_hit_rate": 0.4855,
+     "t2_rally_length": 0.9853,
+     "t2_aces": 0.5362,
+     "t2_long": 0.1044,
+     "t2_hit_rate": 0.4806,
+     "rallies_a_session": 65.0,
+     "gain": {
+      "mean": -0.0219,
+      "ci_low": -0.3608,
+      "ci_high": 0.3036,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 7
+     },
+     "hit_rate_gain": {
+      "mean": -0.0049,
+      "ci_low": -0.0798,
+      "ci_high": 0.0749,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 6
+     }
+    },
+    "silent": {
+     "t1_rally_length": 0.8098,
+     "t1_aces": 0.5054,
+     "t1_long": 0.0802,
+     "t1_hit_rate": 0.4872,
+     "t2_rally_length": 1.4614,
+     "t2_aces": 0.5405,
+     "t2_long": 0.1208,
+     "t2_hit_rate": 0.5682,
+     "rallies_a_session": 58.3,
+     "gain": {
+      "mean": 0.6516,
+      "ci_low": 0.2563,
+      "ci_high": 1.1299,
+      "verdict": "higher",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0809,
+      "ci_low": -0.0218,
+      "ci_high": 0.1809,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    },
+    "nofb": {
+     "t1_rally_length": 0.6809,
+     "t1_aces": 0.5724,
+     "t1_long": 0.0432,
+     "t1_hit_rate": 0.3917,
+     "t2_rally_length": 0.7072,
+     "t2_aces": 0.5529,
+     "t2_long": 0.0368,
+     "t2_hit_rate": 0.4106,
+     "rallies_a_session": 118.8,
+     "gain": {
+      "mean": 0.0263,
+      "ci_low": -0.0443,
+      "ci_high": 0.1047,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 6
+     },
+     "hit_rate_gain": {
+      "mean": 0.0189,
+      "ci_low": -0.0161,
+      "ci_high": 0.0678,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 4
+     }
+    },
+    "rest": {
+     "t1_rally_length": 0.8098,
+     "t1_aces": 0.5054,
+     "t1_long": 0.0802,
+     "t1_hit_rate": 0.4872,
+     "t2_rally_length": 1.4614,
+     "t2_aces": 0.5405,
+     "t2_long": 0.1208,
+     "t2_hit_rate": 0.5682,
+     "rallies_a_session": 58.3,
+     "gain": {
+      "mean": 0.6516,
+      "ci_low": 0.2563,
+      "ci_high": 1.1299,
+      "verdict": "higher",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0809,
+      "ci_low": -0.0218,
+      "ci_high": 0.1809,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    },
+    "frozen": {
+     "t1_rally_length": 1.0625,
+     "t1_aces": 0.5498,
+     "t1_long": 0.0769,
+     "t1_hit_rate": 0.49,
+     "t2_rally_length": 1.0996,
+     "t2_aces": 0.5486,
+     "t2_long": 0.1213,
+     "t2_hit_rate": 0.5011,
+     "rallies_a_session": 63.7,
+     "gain": {
+      "mean": 0.0371,
+      "ci_low": -0.3257,
+      "ci_high": 0.4271,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 6
+     },
+     "hit_rate_gain": {
+      "mean": 0.0111,
+      "ci_low": -0.072,
+      "ci_high": 0.1024,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 6
+     }
+    },
+    "swap": {
+     "t1_rally_length": 0.8303,
+     "t1_aces": 0.5113,
+     "t1_long": 0.0841,
+     "t1_hit_rate": 0.4892,
+     "t2_rally_length": 1.5855,
+     "t2_aces": 0.5324,
+     "t2_long": 0.1263,
+     "t2_hit_rate": 0.5794,
+     "rallies_a_session": 47.1,
+     "gain": {
+      "mean": 0.7551,
+      "ci_low": 0.2728,
+      "ci_high": 1.3556,
+      "verdict": "higher",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0903,
+      "ci_low": -0.0009,
+      "ci_high": 0.1818,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    },
+    "reward": {
+     "t1_rally_length": 0.8098,
+     "t1_aces": 0.5054,
+     "t1_long": 0.0802,
+     "t1_hit_rate": 0.4872,
+     "t2_rally_length": 1.4614,
+     "t2_aces": 0.5405,
+     "t2_long": 0.1208,
+     "t2_hit_rate": 0.5682,
+     "rallies_a_session": 58.3,
+     "gain": {
+      "mean": 0.6516,
+      "ci_low": 0.2563,
+      "ci_high": 1.1299,
+      "verdict": "higher",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0809,
+      "ci_low": -0.0218,
+      "ci_high": 0.1809,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    }
+   },
+   "tests": {
+    "L1": {
+     "mean": -0.0219,
+     "ci_low": -0.3608,
+     "ci_high": 0.3036,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 7
+    },
+    "L2": {
+     "mean": -0.059,
+     "ci_low": -0.3782,
+     "ci_high": 0.258,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 6
+    },
+    "L1_hit_rate": {
+     "mean": -0.0049,
+     "ci_low": -0.0798,
+     "ci_high": 0.0749,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 6
+    },
+    "L2_hit_rate": {
+     "mean": -0.016,
+     "ci_low": -0.0732,
+     "ci_high": 0.0413,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 5
+    },
+    "F1_hit_rate": {
+     "mean": -0.0859,
+     "ci_low": -0.2112,
+     "ci_high": 0.0228,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 4
+    },
+    "F2_hit_rate": {
+     "mean": -0.0238,
+     "ci_low": -0.1093,
+     "ci_high": 0.0576,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 5
+    },
+    "F3_hit_rate": {
+     "mean": 0.062,
+     "ci_low": -0.0429,
+     "ci_high": 0.165,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 7
+    },
+    "F1": {
+     "mean": -0.6735,
+     "ci_low": -1.2992,
+     "ci_high": -0.1695,
+     "verdict": "lower",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 3
+    },
+    "F2": {
+     "mean": -0.0482,
+     "ci_low": -0.3667,
+     "ci_high": 0.2619,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 6
+    },
+    "F3": {
+     "mean": 0.6253,
+     "ci_low": 0.2021,
+     "ci_high": 1.1214,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 11
+    },
+    "level_vs_frozen": {
+     "mean": -0.1144,
+     "ci_low": -0.3351,
+     "ci_high": 0.0625,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 3,
+     "hedges_g": -0.2207
+    },
+    "level_vs_rest": {
+     "mean": -0.4762,
+     "ci_low": -1.0392,
+     "ci_high": -0.0445,
+     "verdict": "lower",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 2,
+     "hedges_g": -0.6563
+    },
+    "silent_gain": {
+     "mean": 0.6516,
+     "ci_low": 0.2563,
+     "ci_high": 1.1299,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "nofb_gain": {
+     "mean": 0.0263,
+     "ci_low": -0.0443,
+     "ci_high": 0.1047,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 6
+    },
+    "frozen_gain": {
+     "mean": 0.0371,
+     "ci_low": -0.3257,
+     "ci_high": 0.4271,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 6
+    },
+    "rest_gain": {
+     "mean": 0.6516,
+     "ci_low": 0.2563,
+     "ci_high": 1.1299,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "swap_gain": {
+     "mean": 0.7551,
+     "ci_low": 0.2728,
+     "ci_high": 1.3556,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "swap_vs_stim": {
+     "mean": 0.777,
+     "ci_low": 0.2239,
+     "ci_high": 1.4774,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "reward_gain": {
+     "mean": 0.6516,
+     "ci_low": 0.2563,
+     "ci_high": 1.1299,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "reward_vs_frozen": {
+     "mean": 0.6145,
+     "ci_low": 0.1253,
+     "ci_high": 1.2319,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 8
+    }
+   },
+   "learns": false,
+   "ordering_as_paper": false,
+   "responds_to_feedback": false
+  },
+  "worm.swapped": {
+   "sessions": 12,
+   "seeds": [
+    1,
+    12
+   ],
+   "conditions": {
+    "stim": {
+     "t1_rally_length": 0.8409,
+     "t1_aces": 0.5419,
+     "t1_long": 0.0928,
+     "t1_hit_rate": 0.4498,
+     "t2_rally_length": 1.0212,
+     "t2_aces": 0.5409,
+     "t2_long": 0.0957,
+     "t2_hit_rate": 0.4931,
+     "rallies_a_session": 65.2,
+     "gain": {
+      "mean": 0.1802,
+      "ci_low": -0.0009,
+      "ci_high": 0.3531,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     },
+     "hit_rate_gain": {
+      "mean": 0.0433,
+      "ci_low": -0.0083,
+      "ci_high": 0.0967,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    },
+    "silent": {
+     "t1_rally_length": 0.8098,
+     "t1_aces": 0.5054,
+     "t1_long": 0.0802,
+     "t1_hit_rate": 0.4872,
+     "t2_rally_length": 1.4614,
+     "t2_aces": 0.5405,
+     "t2_long": 0.1208,
+     "t2_hit_rate": 0.5682,
+     "rallies_a_session": 58.3,
+     "gain": {
+      "mean": 0.6516,
+      "ci_low": 0.2563,
+      "ci_high": 1.1299,
+      "verdict": "higher",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0809,
+      "ci_low": -0.0218,
+      "ci_high": 0.1809,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    },
+    "nofb": {
+     "t1_rally_length": 0.6809,
+     "t1_aces": 0.5724,
+     "t1_long": 0.0432,
+     "t1_hit_rate": 0.3917,
+     "t2_rally_length": 0.722,
+     "t2_aces": 0.5545,
+     "t2_long": 0.0399,
+     "t2_hit_rate": 0.42,
+     "rallies_a_session": 117.4,
+     "gain": {
+      "mean": 0.0411,
+      "ci_low": -0.047,
+      "ci_high": 0.1563,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 6
+     },
+     "hit_rate_gain": {
+      "mean": 0.0283,
+      "ci_low": -0.015,
+      "ci_high": 0.0967,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 6
+     }
+    },
+    "rest": {
+     "t1_rally_length": 0.8098,
+     "t1_aces": 0.5054,
+     "t1_long": 0.0802,
+     "t1_hit_rate": 0.4872,
+     "t2_rally_length": 1.4614,
+     "t2_aces": 0.5405,
+     "t2_long": 0.1208,
+     "t2_hit_rate": 0.5682,
+     "rallies_a_session": 58.3,
+     "gain": {
+      "mean": 0.6516,
+      "ci_low": 0.2563,
+      "ci_high": 1.1299,
+      "verdict": "higher",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0809,
+      "ci_low": -0.0218,
+      "ci_high": 0.1809,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    },
+    "frozen": {
+     "t1_rally_length": 0.92,
+     "t1_aces": 0.5491,
+     "t1_long": 0.1313,
+     "t1_hit_rate": 0.4726,
+     "t2_rally_length": 1.0346,
+     "t2_aces": 0.5337,
+     "t2_long": 0.1129,
+     "t2_hit_rate": 0.4964,
+     "rallies_a_session": 64.7,
+     "gain": {
+      "mean": 0.1146,
+      "ci_low": -0.1671,
+      "ci_high": 0.3735,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 8
+     },
+     "hit_rate_gain": {
+      "mean": 0.0237,
+      "ci_low": -0.0451,
+      "ci_high": 0.0918,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 8
+     }
+    },
+    "swap": {
+     "t1_rally_length": 0.8829,
+     "t1_aces": 0.5048,
+     "t1_long": 0.0861,
+     "t1_hit_rate": 0.5033,
+     "t2_rally_length": 1.5844,
+     "t2_aces": 0.5346,
+     "t2_long": 0.1276,
+     "t2_hit_rate": 0.5769,
+     "rallies_a_session": 46.9,
+     "gain": {
+      "mean": 0.7015,
+      "ci_low": 0.1739,
+      "ci_high": 1.3277,
+      "verdict": "higher",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0736,
+      "ci_low": -0.0282,
+      "ci_high": 0.1756,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    },
+    "reward": {
+     "t1_rally_length": 0.8098,
+     "t1_aces": 0.5054,
+     "t1_long": 0.0802,
+     "t1_hit_rate": 0.4872,
+     "t2_rally_length": 1.4614,
+     "t2_aces": 0.5405,
+     "t2_long": 0.1208,
+     "t2_hit_rate": 0.5682,
+     "rallies_a_session": 58.3,
+     "gain": {
+      "mean": 0.6516,
+      "ci_low": 0.2563,
+      "ci_high": 1.1299,
+      "verdict": "higher",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 10
+     },
+     "hit_rate_gain": {
+      "mean": 0.0809,
+      "ci_low": -0.0218,
+      "ci_high": 0.1809,
+      "verdict": "no difference shown",
+      "n": 12,
+      "dropped": 0,
+      "sessions_above_zero": 9
+     }
+    }
+   },
+   "tests": {
+    "L1": {
+     "mean": 0.1802,
+     "ci_low": -0.0009,
+     "ci_high": 0.3531,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 9
+    },
+    "L2": {
+     "mean": 0.0656,
+     "ci_low": -0.0803,
+     "ci_high": 0.2223,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 7
+    },
+    "L1_hit_rate": {
+     "mean": 0.0433,
+     "ci_low": -0.0083,
+     "ci_high": 0.0967,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 9
+    },
+    "L2_hit_rate": {
+     "mean": 0.0196,
+     "ci_low": -0.0153,
+     "ci_high": 0.0564,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 6
+    },
+    "F1_hit_rate": {
+     "mean": -0.0377,
+     "ci_low": -0.1361,
+     "ci_high": 0.0704,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 4
+    },
+    "F2_hit_rate": {
+     "mean": 0.0149,
+     "ci_low": -0.0886,
+     "ci_high": 0.0966,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 9
+    },
+    "F3_hit_rate": {
+     "mean": 0.0526,
+     "ci_low": -0.0636,
+     "ci_high": 0.1616,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 8
+    },
+    "F1": {
+     "mean": -0.4713,
+     "ci_low": -0.9047,
+     "ci_high": -0.1377,
+     "verdict": "lower",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 2
+    },
+    "F2": {
+     "mean": 0.1391,
+     "ci_low": -0.1157,
+     "ci_high": 0.3621,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 9
+    },
+    "F3": {
+     "mean": 0.6104,
+     "ci_low": 0.1624,
+     "ci_high": 1.1159,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "level_vs_frozen": {
+     "mean": -0.0134,
+     "ci_low": -0.1128,
+     "ci_high": 0.0705,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 6,
+     "hedges_g": -0.0394
+    },
+    "level_vs_rest": {
+     "mean": -0.4402,
+     "ci_low": -0.8414,
+     "ci_high": -0.1145,
+     "verdict": "lower",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 2,
+     "hedges_g": -0.6335
+    },
+    "silent_gain": {
+     "mean": 0.6516,
+     "ci_low": 0.2563,
+     "ci_high": 1.1299,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "nofb_gain": {
+     "mean": 0.0411,
+     "ci_low": -0.047,
+     "ci_high": 0.1563,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 6
+    },
+    "frozen_gain": {
+     "mean": 0.1146,
+     "ci_low": -0.1671,
+     "ci_high": 0.3735,
+     "verdict": "no difference shown",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 8
+    },
+    "rest_gain": {
+     "mean": 0.6516,
+     "ci_low": 0.2563,
+     "ci_high": 1.1299,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "swap_gain": {
+     "mean": 0.7015,
+     "ci_low": 0.1739,
+     "ci_high": 1.3277,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "swap_vs_stim": {
+     "mean": 0.5213,
+     "ci_low": 0.0478,
+     "ci_high": 1.0814,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 9
+    },
+    "reward_gain": {
+     "mean": 0.6516,
+     "ci_low": 0.2563,
+     "ci_high": 1.1299,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    },
+    "reward_vs_frozen": {
+     "mean": 0.537,
+     "ci_low": 0.1554,
+     "ci_high": 0.9899,
+     "verdict": "higher",
+     "n": 12,
+     "dropped": 0,
+     "sessions_above_zero": 10
+    }
+   },
+   "learns": false,
+   "ordering_as_paper": false,
+   "responds_to_feedback": false
+  }
+ },
+ "paper": {
+  "human cells": {
+   "t1": 0.674,
+   "t2": 1.129,
+   "gain": 0.455
+  },
+  "mouse cells": {
+   "t1": 0.78,
+   "t2": 1.02,
+   "gain": 0.24
+  },
+  "media only": {
+   "t1": 0.9,
+   "t2": 0.872,
+   "gain": -0.028
+  },
+  "their in-silico control": {
+   "t1": 0.832,
+   "t2": 0.801,
+   "gain": -0.031
+  },
+  "rest": {
+   "t1": 0.765,
+   "t2": 0.815,
+   "gain": 0.05
+  }
+ },
+ "weights": {
+  "worm.straight": {
+   "stim": {
+    "sessions": 12,
+    "mean_abs_change": 0.1882,
+    "sensory_strength_left": 1.0775,
+    "motor_strength_left": 1.0
+   },
+   "silent": {
+    "sessions": 12,
+    "mean_abs_change": 0.0018,
+    "sensory_strength_left": 1.0066,
+    "motor_strength_left": 1.0
+   },
+   "nofb": {
+    "sessions": 12,
+    "mean_abs_change": 0.0033,
+    "sensory_strength_left": 1.0114,
+    "motor_strength_left": 1.0
+   },
+   "rest": {
+    "sessions": 12,
+    "mean_abs_change": 0.0,
+    "sensory_strength_left": 1.0,
+    "motor_strength_left": 1.0
+   },
+   "swap": {
+    "sessions": 12,
+    "mean_abs_change": 0.1747,
+    "sensory_strength_left": 1.0606,
+    "motor_strength_left": 1.0
+   },
+   "reward": {
+    "sessions": 12,
+    "mean_abs_change": 0.0081,
+    "sensory_strength_left": 1.0329,
+    "motor_strength_left": 1.0
+   }
+  },
+  "worm.swapped": {
+   "stim": {
+    "sessions": 12,
+    "mean_abs_change": 0.1859,
+    "sensory_strength_left": 1.0751,
+    "motor_strength_left": 1.0
+   },
+   "silent": {
+    "sessions": 12,
+    "mean_abs_change": 0.0018,
+    "sensory_strength_left": 1.0066,
+    "motor_strength_left": 1.0
+   },
+   "nofb": {
+    "sessions": 12,
+    "mean_abs_change": 0.0057,
+    "sensory_strength_left": 1.0162,
+    "motor_strength_left": 1.0
+   },
+   "rest": {
+    "sessions": 12,
+    "mean_abs_change": 0.0,
+    "sensory_strength_left": 1.0,
+    "motor_strength_left": 1.0
+   },
+   "swap": {
+    "sessions": 12,
+    "mean_abs_change": 0.1751,
+    "sensory_strength_left": 1.0609,
+    "motor_strength_left": 1.0
+   },
+   "reward": {
+    "sessions": 12,
+    "mean_abs_change": 0.0081,
+    "sensory_strength_left": 1.0329,
+    "motor_strength_left": 1.0
+   }
+  },
+  "culture.straight": {
+   "stim": {
+    "sessions": 20,
+    "mean_abs_change": 0.0273,
+    "sensory_strength_left": 0.987,
+    "motor_strength_left": 1.0
+   },
+   "silent": {
+    "sessions": 20,
+    "mean_abs_change": 0.027,
+    "sensory_strength_left": 0.9993,
+    "motor_strength_left": 1.0
+   },
+   "nofb": {
+    "sessions": 20,
+    "mean_abs_change": 0.0286,
+    "sensory_strength_left": 0.9995,
+    "motor_strength_left": 1.0
+   },
+   "rest": {
+    "sessions": 20,
+    "mean_abs_change": 0.0266,
+    "sensory_strength_left": 0.9988,
+    "motor_strength_left": 1.0
+   },
+   "swap": {
+    "sessions": 20,
+    "mean_abs_change": 0.0268,
+    "sensory_strength_left": 0.9883,
+    "motor_strength_left": 1.0
+   },
+   "reward": {
+    "sessions": 20,
+    "mean_abs_change": 0.0448,
+    "sensory_strength_left": 1.0215,
+    "motor_strength_left": 1.0
+   }
+  }
+ }
+}

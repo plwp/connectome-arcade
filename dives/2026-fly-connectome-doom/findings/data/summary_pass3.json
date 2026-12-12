@@ -1,0 +1,855 @@
+{
+ "arms": {
+  "cl_random": {
+   "mean": 218.4,
+   "median": 195.4,
+   "replicates": 5,
+   "readout_spikes": 3870,
+   "games_with_a_silent_readout": 0
+  },
+  "culture_dish3": {
+   "mean": 283.5,
+   "median": 264.8,
+   "replicates": 2,
+   "readout_spikes": 438280,
+   "games_with_a_silent_readout": 0
+  },
+  "culture_frozen": {
+   "mean": 256.3,
+   "median": 274.8,
+   "replicates": 2,
+   "readout_spikes": 340474,
+   "games_with_a_silent_readout": 0
+  },
+  "culture_reward3": {
+   "mean": 256.8,
+   "median": 250.5,
+   "replicates": 2,
+   "readout_spikes": 405700,
+   "games_with_a_silent_readout": 0
+  },
+  "fly_dish3": {
+   "mean": 275.5,
+   "median": 266.5,
+   "replicates": 1,
+   "readout_spikes": 1765,
+   "games_with_a_silent_readout": 0
+  },
+  "fly_frozen": {
+   "mean": 249.8,
+   "median": 233.5,
+   "replicates": 1,
+   "readout_spikes": 737,
+   "games_with_a_silent_readout": 1
+  },
+  "fly_lateral_dish3": {
+   "mean": 196.0,
+   "median": 169.5,
+   "replicates": 1,
+   "readout_spikes": 655,
+   "games_with_a_silent_readout": 0
+  },
+  "fly_lateral_reward3": {
+   "mean": 154.2,
+   "median": 129.5,
+   "replicates": 1,
+   "readout_spikes": 32,
+   "games_with_a_silent_readout": 33
+  },
+  "fly_reward3": {
+   "mean": 159.4,
+   "median": 128.0,
+   "replicates": 1,
+   "readout_spikes": 32,
+   "games_with_a_silent_readout": 35
+  },
+  "generic_dish3": {
+   "mean": 182.5,
+   "median": 173.2,
+   "replicates": 2,
+   "readout_spikes": 250312,
+   "games_with_a_silent_readout": 0
+  },
+  "generic_frozen": {
+   "mean": 195.0,
+   "median": 192.8,
+   "replicates": 2,
+   "readout_spikes": 536454,
+   "games_with_a_silent_readout": 1
+  },
+  "generic_reward3": {
+   "mean": 196.8,
+   "median": 202.0,
+   "replicates": 2,
+   "readout_spikes": 5648,
+   "games_with_a_silent_readout": 21
+  },
+  "reflex": {
+   "mean": 366.9,
+   "median": 339.5,
+   "replicates": 1,
+   "readout_spikes": 0,
+   "games_with_a_silent_readout": 50
+  },
+  "worm_dish3": {
+   "mean": 228.9,
+   "median": 228.2,
+   "replicates": 2,
+   "readout_spikes": 45069,
+   "games_with_a_silent_readout": 0
+  },
+  "worm_frozen": {
+   "mean": 193.8,
+   "median": 172.5,
+   "replicates": 1,
+   "readout_spikes": 5655,
+   "games_with_a_silent_readout": 0
+  },
+  "worm_lateral_dish3": {
+   "mean": 192.1,
+   "median": 160.5,
+   "replicates": 2,
+   "readout_spikes": 32807,
+   "games_with_a_silent_readout": 0
+  },
+  "worm_lateral_reward3": {
+   "mean": 147.6,
+   "median": 128.0,
+   "replicates": 2,
+   "readout_spikes": 0,
+   "games_with_a_silent_readout": 100
+  },
+  "worm_reward3": {
+   "mean": 147.6,
+   "median": 128.0,
+   "replicates": 2,
+   "readout_spikes": 0,
+   "games_with_a_silent_readout": 100
+  }
+ },
+ "tests": [
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "fly_reward3",
+   "second": "fly_reward3, learning off, same sessions",
+   "first_third": -52.0,
+   "last_third": -115.4,
+   "change": -63.4,
+   "ci_low": -85.5,
+   "ci_high": -41.1,
+   "n_first": 160,
+   "n_last": 160,
+   "verdict": "falls"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "fly_reward3",
+   "second": "fly_frozen",
+   "mean_difference": -90.4,
+   "ci_low": -124.9,
+   "ci_high": -60.0,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 2,
+   "seeds_equal": 14,
+   "resampling_sessions": {
+    "mean_difference": -90.4,
+    "ci_low": -123.8,
+    "ci_high": -57.0,
+    "verdict": "lower",
+    "sessions": 5
+   }
+  },
+  {
+   "test": "L3",
+   "question": "real wiring learns better than the same wiring with sides scrambled",
+   "first": "fly_reward3",
+   "second": "fly_lateral_reward3",
+   "mean_difference": 5.2,
+   "ci_low": -5.5,
+   "ci_high": 16.2,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 11,
+   "seeds_equal": 34
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "fly_lateral_reward3",
+   "second": "fly_lateral_reward3, learning off, same sessions",
+   "first_third": -40.1,
+   "last_third": -49.0,
+   "change": -8.9,
+   "ci_low": -21.9,
+   "ci_high": 4.0,
+   "n_first": 160,
+   "n_last": 160,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source, mean of five draws",
+   "first": "fly_reward3",
+   "second": "cl_random",
+   "mean_difference": -59.0,
+   "ci_low": -71.2,
+   "ci_high": -47.3,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 2,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "fly_reward3",
+   "second": "reflex",
+   "mean_difference": -207.4,
+   "ci_low": -244.4,
+   "ci_high": -172.5,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 1
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "fly_dish3",
+   "second": "fly_dish3, learning off, same sessions",
+   "first_third": 8.1,
+   "last_third": 60.1,
+   "change": 52.0,
+   "ci_low": 28.3,
+   "ci_high": 75.5,
+   "n_first": 160,
+   "n_last": 160,
+   "verdict": "rises"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "fly_dish3",
+   "second": "fly_frozen",
+   "mean_difference": 25.6,
+   "ci_low": 0.0,
+   "ci_high": 53.4,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 21,
+   "seeds_equal": 19,
+   "resampling_sessions": {
+    "mean_difference": 25.6,
+    "ci_low": 0.9,
+    "ci_high": 54.6,
+    "verdict": "higher",
+    "sessions": 5
+   }
+  },
+  {
+   "test": "L3",
+   "question": "real wiring learns better than the same wiring with sides scrambled",
+   "first": "fly_dish3",
+   "second": "fly_lateral_dish3",
+   "mean_difference": 79.5,
+   "ci_low": 53.0,
+   "ci_high": 108.1,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 32,
+   "seeds_equal": 14
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "fly_lateral_dish3",
+   "second": "fly_lateral_dish3, learning off, same sessions",
+   "first_third": 2.8,
+   "last_third": 6.8,
+   "change": 4.0,
+   "ci_low": -6.8,
+   "ci_high": 15.0,
+   "n_first": 160,
+   "n_last": 160,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source, mean of five draws",
+   "first": "fly_dish3",
+   "second": "cl_random",
+   "mean_difference": 57.0,
+   "ci_low": 26.7,
+   "ci_high": 89.8,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 31,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "fly_dish3",
+   "second": "reflex",
+   "mean_difference": -91.4,
+   "ci_low": -133.0,
+   "ci_high": -48.6,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 9,
+   "seeds_equal": 3
+  },
+  {
+   "test": "F",
+   "question": "learning off against Cortical Labs' random source, mean of five draws",
+   "first": "fly_frozen",
+   "second": "cl_random",
+   "mean_difference": 31.4,
+   "ci_low": 1.9,
+   "ci_high": 65.2,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 25,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "worm_reward3",
+   "second": "worm_reward3, learning off, same sessions",
+   "first_third": -41.5,
+   "last_third": -46.1,
+   "change": -4.6,
+   "ci_low": -11.9,
+   "ci_high": 2.9,
+   "n_first": 640,
+   "n_last": 640,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "worm_reward3",
+   "second": "worm_frozen",
+   "mean_difference": -46.1,
+   "ci_low": -64.4,
+   "ci_high": -29.7,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 1,
+   "seeds_equal": 18,
+   "resampling_sessions": {
+    "mean_difference": -46.1,
+    "ci_low": -63.4,
+    "ci_high": -29.1,
+    "verdict": "lower",
+    "sessions": 5
+   }
+  },
+  {
+   "test": "L3",
+   "question": "real wiring learns better than the same wiring with sides scrambled",
+   "first": "worm_reward3",
+   "second": "worm_lateral_reward3",
+   "mean_difference": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 50
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "worm_lateral_reward3",
+   "second": "worm_lateral_reward3, learning off, same sessions",
+   "first_third": -28.1,
+   "last_third": -30.3,
+   "change": -2.1,
+   "ci_low": -7.4,
+   "ci_high": 3.1,
+   "n_first": 640,
+   "n_last": 640,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source, mean of five draws",
+   "first": "worm_reward3",
+   "second": "cl_random",
+   "mean_difference": -70.8,
+   "ci_low": -82.4,
+   "ci_high": -59.8,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "worm_reward3",
+   "second": "reflex",
+   "mean_difference": -219.2,
+   "ci_low": -255.9,
+   "ci_high": -184.0,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 1
+  },
+  {
+   "test": "G",
+   "question": "worm wiring against a random network of the same size, both trained",
+   "first": "worm_reward3",
+   "second": "generic_reward3",
+   "mean_difference": -49.2,
+   "ci_low": -62.7,
+   "ci_high": -36.0,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 0,
+   "seeds_equal": 21
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "worm_dish3",
+   "second": "worm_dish3, learning off, same sessions",
+   "first_third": 5.7,
+   "last_third": 33.6,
+   "change": 27.8,
+   "ci_low": 18.3,
+   "ci_high": 37.5,
+   "n_first": 640,
+   "n_last": 640,
+   "verdict": "rises"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "worm_dish3",
+   "second": "worm_frozen",
+   "mean_difference": 35.1,
+   "ci_low": 15.0,
+   "ci_high": 57.0,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 21,
+   "seeds_equal": 18,
+   "resampling_sessions": {
+    "mean_difference": 35.1,
+    "ci_low": 19.4,
+    "ci_high": 51.0,
+    "verdict": "higher",
+    "sessions": 5
+   }
+  },
+  {
+   "test": "L3",
+   "question": "real wiring learns better than the same wiring with sides scrambled",
+   "first": "worm_dish3",
+   "second": "worm_lateral_dish3",
+   "mean_difference": 36.8,
+   "ci_low": 11.0,
+   "ci_high": 63.9,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 24,
+   "seeds_equal": 13
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "worm_lateral_dish3",
+   "second": "worm_lateral_dish3, learning off, same sessions",
+   "first_third": 3.9,
+   "last_third": 18.1,
+   "change": 14.3,
+   "ci_low": 7.6,
+   "ci_high": 20.8,
+   "n_first": 640,
+   "n_last": 640,
+   "verdict": "rises"
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source, mean of five draws",
+   "first": "worm_dish3",
+   "second": "cl_random",
+   "mean_difference": 10.5,
+   "ci_low": -11.0,
+   "ci_high": 34.3,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 21,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "worm_dish3",
+   "second": "reflex",
+   "mean_difference": -138.0,
+   "ci_low": -179.2,
+   "ci_high": -97.6,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 7,
+   "seeds_equal": 2
+  },
+  {
+   "test": "G",
+   "question": "worm wiring against a random network of the same size, both trained",
+   "first": "worm_dish3",
+   "second": "generic_dish3",
+   "mean_difference": 46.4,
+   "ci_low": 22.4,
+   "ci_high": 71.5,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 32,
+   "seeds_equal": 2
+  },
+  {
+   "test": "F",
+   "question": "learning off against Cortical Labs' random source, mean of five draws",
+   "first": "worm_frozen",
+   "second": "cl_random",
+   "mean_difference": -24.6,
+   "ci_low": -39.0,
+   "ci_high": -8.0,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 10,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "culture_reward3",
+   "second": "culture_reward3, learning off, same sessions",
+   "first_third": 7.4,
+   "last_third": 6.5,
+   "change": -0.8,
+   "ci_low": -10.8,
+   "ci_high": 9.3,
+   "n_first": 640,
+   "n_last": 640,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "culture_reward3",
+   "second": "culture_frozen",
+   "mean_difference": 0.5,
+   "ci_low": -17.0,
+   "ci_high": 17.1,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 25,
+   "seeds_equal": 1,
+   "resampling_sessions": {
+    "mean_difference": 0.5,
+    "ci_low": -15.2,
+    "ci_high": 18.8,
+    "verdict": "no difference shown",
+    "sessions": 5
+   }
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source, mean of five draws",
+   "first": "culture_reward3",
+   "second": "cl_random",
+   "mean_difference": 38.4,
+   "ci_low": 18.5,
+   "ci_high": 58.0,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 35,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "culture_reward3",
+   "second": "reflex",
+   "mean_difference": -110.1,
+   "ci_low": -148.0,
+   "ci_high": -73.7,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 8,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "culture_dish3",
+   "second": "culture_dish3, learning off, same sessions",
+   "first_third": 1.0,
+   "last_third": 17.4,
+   "change": 16.4,
+   "ci_low": 6.4,
+   "ci_high": 26.0,
+   "n_first": 640,
+   "n_last": 640,
+   "verdict": "rises"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "culture_dish3",
+   "second": "culture_frozen",
+   "mean_difference": 27.1,
+   "ci_low": 8.0,
+   "ci_high": 46.4,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 30,
+   "seeds_equal": 0,
+   "resampling_sessions": {
+    "mean_difference": 27.1,
+    "ci_low": 6.9,
+    "ci_high": 46.3,
+    "verdict": "higher",
+    "sessions": 5
+   }
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source, mean of five draws",
+   "first": "culture_dish3",
+   "second": "cl_random",
+   "mean_difference": 65.0,
+   "ci_low": 44.1,
+   "ci_high": 86.6,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 39,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "culture_dish3",
+   "second": "reflex",
+   "mean_difference": -83.4,
+   "ci_low": -125.0,
+   "ci_high": -44.4,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 17,
+   "seeds_equal": 0
+  },
+  {
+   "test": "F",
+   "question": "learning off against Cortical Labs' random source, mean of five draws",
+   "first": "culture_frozen",
+   "second": "cl_random",
+   "mean_difference": 37.9,
+   "ci_low": 19.2,
+   "ci_high": 56.3,
+   "verdict": "higher",
+   "n": 50,
+   "seeds_first_higher": 37,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "generic_reward3",
+   "second": "generic_reward3, learning off, same sessions",
+   "first_third": 7.8,
+   "last_third": 7.4,
+   "change": -0.4,
+   "ci_low": -8.9,
+   "ci_high": 8.0,
+   "n_first": 640,
+   "n_last": 640,
+   "verdict": "no change shown"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "generic_reward3",
+   "second": "generic_frozen",
+   "mean_difference": 1.8,
+   "ci_low": -16.3,
+   "ci_high": 19.9,
+   "verdict": "no difference shown",
+   "n": 50,
+   "seeds_first_higher": 24,
+   "seeds_equal": 3,
+   "resampling_sessions": {
+    "mean_difference": 1.8,
+    "ci_low": -17.3,
+    "ci_high": 20.9,
+    "verdict": "no difference shown",
+    "sessions": 5
+   }
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source, mean of five draws",
+   "first": "generic_reward3",
+   "second": "cl_random",
+   "mean_difference": -21.6,
+   "ci_low": -34.0,
+   "ci_high": -8.9,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 15,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "generic_reward3",
+   "second": "reflex",
+   "mean_difference": -170.1,
+   "ci_low": -207.1,
+   "ci_high": -133.5,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 2,
+   "seeds_equal": 1
+  },
+  {
+   "test": "L1",
+   "question": "survival rises with training",
+   "first": "generic_dish3",
+   "second": "generic_dish3, learning off, same sessions",
+   "first_third": 41.4,
+   "last_third": -17.5,
+   "change": -59.0,
+   "ci_low": -68.0,
+   "ci_high": -50.0,
+   "n_first": 640,
+   "n_last": 640,
+   "verdict": "falls"
+  },
+  {
+   "test": "L2",
+   "question": "trained beats the same brain with learning off",
+   "first": "generic_dish3",
+   "second": "generic_frozen",
+   "mean_difference": -12.5,
+   "ci_low": -20.9,
+   "ci_high": -4.4,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 6,
+   "seeds_equal": 15,
+   "resampling_sessions": {
+    "mean_difference": -12.5,
+    "ci_low": -17.4,
+    "ci_high": -7.7,
+    "verdict": "lower",
+    "sessions": 5
+   }
+  },
+  {
+   "test": "L4",
+   "question": "trained beats Cortical Labs' random source, mean of five draws",
+   "first": "generic_dish3",
+   "second": "cl_random",
+   "mean_difference": -36.0,
+   "ci_low": -51.4,
+   "ci_high": -21.1,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 14,
+   "seeds_equal": 0
+  },
+  {
+   "test": "L5",
+   "question": "trained against the software reflex",
+   "first": "generic_dish3",
+   "second": "reflex",
+   "mean_difference": -184.4,
+   "ci_low": -221.9,
+   "ci_high": -148.4,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 2,
+   "seeds_equal": 0
+  },
+  {
+   "test": "F",
+   "question": "learning off against Cortical Labs' random source, mean of five draws",
+   "first": "generic_frozen",
+   "second": "cl_random",
+   "mean_difference": -23.4,
+   "ci_low": -40.2,
+   "ci_high": -7.3,
+   "verdict": "lower",
+   "n": 50,
+   "seeds_first_higher": 17,
+   "seeds_equal": 0
+  }
+ ],
+ "said": {
+  "fly_reward3": {
+   "learns_to_survive_longer": false,
+   "its_real_wiring_is_why": false,
+   "beats_the_random_source": false,
+   "training_did_harm": true
+  },
+  "fly_dish3": {
+   "learns_to_survive_longer": false,
+   "its_real_wiring_is_why": false,
+   "beats_the_random_source": true,
+   "training_did_harm": false
+  },
+  "worm_reward3": {
+   "learns_to_survive_longer": false,
+   "its_real_wiring_is_why": false,
+   "beats_the_random_source": false,
+   "training_did_harm": true
+  },
+  "worm_dish3": {
+   "learns_to_survive_longer": true,
+   "its_real_wiring_is_why": true,
+   "beats_the_random_source": false,
+   "training_did_harm": false
+  },
+  "culture_reward3": {
+   "learns_to_survive_longer": false,
+   "its_real_wiring_is_why": false,
+   "beats_the_random_source": true,
+   "training_did_harm": false
+  },
+  "culture_dish3": {
+   "learns_to_survive_longer": true,
+   "its_real_wiring_is_why": false,
+   "beats_the_random_source": true,
+   "training_did_harm": false
+  },
+  "generic_reward3": {
+   "learns_to_survive_longer": false,
+   "its_real_wiring_is_why": false,
+   "beats_the_random_source": false,
+   "training_did_harm": false
+  },
+  "generic_dish3": {
+   "learns_to_survive_longer": false,
+   "its_real_wiring_is_why": false,
+   "beats_the_random_source": false,
+   "training_did_harm": true
+  }
+ },
+ "cl_random_draws": {
+  "0": 222.9,
+  "1": 215.5,
+  "2": 231.7,
+  "3": 213.3,
+  "4": 208.7
+ }
+}

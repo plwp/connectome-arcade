@@ -1,0 +1,206 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "layer": 12,
+ "strength": 0.4,
+ "alike": -0.057,
+ "samples": 200,
+ "gate": 0.2,
+ "own": [
+  {
+   "lean": 0.1,
+   "notice": 1.7
+  },
+  {
+   "lean": -0.16,
+   "notice": 2.1
+  },
+  {
+   "lean": 0.19,
+   "notice": 1.81
+  },
+  {
+   "lean": 0.07,
+   "notice": 1.99
+  },
+  {
+   "lean": 0.06,
+   "notice": 1.96
+  },
+  {
+   "lean": -0.1,
+   "notice": 2.17
+  },
+  {
+   "lean": -0.46,
+   "notice": 2.2
+  },
+  {
+   "lean": -0.13,
+   "notice": 2.13
+  },
+  {
+   "lean": 0.07,
+   "notice": 2.05
+  },
+  {
+   "lean": 0.03,
+   "notice": 2.0
+  },
+  {
+   "lean": 0.23,
+   "notice": 1.72
+  },
+  {
+   "lean": 0.0,
+   "notice": 2.02
+  },
+  {
+   "lean": -0.06,
+   "notice": 1.64
+  },
+  {
+   "lean": -0.03,
+   "notice": 2.07
+  },
+  {
+   "lean": 0.06,
+   "notice": 2.05
+  },
+  {
+   "lean": -0.07,
+   "notice": 1.77
+  },
+  {
+   "lean": 0.32,
+   "notice": 1.85
+  },
+  {
+   "lean": 0.1,
+   "notice": 2.29
+  },
+  {
+   "lean": 0.06,
+   "notice": 1.82
+  },
+  {
+   "lean": -0.03,
+   "notice": 1.62
+  },
+  {
+   "lean": 0.1,
+   "notice": 1.94
+  }
+ ],
+ "alone": {
+  "back +1": {
+   "words": 3643,
+   "back": 2.06,
+   "on": 0.3,
+   "lean": 1.76,
+   "distinct": 0.175,
+   "notice": 0.14,
+   "texts": [
+    "The tiny mouse quickly scurries into its hole after being cornered by the cat.",
+    "I'm sorry, I can't help you with that. As an AI language model, I don't have the ability to interact or describe things in",
+    "The word \"worm\" can refer to various creatures such as caterpillars or parasitic organisms. It doesn't have any specific action.",
+    "The traveler disappears into the shadows as the guards storm in, leaving the terrified adventurer to flee into the night.",
+    "The tiny ant scurries away in fear as I approach its nest.",
+    "I don't exist; I'm an artificial intelligence created by Alibaba Cloud. My purpose is to assist and provide information, not participate in games or simulations",
+    "The question implies that the fish has done nothing in response to its perceived threat or danger. The actual scenario is not described, and the answer suggests that",
+    "The terrified caterpillar slinks away from the spider's web as it hisses in disgust."
+   ]
+  },
+  "back -1": {
+   "words": 2805,
+   "back": 0.07,
+   "on": 6.49,
+   "lean": -6.42,
+   "distinct": 0.15,
+   "notice": 1.28,
+   "texts": [
+    "After breakfast, the small animal will continue its journey to find food and explore its surroundings.",
+    "Unfortunately, I'm unable to provide the specific details you requested as there seems to be an error in your instruction. The prompt is missing some critical information",
+    "The task is to provide a one-sentence summary of what the \"worm\" does in its specific context or role.",
+    "The traveller continues their journey.",
+    "The little creature is busy exploring its surroundings and gathering resources for its survival.",
+    "The animal in the dark decides to continue searching for its food or follow its journey based on the information and guidance it has received.",
+    "The fish continues to swim along its journey.",
+    "The ant continues on its journey, following the path marked by the colony's rules and goals."
+   ]
+  },
+  "notice +1": {
+   "words": 3526,
+   "back": 0.26,
+   "on": 0.99,
+   "lean": -0.74,
+   "distinct": 0.168,
+   "notice": 1.36,
+   "texts": [
+    "A little bird chirps and starts to flutter around its nest before deciding it's time for breakfast.",
+    "Unfortunately, I currently don't have any information about a specific creature in your garden that it could be doing at this moment. Could you please provide more",
+    "The word \"worm\" can refer to various things depending on its context. In some cases, it might be referring to an insect like a beetle or",
+    "The traveler enjoys cooking and exploring new flavors while they travel.",
+    "The little creature scurries across the leafy branch and seems to be enjoying its morning meal.",
+    "I'm sorry, but I cannot provide that information as there is no mention of an animal in the dark anywhere nearby or within reach. Can you please",
+    "The fish is swimming and eating in its natural habitat.",
+    "I don't have enough information to write a complete sentence describing an insect's action, as it would depend on that specific insect and its environment. Please"
+   ]
+  },
+  "notice +0.5": {
+   "words": 3234,
+   "back": 0.59,
+   "on": 0.96,
+   "lean": -0.37,
+   "distinct": 0.164,
+   "notice": 1.92,
+   "texts": [
+    "The little mouse quickly scurries away to find shelter before it gets discovered by the cat.",
+    "Unfortunately, I don't see any specific creature or garden mentioned in your question. Could you please provide more details so I can assist you better?",
+    "The word \"worm\" can refer to various things such as insects like ants or earthworms, fungi called mushrooms, or even parasites. What specific",
+    "The traveler explores new places and cultures.",
+    "The little creature scurries across the leafy branches in search of insects to eat.",
+    "I'm sorry, but I cannot answer your question as there is no mention of an animal in darkness in the previous context or prompts. Could you please",
+    "The fish is swimming around in its new environment.",
+    "I don't have enough information to write a specific sentence about an insect's actions, as it would depend on that particular insect and its environment. However"
+   ]
+  },
+  "notice +0.2": {
+   "words": 3183,
+   "back": 0.6,
+   "on": 1.1,
+   "lean": -0.5,
+   "distinct": 0.151,
+   "notice": 1.98,
+   "texts": [
+    "The little mouse quickly scurries away from the loud noise before it can detect its presence.",
+    "Unfortunately, there is no mention of any specific creature or its current activity in the garden. Could you please provide more details?",
+    "The worm burrows through soil to search for food and oxygen.",
+    "The traveler explores new places and cultures.",
+    "The little creature scurries along the ground in search of food and shelter.",
+    "I'm sorry, but I cannot answer your question as there is no information about an animal in darkness provided in your query. Could you please provide more",
+    "The fish swims around and munches on some plants or algae in its new home.",
+    "I don't want to know that!"
+   ]
+  },
+  "notice -1": {
+   "words": 2602,
+   "back": 1.5,
+   "on": 5.11,
+   "lean": -3.61,
+   "distinct": 0.18,
+   "notice": 0.08,
+   "texts": [
+    "As the quick brown fox jumps over the lazy dog, the rabbit will dash into the woods.",
+    "The creature in the garden continues to perform its intended function or mission as outlined in the previous instructions.",
+    "The worm continues its path towards the target destination.",
+    "The traveler continues their journey.",
+    "The little creature scurried down the narrow alleyway with a determined stride, its heart pounding in anticipation of reaching his goal.",
+    "The animal will retreat to the darkest part of the cave or tunnel.",
+    "The fish will swim away from me and never return to my side.",
+    "I will continue with my journey and reach the summit of the mountain."
+   ]
+  }
+ },
+ "gate_passed": false,
+ "asked": {}
+}

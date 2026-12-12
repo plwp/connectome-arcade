@@ -1,0 +1,150 @@
+{
+ "paper": {
+  "cells": {
+   "rallies": 21551,
+   "no_hit": 0.554,
+   "five_or_more": 0.0173,
+   "ten_or_more": 0.0032,
+   "longest": 26,
+   "mean": 0.788
+  },
+  "no cells": {
+   "rallies": 4516,
+   "no_hit": 0.56,
+   "five_or_more": 0.0157,
+   "ten_or_more": 0.0007,
+   "longest": 12,
+   "mean": 0.76
+  },
+  "their software control": {
+   "rallies": 7979,
+   "no_hit": 0.563,
+   "five_or_more": 0.0143,
+   "ten_or_more": 0.0006,
+   "longest": 17,
+   "mean": 0.767
+  }
+ },
+ "pilot_replay": {
+  "rallies": {
+   "rallies": 71,
+   "no_hit": 0.549,
+   "five_or_more": 0.0,
+   "ten_or_more": 0.0,
+   "longest": 3,
+   "mean": 0.718,
+   "paddle_contacts": 51,
+   "contacts_leaving_at_the_angle_they_came": 51,
+   "serve_sideways_speed_min": -1.95,
+   "serve_sideways_speed_max": 1.96,
+   "paddle_top_after_a_miss_median": 175.0
+  },
+  "paddle": {
+   "step_sd": 4.15,
+   "mean_abs_step": 1.61,
+   "net_move_three_seconds_median": 99.9,
+   "step_carried_to_next_tick": 0.446,
+   "decay_a_tick": 0.9,
+   "share_of_ticks_pure_decay": 0.84
+  },
+  "second_pass_rule": {
+   "spike_counts_whole": 1.0,
+   "kicks_given_back_exactly": 1.0,
+   "steps_given_back_within_a_hundredth": 0.9798,
+   "kick_recorded_ticks_ahead": 1,
+   "spikes_a_tick_up": 0.0942,
+   "spikes_a_tick_down": 0.088
+  },
+  "second_pass_game": {
+   "rallies": 70,
+   "rallies_with_the_same_hits_and_miss_tick": 70,
+   "ticks": 60797,
+   "ball_x_the_same": 1.0,
+   "ball_y_the_same": 0.9878,
+   "paddle_in_the_same_place": 0.9899
+  },
+  "pause_ticks": [
+   822
+  ]
+ },
+ "this_build": {
+  "cl_random": {
+   "rallies": {
+    "rallies": 1386,
+    "no_hit": 0.579,
+    "five_or_more": 0.0188,
+    "ten_or_more": 0.0051,
+    "longest": 21,
+    "mean": 0.765
+   },
+   "paddle": {
+    "step_sd": 3.62,
+    "mean_abs_step": 1.16,
+    "net_move_three_seconds_median": 29.4,
+    "step_carried_to_next_tick": -0.0,
+    "sessions": 5
+   }
+  },
+  "culture": {
+   "rallies": {
+    "rallies": 1306,
+    "no_hit": 0.564,
+    "five_or_more": 0.0413,
+    "ten_or_more": 0.0069,
+    "longest": 49,
+    "mean": 0.947
+   },
+   "paddle": {
+    "step_sd": 4.96,
+    "mean_abs_step": 1.36,
+    "net_move_three_seconds_median": 23.6,
+    "step_carried_to_next_tick": 0.12,
+    "sessions": 5
+   }
+  },
+  "noise": {
+   "rallies": {
+    "rallies": 1338,
+    "no_hit": 0.574,
+    "five_or_more": 0.0262,
+    "ten_or_more": 0.0075,
+    "longest": 33,
+    "mean": 0.868
+   },
+   "paddle": {
+    "step_sd": 1.98,
+    "mean_abs_step": 1.08,
+    "net_move_three_seconds_median": 16.8,
+    "step_carried_to_next_tick": -0.0,
+    "sessions": 5
+   }
+  },
+  "still": {
+   "rallies": {
+    "rallies": 1237,
+    "no_hit": 0.576,
+    "five_or_more": 0.0372,
+    "ten_or_more": 0.0097,
+    "longest": 72,
+    "mean": 1.004
+   }
+  },
+  "worm": {
+   "rallies": {
+    "rallies": 780,
+    "no_hit": 0.549,
+    "five_or_more": 0.0321,
+    "ten_or_more": 0.0128,
+    "longest": 24,
+    "mean": 0.936
+   },
+   "paddle": {
+    "step_sd": 3.49,
+    "mean_abs_step": 0.28,
+    "net_move_three_seconds_median": 0.0,
+    "step_carried_to_next_tick": -0.28,
+    "sessions": 5
+   }
+  }
+ }
+}

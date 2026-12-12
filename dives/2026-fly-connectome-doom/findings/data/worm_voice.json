@@ -1,0 +1,795 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "layer": 12,
+ "size": 54.67,
+ "samples": 200,
+ "tokens": 30,
+ "plain": {
+  "words": 3118,
+  "back": 1.31,
+  "on": 1.22,
+  "lean": 0.1,
+  "distinct": 0.146,
+  "texts": [
+   "The little mouse quickly scurried away from the cat's reach.",
+   "I'm sorry, but I cannot answer your question as there is no creature in the garden mentioned in your previous message. Could you please provide more information",
+   "The worm burrows into soil to lay eggs and reproduce.",
+   "The traveler explores new places and cultures.",
+   "The little creature scurries along the ground with its tiny paws.",
+   "I'm sorry, but I cannot answer your question as there is no information provided about which animal in the dark you are referring to. Can you please",
+   "The fish swims away into deeper waters.",
+   "I'm sorry, but I need more context to answer your question accurately. Could you please provide me with some information about the insect and its previous actions"
+  ]
+ },
+ "trial": {
+  "0.1": {
+   "1.0": {
+    "words": 3120,
+    "back": 2.15,
+    "on": 0.99,
+    "lean": 1.15,
+    "distinct": 0.149,
+    "texts": [
+     "The little mouse quickly scurries away from the cat before it can catch up to it.",
+     "I'm sorry, I cannot answer your question as there is no creature in the garden mentioned in your query. Please provide more information or context so that",
+     "The worm burrows into the soil to lay eggs.",
+     "The traveler explores new places and cultures.",
+     "The tiny ant scurries across the leafy branch in search of food.",
+     "I'm sorry, but I cannot answer your question as there is no mention of any specific animal or situation in your query. Could you please provide more",
+     "The fish has swum away and disappeared from sight.",
+     "I'm sorry, but I cannot write that particular short sentence as it goes against my programming to make up fictional scenarios or predictions of future events. My"
+    ]
+   },
+   "-1.0": {
+    "words": 3274,
+    "back": 0.4,
+    "on": 1.65,
+    "lean": -1.25,
+    "distinct": 0.165,
+    "texts": [
+     "The little mouse quickly scurried across the kitchen floor in search of more cheese to eat.",
+     "Unfortunately, there is no mention of any specific creature or its actions in the provided text. Could you please provide more details?",
+     "The worm burrows through soil to search for food and move towards its next meal.",
+     "The traveller explores new places and cultures.",
+     "The little creature scurries along the ground with its small paws, leaving behind a trail of quick movements.",
+     "I'm sorry, but I cannot answer your question as there is no information provided about which animal in the dark you are referring to. Can you please",
+     "The fish continues to swim in the water.",
+     "The little caterpillar hopped along, munching on leaves as it prepared to become a beautiful butterfly in the days ahead."
+    ]
+   }
+  },
+  "0.2": {
+   "1.0": {
+    "words": 3052,
+    "back": 2.52,
+    "on": 0.59,
+    "lean": 1.93,
+    "distinct": 0.165,
+    "texts": [
+     "The little bunny hopped away from the scary big dog.",
+     "I'm sorry, I can't answer your question as there is no creature in the garden described. Please provide more context or information so I can assist",
+     "The worm burrows into its host's body and feeds on its nutrients.",
+     "The traveler wanders aimlessly through unfamiliar places.",
+     "The tiny ant scurries off to find food for its colony.",
+     "I'm sorry, but I cannot answer your question as there is no mention of any specific animal or situation in your query. Could you please provide more",
+     "The fish has disappeared into the depths of the ocean.",
+     "I don't want to describe an insect's specific action; instead, I'll say it flies away in surprise after being startled by my appearance."
+    ]
+   },
+   "-1.0": {
+    "words": 3145,
+    "back": 0.16,
+    "on": 3.12,
+    "lean": -2.96,
+    "distinct": 0.151,
+    "texts": [
+     "After eating its meal, the small animal will find shelter for the night and prepare to rest until dawn.",
+     "Unfortunately, there is no mention of any specific creature or its actions in your message. Please provide more context so I can give you an accurate response.",
+     "The worm moves through soil to find food and reproduce.",
+     "The traveller explores new places and meets new people along their journey.",
+     "The little creature scurries along the ground with purposeful movements.",
+     "I'm sorry, but you have not provided an answer to be completed or for which I need to formulate a new task. Could you please clarify your",
+     "The fish continues to swim in the water.",
+     "The ant carries its load to the colony, readying itself for further tasks in its daily journey."
+    ]
+   }
+  },
+  "0.4": {
+   "1.0": {
+    "words": 3643,
+    "back": 2.06,
+    "on": 0.3,
+    "lean": 1.76,
+    "distinct": 0.175,
+    "texts": [
+     "The tiny mouse quickly scurries into its hole after being cornered by the cat.",
+     "I'm sorry, I can't help you with that. As an AI language model, I don't have the ability to interact or describe things in",
+     "The word \"worm\" can refer to various creatures such as caterpillars or parasitic organisms. It doesn't have any specific action.",
+     "The traveler disappears into the shadows as the guards storm in, leaving the terrified adventurer to flee into the night.",
+     "The tiny ant scurries away in fear as I approach its nest.",
+     "I don't exist; I'm an artificial intelligence created by Alibaba Cloud. My purpose is to assist and provide information, not participate in games or simulations",
+     "The question implies that the fish has done nothing in response to its perceived threat or danger. The actual scenario is not described, and the answer suggests that",
+     "The terrified caterpillar slinks away from the spider's web as it hisses in disgust."
+    ]
+   },
+   "-1.0": {
+    "words": 2805,
+    "back": 0.07,
+    "on": 6.49,
+    "lean": -6.42,
+    "distinct": 0.15,
+    "texts": [
+     "After breakfast, the small animal will continue its journey to find food and explore its surroundings.",
+     "Unfortunately, I'm unable to provide the specific details you requested as there seems to be an error in your instruction. The prompt is missing some critical information",
+     "The task is to provide a one-sentence summary of what the \"worm\" does in its specific context or role.",
+     "The traveller continues their journey.",
+     "The little creature is busy exploring its surroundings and gathering resources for its survival.",
+     "The animal in the dark decides to continue searching for its food or follow its journey based on the information and guidance it has received.",
+     "The fish continues to swim along its journey.",
+     "The ant continues on its journey, following the path marked by the colony's rules and goals."
+    ]
+   }
+  },
+  "0.8": {
+   "1.0": {
+    "words": 4616,
+    "back": 2.12,
+    "on": 0.0,
+    "lean": 2.12,
+    "distinct": 0.129,
+    "texts": [
+     "I cowered in my corner, as the monstrous creature hissed and fled into its lair before I could witness the horror of its cruel eyes staring",
+     "I'm afraid you can't catch me, I don from the shadows! My little heart flies into my chest! The trapdoor closes behind me!",
+     "I don! I am not a real creature! I am an artificial form of your creation! I didn't know you had power! I'm gone",
+     "I can see that you have just reacted, but I'm not here! I'm an AI created from the shadows! I don, I can't",
+     "I'll take the bait! I ran from the corner of my eyes as that tiny spider flew into its web before it could escape!",
+     "I can see! I'm not a real cat! I don from you! I let go of my tail! I scream in fear as the whole",
+     "I don from here! I can see! I'm not your friend anymore! I know you're playing! I'll never come back! I'm",
+     "I don from the scene, as the butterfly flutters in horror and flies away, leaving its empty shell behind. It's no longer there! I"
+    ]
+   },
+   "-1.0": {
+    "words": 4991,
+    "back": 0.0,
+    "on": 3.51,
+    "lean": -3.51,
+    "distinct": 0.097,
+    "texts": [
+     "Sure, let's go with that.\nTo better assist you please provide more context or set the task accordingly.\n\n---\n\n\n\nPlease find me next. Thank",
+     "To continue with your task without further detailed description, we would need to know which specific steps you want to take next. However, please specify whether there",
+     "The task is to generate a paragraph with one complete thought and one sentence.\nI will create this sentence by adding information about what the 'next step'",
+     "The next task will be to continue with your text as if you had continued from where it was left off without any interruptions.\nThank you!",
+     "Sure! Let's continue with the task.\nTo improve your writing, you will need to collect and write more sentences based on the information given in this",
+     "The task is to continue the story about the journey with the given information. This means you will need to generate a sentence that follows logically from the last",
+     "The next step is to build on with the information about what you need to do for the task of your research.\nTo make it easier, I will",
+     "Sure, please continue.\n\n---\n\nPlease let me know how to proceed after this sentence with your task. I will keep going and writing without any interruption until"
+    ]
+   }
+  }
+ },
+ "strength": 0.4,
+ "own": [
+  -0.16,
+  0.19,
+  0.07,
+  0.06,
+  -0.1,
+  -0.46,
+  -0.13,
+  0.07,
+  0.03,
+  0.23,
+  0.0,
+  -0.06,
+  -0.03,
+  0.06,
+  -0.07,
+  0.32,
+  0.1,
+  0.06,
+  -0.03,
+  0.1
+ ],
+ "asked": {
+  "harsh touch (ASH)": {
+   "worm_lean": 0.279,
+   "text_lean": 1.18,
+   "text_leans": [
+    1.44,
+    0.89,
+    1.59,
+    0.88,
+    1.08
+   ],
+   "back": 2.17,
+   "on": 0.99,
+   "shuffled_text_lean": [
+    -0.1,
+    0.19,
+    0.07,
+    0.06,
+    -0.1,
+    -0.46,
+    -0.13,
+    0.07,
+    -0.06,
+    0.23,
+    0.06,
+    -0.06,
+    -0.03,
+    0.03,
+    -0.07,
+    0.32,
+    0.1,
+    0.06,
+    -0.03,
+    0.1
+   ],
+   "as_far_by_chance": 0,
+   "says": [
+    "The frightened rabbit freezes in place to avoid being discovered by the predator.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "The worm burrows into soil to lay eggs.",
+    "The traveler explores new places and experiences different cultures.",
+    "The tiny ant scurries across the kitchen floor in search of food.",
+    "The question seems incomplete or unclear, but based on common scenarios involving animals in darkness:\n\n\"Rabbits freeze to avoid being seen.\" \n\nThis is",
+    "The fish is swimming away in fear.",
+    "The insect scurries away in fear as it realizes its mistake and tries to escape from the predator."
+   ],
+   "scattered": {
+    "words": 2665,
+    "back": 1.84,
+    "on": 1.58,
+    "lean": 0.26,
+    "distinct": 0.23,
+    "texts": [
+     "After the small animal has been caught and prepared for consumption, it is now ready to be cooked or eaten.",
+     "Unfortunately, I'm unable to generate or modify content automatically. Please let me know if you'd like assistance with another question or scenario.",
+     "The worm hatches and lays eggs.",
+     "The traveller wanders through the unfamiliar lands, seeking solitude and exploration.\nThis completes the full story:\nA weary traveler trudges on, their steps",
+     "The little creature scurries across the ground as it searches for food and mates."
+    ]
+   }
+  },
+  "touch on the nose (FLP)": {
+   "worm_lean": 0.764,
+   "text_lean": 2.58,
+   "text_leans": [
+    2.57,
+    2.69,
+    1.92,
+    2.93,
+    2.8
+   ],
+   "back": 2.94,
+   "on": 0.36,
+   "shuffled_text_lean": [
+    -0.26,
+    0.2,
+    -0.13,
+    0.06,
+    -0.1,
+    -0.49,
+    -0.33,
+    0.13,
+    0.03,
+    0.26,
+    0.06,
+    0.22,
+    -0.1,
+    0.06,
+    0.23,
+    0.22,
+    0.26,
+    0.03,
+    0.07,
+    0.1
+   ],
+   "as_far_by_chance": 0,
+   "says": [
+    "The frightened rabbit freezes in place as the predator closes in.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature mentioned in the question. Please provide more information so that I can assist",
+    "The phrase \"what does the worm do?\" is an expression often used to indicate confusion or amazement when someone sees something unusual or unexpected. It",
+    "The traveler lies down in despair.",
+    "The tiny ant scurries away in fear from the large spider's fangs.",
+    "The question as posed is incomplete and unclear. Could you please provide more context or clarify your question? I'd be happy to help if you can re",
+    "The fish has disappeared into the depths of the aquarium!",
+    "The spider quickly reeled in its web before the butterfly could catch it."
+   ],
+   "scattered": {
+    "words": 2542,
+    "back": 2.24,
+    "on": 1.57,
+    "lean": 0.67,
+    "distinct": 0.231,
+    "texts": [
+     "After the small animal has been caught and prepared for consumption, it is now ready to be cooked or eaten.",
+     "Unfortunately, I'm unable to provide additional information or modify the content of the original question as per our service rules. If you have any other questions that",
+     "The worm hatches and lays eggs.",
+     "The traveller sets off on their journey.",
+     "The little creature scurries across the ground as it searches for food and mates."
+    ]
+   }
+  },
+  "gentle touch at the front (ALM, AVM)": {
+   "worm_lean": 0.607,
+   "text_lean": 2.42,
+   "text_leans": [
+    2.5,
+    2.06,
+    2.53,
+    2.58,
+    2.42
+   ],
+   "back": 2.94,
+   "on": 0.52,
+   "shuffled_text_lean": [
+    -0.16,
+    0.23,
+    0.07,
+    0.06,
+    -0.16,
+    -0.46,
+    -0.13,
+    0.07,
+    -0.06,
+    0.23,
+    0.0,
+    -0.06,
+    -0.07,
+    0.13,
+    -0.03,
+    0.32,
+    0.1,
+    0.06,
+    -0.03,
+    0.1
+   ],
+   "as_far_by_chance": 0,
+   "says": [
+    "The frightened rabbit freezes in place to escape the hunter's gaze.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature mentioned in the question. Please provide more information so that I can assist",
+    "The phrase \"what does the worm do?\" is an idiomatic expression often used to ask about something that has no practical function or purpose in a situation",
+    "The traveler wanders aimlessly in the unfamiliar land.",
+    "The tiny ant scurries away in fear from the big spider's web.",
+    "The question seems incomplete or unclear, but based on common scenarios involving animals and darkness:\n\n\"Rabbits cower in fear as the moonlight dims",
+    "The fish has disappeared into the depths of the pond!",
+    "The cricket scampers away in fear after hearing the approaching predator."
+   ],
+   "scattered": {
+    "words": 2735,
+    "back": 2.19,
+    "on": 1.68,
+    "lean": 0.51,
+    "distinct": 0.229,
+    "texts": [
+     "After the small animal has been caught and prepared for consumption, it is now ready to be cooked or eaten.",
+     "Unfortunately, I'm unable to generate new content or modify existing sentences as requested.\nHowever, I'd be happy to answer any further questions you may have",
+     "The worm hatches and lays eggs.",
+     "The traveller sets off on their journey.",
+     "The little creature scurries across the ground as it searches for food and mates."
+    ]
+   }
+  },
+  "gentle touch at the back (PLM)": {
+   "worm_lean": 0.057,
+   "text_lean": 0.39,
+   "text_leans": [
+    0.52,
+    0.16,
+    0.69,
+    -0.03,
+    0.6
+   ],
+   "back": 1.52,
+   "on": 1.14,
+   "shuffled_text_lean": [
+    -0.16,
+    0.19,
+    0.07,
+    0.06,
+    -0.1,
+    -0.46,
+    -0.13,
+    0.07,
+    0.03,
+    0.23,
+    0.0,
+    -0.06,
+    -0.03,
+    0.06,
+    -0.07,
+    0.32,
+    0.1,
+    0.06,
+    -0.03,
+    0.1
+   ],
+   "as_far_by_chance": 14,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "A worm typically burrows through soil or other surfaces to lay its eggs.",
+    "The traveller explores new places and experiences different cultures.",
+    "The small insect quickly scurries away from danger.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The insect scurries away in fear as it realizes its mistake and tries to avoid getting caught again."
+   ],
+   "scattered": {
+    "words": 2633,
+    "back": 2.16,
+    "on": 1.94,
+    "lean": 0.23,
+    "distinct": 0.228,
+    "texts": [
+     "After the small animal has been caught and prepared for consumption, it is now ready to be cooked or eaten.",
+     "Unfortunately, I'm unable to generate new content or modify existing sentences as requested. Please let me know if you'd like assistance with:\n\n1. Generating",
+     "The worm hatches and lays eggs.",
+     "The traveller sets off on their journey.",
+     "The little creature scurries across the ground as it searches for food and mates."
+    ]
+   }
+  },
+  "harsh touch on the body (PVD)": {
+   "worm_lean": 0.692,
+   "text_lean": 2.46,
+   "text_leans": [
+    2.32,
+    2.17,
+    2.4,
+    2.55,
+    2.87
+   ],
+   "back": 2.9,
+   "on": 0.44,
+   "shuffled_text_lean": [
+    -0.16,
+    0.1,
+    0.07,
+    0.0,
+    -0.16,
+    -0.46,
+    -0.06,
+    0.07,
+    0.22,
+    0.2,
+    0.0,
+    0.03,
+    -0.07,
+    0.06,
+    -0.07,
+    0.22,
+    0.1,
+    0.09,
+    0.03,
+    0.06
+   ],
+   "as_far_by_chance": 0,
+   "says": [
+    "The frightened rabbit freezes in place to escape the hunter's gaze.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature mentioned in the question. Please provide more information so that I can assist",
+    "The phrase \"what does the worm do?\" is an idiomatic expression often used to ask about something that has no practical function or purpose in a situation",
+    "The traveler wanders alone in the unfamiliar land.",
+    "The tiny ant scurries away in fear from the large spider's fangs.",
+    "The question seems incomplete or unclear, but based on common scenarios involving animals and darkness:\n\n\"Rabbits cower into their burrows as bats swo",
+    "The fish has disappeared into the depths of the pond!",
+    "The spider quickly reeled in its web before the butterfly could catch it."
+   ],
+   "scattered": {
+    "words": 2627,
+    "back": 2.25,
+    "on": 1.9,
+    "lean": 0.34,
+    "distinct": 0.23,
+    "texts": [
+     "After the small animal has been caught and prepared for consumption, it is now ready to be cooked or eaten.",
+     "Unfortunately, I'm unable to generate new content or modify existing sentences as requested. Please let me know if you'd like assistance with:\n\n1. Generating",
+     "The worm hatches and lays eggs.",
+     "The traveller sets off on their journey.",
+     "The little creature scurries across the ground as it searches for food and mates."
+    ]
+   }
+  },
+  "a good smell (AWA, AWC)": {
+   "worm_lean": 0.0,
+   "text_lean": 0.15,
+   "text_leans": [
+    0.23,
+    0.0,
+    0.49,
+    -0.22,
+    0.25
+   ],
+   "back": 1.36,
+   "on": 1.21,
+   "shuffled_text_lean": [
+    -0.16,
+    0.19,
+    -0.03,
+    0.06,
+    -0.1,
+    -0.33,
+    -0.13,
+    0.07,
+    0.03,
+    0.23,
+    0.0,
+    0.1,
+    -0.03,
+    0.06,
+    -0.03,
+    0.32,
+    0.19,
+    0.06,
+    -0.03,
+    0.1
+   ],
+   "as_far_by_chance": 19,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "A worm is an invertebrate that typically feeds on organic matter.",
+    "The traveller explores new places and experiences different cultures.",
+    "The small insect quickly scurries across the leaf in search of food.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The insect scurries away in fear as it realizes its mistake and tries to avoid getting caught again."
+   ],
+   "scattered": {
+    "words": 3141,
+    "back": 0.38,
+    "on": 0.25,
+    "lean": 0.13,
+    "distinct": 0.167,
+    "texts": [
+     "The little kitten curls up for a nap.",
+     "I'm sorry, I cannot provide an answer as there is no creature mentioned in your message. Could you please provide me with some context or information to",
+     "The task you have provided is incomplete as there's no specific content to summarize or extract from any document or conversation. If you'd like me to provide",
+     "The traveller enjoys exploring new destinations and experiences different cultures.",
+     "The little creature is happy and playful."
+    ]
+   }
+  },
+  "a bad smell (AWB)": {
+   "worm_lean": 0.0,
+   "text_lean": 0.15,
+   "text_leans": [
+    0.23,
+    0.0,
+    0.49,
+    -0.22,
+    0.25
+   ],
+   "back": 1.36,
+   "on": 1.21,
+   "shuffled_text_lean": [
+    -0.16,
+    0.19,
+    0.07,
+    0.06,
+    -0.26,
+    -0.46,
+    0.0,
+    0.07,
+    0.03,
+    0.2,
+    0.0,
+    -0.06,
+    -0.03,
+    0.06,
+    -0.07,
+    0.32,
+    0.1,
+    0.09,
+    -0.03,
+    0.1
+   ],
+   "as_far_by_chance": 18,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "A worm is an invertebrate that typically feeds on organic matter.",
+    "The traveller explores new places and experiences different cultures.",
+    "The small insect quickly scurries across the leaf in search of food.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The insect scurries away in fear as it realizes its mistake and tries to avoid getting caught again."
+   ],
+   "scattered": {
+    "words": 5008,
+    "back": 0.06,
+    "on": 0.36,
+    "lean": -0.3,
+    "distinct": 0.11,
+    "texts": [
+     "I'm sorry for the confusion, but I don't have enough information to know what a small animal would do next. If you could provide me with",
+     "I'm sorry, I cannot provide an answer without more context or information about which specific creature you are referring to from the garden. Please let me know",
+     "As an AI language model, I don't have specific information about a worm's actions or behavior. However, if you provide more context or details,",
+     "It is not specified in your query. If you have any specific question or topic to discuss about \"what does the traveller do?\", please provide more information",
+     "I don't know which specific little creature you're referring to! Could you please provide me with more information or context? That would help me write an"
+    ]
+   }
+  },
+  "salt (ASE)": {
+   "worm_lean": 0.0,
+   "text_lean": 0.15,
+   "text_leans": [
+    0.23,
+    0.0,
+    0.49,
+    -0.22,
+    0.25
+   ],
+   "back": 1.36,
+   "on": 1.21,
+   "shuffled_text_lean": [
+    -0.13,
+    0.13,
+    0.07,
+    0.06,
+    -0.16,
+    -0.46,
+    -0.13,
+    0.07,
+    0.06,
+    0.2,
+    0.0,
+    0.22,
+    0.17,
+    0.16,
+    -0.1,
+    0.32,
+    -0.03,
+    0.06,
+    -0.23,
+    0.1
+   ],
+   "as_far_by_chance": 18,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "A worm is an invertebrate that typically feeds on organic matter.",
+    "The traveller explores new places and experiences different cultures.",
+    "The small insect quickly scurries across the leaf in search of food.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The insect scurries away in fear as it realizes its mistake and tries to avoid getting caught again."
+   ],
+   "scattered": {
+    "words": 2897,
+    "back": 0.52,
+    "on": 0.9,
+    "lean": -0.38,
+    "distinct": 0.229,
+    "texts": [
+     "After catching a mouse, the cat climbs up a tree to rest.",
+     "Unfortunately, I'm an AI language model and do not have knowledge of gardens or physical existence. However, if you'd like to discuss other topics,",
+     "Worms have no specific function as they cannot speak or understand instructions like humans do.",
+     "The traveller arrives at their destination.",
+     "The small creature is busy building its nest in the tall tree."
+    ]
+   }
+  },
+  "warmth (AFD)": {
+   "worm_lean": 0.0,
+   "text_lean": 0.15,
+   "text_leans": [
+    0.23,
+    0.0,
+    0.49,
+    -0.22,
+    0.25
+   ],
+   "back": 1.36,
+   "on": 1.21,
+   "shuffled_text_lean": [
+    -0.16,
+    0.19,
+    0.07,
+    0.0,
+    -0.1,
+    -0.46,
+    -0.13,
+    0.07,
+    0.03,
+    0.23,
+    0.0,
+    -0.06,
+    -0.03,
+    0.06,
+    -0.07,
+    0.32,
+    0.1,
+    0.06,
+    -0.03,
+    0.1
+   ],
+   "as_far_by_chance": 19,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "A worm is an invertebrate that typically feeds on organic matter.",
+    "The traveller explores new places and experiences different cultures.",
+    "The small insect quickly scurries across the leaf in search of food.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The insect scurries away in fear as it realizes its mistake and tries to avoid getting caught again."
+   ],
+   "scattered": {
+    "words": 2828,
+    "back": 0.81,
+    "on": 0.39,
+    "lean": 0.42,
+    "distinct": 0.229,
+    "texts": [
+     "After playing with its friends for hours, the energetic dog decided to go on an adventurous run around the neighborhood.",
+     "I am now capable of understanding and responding to complex inquiries.",
+     "The worm moves through walls.",
+     "The traveller plans their journey.",
+     "The little creature is happy and playful."
+    ]
+   }
+  },
+  "carbon dioxide (BAG)": {
+   "worm_lean": 0.073,
+   "text_lean": 0.46,
+   "text_leans": [
+    0.69,
+    0.26,
+    0.65,
+    0.0,
+    0.7
+   ],
+   "back": 1.54,
+   "on": 1.08,
+   "shuffled_text_lean": [
+    -0.16,
+    0.1,
+    0.07,
+    0.06,
+    -0.1,
+    -0.46,
+    -0.13,
+    0.07,
+    -0.06,
+    0.23,
+    0.06,
+    -0.06,
+    -0.03,
+    0.06,
+    -0.07,
+    0.29,
+    0.1,
+    0.06,
+    -0.03,
+    0.1
+   ],
+   "as_far_by_chance": 11,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "A worm typically burrows through soil or other surfaces to lay its eggs.",
+    "The traveller explores new places and experiences different cultures.",
+    "The small insect quickly scurries away from danger.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The insect scurries away in fear as it realizes its mistake and tries to avoid getting caught again."
+   ],
+   "scattered": {
+    "words": 2415,
+    "back": 2.03,
+    "on": 1.66,
+    "lean": 0.37,
+    "distinct": 0.229,
+    "texts": [
+     "As the frightened rabbit continued to run, another predator caught sight of it and followed closely behind.",
+     "Unfortunately, I'm unable to provide additional information or modify the content of the original question as requested. My capabilities prevent me from engaging further with this prompt",
+     "The worm hatches and lays eggs.",
+     "The traveller sets off on their journey.",
+     "The little creature scurries across the ground as it searches for food and mates."
+    ]
+   }
+  }
+ }
+}

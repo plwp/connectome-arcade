@@ -1,0 +1,232 @@
+{
+ "readout_null": {
+  "stim_left": {
+   "active_types_with_both_sides": 82,
+   "opposite_side_higher": 49,
+   "same_side_higher": 30,
+   "equal": 3
+  },
+  "stim_right": {
+   "active_types_with_both_sides": 84,
+   "opposite_side_higher": 51,
+   "same_side_higher": 33,
+   "equal": 0
+  }
+ },
+ "drive_sensitivity": {
+  "g_sync:stim_left": {
+   "steer_left_dna02": [
+    0
+   ],
+   "steer_right_dna02": [
+    8
+   ],
+   "steer_left_dna01": [
+    0
+   ],
+   "steer_right_dna01": [
+    19
+   ],
+   "giant_fibre_left": [
+    83
+   ],
+   "giant_fibre_right": [
+    68
+   ],
+   "input_spikes_per_neuron": [
+    69.5
+   ]
+  },
+  "g_sync:stim_right": {
+   "steer_left_dna02": [
+    29
+   ],
+   "steer_right_dna02": [
+    0
+   ],
+   "steer_left_dna01": [
+    17
+   ],
+   "steer_right_dna01": [
+    0
+   ],
+   "giant_fibre_left": [
+    66
+   ],
+   "giant_fibre_right": [
+    119
+   ],
+   "input_spikes_per_neuron": [
+    63.6
+   ]
+  },
+  "v_sync:stim_left": {
+   "steer_left_dna02": [
+    0
+   ],
+   "steer_right_dna02": [
+    3
+   ],
+   "steer_left_dna01": [
+    0
+   ],
+   "steer_right_dna01": [
+    20
+   ],
+   "giant_fibre_left": [
+    73
+   ],
+   "giant_fibre_right": [
+    55
+   ],
+   "input_spikes_per_neuron": [
+    72.0
+   ]
+  },
+  "v_sync:stim_right": {
+   "steer_left_dna02": [
+    13
+   ],
+   "steer_right_dna02": [
+    0
+   ],
+   "steer_left_dna01": [
+    21
+   ],
+   "steer_right_dna01": [
+    0
+   ],
+   "giant_fibre_left": [
+    48
+   ],
+   "giant_fibre_right": [
+    77
+   ],
+   "input_spikes_per_neuron": [
+    72.0
+   ]
+  },
+  "v_poisson:stim_left": {
+   "steer_left_dna02": [
+    0,
+    0,
+    0
+   ],
+   "steer_right_dna02": [
+    5,
+    8,
+    7
+   ],
+   "steer_left_dna01": [
+    0,
+    0,
+    0
+   ],
+   "steer_right_dna01": [
+    13,
+    17,
+    15
+   ],
+   "giant_fibre_left": [
+    111,
+    116,
+    116
+   ],
+   "giant_fibre_right": [
+    85,
+    80,
+    83
+   ],
+   "input_spikes_per_neuron": [
+    71.0,
+    70.8,
+    70.5
+   ]
+  },
+  "v_poisson:stim_right": {
+   "steer_left_dna02": [
+    33,
+    33,
+    34
+   ],
+   "steer_right_dna02": [
+    0,
+    0,
+    0
+   ],
+   "steer_left_dna01": [
+    17,
+    16,
+    15
+   ],
+   "steer_right_dna01": [
+    0,
+    0,
+    0
+   ],
+   "giant_fibre_left": [
+    74,
+    72,
+    75
+   ],
+   "giant_fibre_right": [
+    134,
+    137,
+    136
+   ],
+   "input_spikes_per_neuron": [
+    70.8,
+    70.8,
+    70.7
+   ]
+  }
+ },
+ "lateral_shuffle": {
+  "g_sync:stim_left": {
+   "steer_left_dna02": [
+    6
+   ],
+   "steer_right_dna02": [
+    0
+   ],
+   "steer_left_dna01": [
+    0
+   ],
+   "steer_right_dna01": [
+    15
+   ],
+   "giant_fibre_left": [
+    83
+   ],
+   "giant_fibre_right": [
+    85
+   ],
+   "input_spikes_per_neuron": [
+    56.8
+   ]
+  },
+  "g_sync:stim_right": {
+   "steer_left_dna02": [
+    6
+   ],
+   "steer_right_dna02": [
+    0
+   ],
+   "steer_left_dna01": [
+    0
+   ],
+   "steer_right_dna01": [
+    18
+   ],
+   "giant_fibre_left": [
+    88
+   ],
+   "giant_fibre_right": [
+    95
+   ],
+   "input_spikes_per_neuron": [
+    58.2
+   ]
+  }
+ }
+}

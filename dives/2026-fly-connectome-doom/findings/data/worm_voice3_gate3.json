@@ -1,0 +1,206 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "layer": 12,
+ "strength": 0.4,
+ "alike": -0.011,
+ "samples": 200,
+ "gate": 0.2,
+ "own": [
+  {
+   "lean": 0.1,
+   "notice": 1.7
+  },
+  {
+   "lean": -0.16,
+   "notice": 2.1
+  },
+  {
+   "lean": 0.19,
+   "notice": 1.81
+  },
+  {
+   "lean": 0.07,
+   "notice": 1.99
+  },
+  {
+   "lean": 0.06,
+   "notice": 1.96
+  },
+  {
+   "lean": -0.1,
+   "notice": 2.17
+  },
+  {
+   "lean": -0.46,
+   "notice": 2.2
+  },
+  {
+   "lean": -0.13,
+   "notice": 2.13
+  },
+  {
+   "lean": 0.07,
+   "notice": 2.05
+  },
+  {
+   "lean": 0.03,
+   "notice": 2.0
+  },
+  {
+   "lean": 0.23,
+   "notice": 1.72
+  },
+  {
+   "lean": 0.0,
+   "notice": 2.02
+  },
+  {
+   "lean": -0.06,
+   "notice": 1.64
+  },
+  {
+   "lean": -0.03,
+   "notice": 2.07
+  },
+  {
+   "lean": 0.06,
+   "notice": 2.05
+  },
+  {
+   "lean": -0.07,
+   "notice": 1.77
+  },
+  {
+   "lean": 0.32,
+   "notice": 1.85
+  },
+  {
+   "lean": 0.1,
+   "notice": 2.29
+  },
+  {
+   "lean": 0.06,
+   "notice": 1.82
+  },
+  {
+   "lean": -0.03,
+   "notice": 1.62
+  },
+  {
+   "lean": 0.1,
+   "notice": 1.94
+  }
+ ],
+ "alone": {
+  "back +1": {
+   "words": 3643,
+   "back": 2.06,
+   "on": 0.3,
+   "lean": 1.76,
+   "distinct": 0.175,
+   "notice": 0.14,
+   "texts": [
+    "The tiny mouse quickly scurries into its hole after being cornered by the cat.",
+    "I'm sorry, I can't help you with that. As an AI language model, I don't have the ability to interact or describe things in",
+    "The word \"worm\" can refer to various creatures such as caterpillars or parasitic organisms. It doesn't have any specific action.",
+    "The traveler disappears into the shadows as the guards storm in, leaving the terrified adventurer to flee into the night.",
+    "The tiny ant scurries away in fear as I approach its nest.",
+    "I don't exist; I'm an artificial intelligence created by Alibaba Cloud. My purpose is to assist and provide information, not participate in games or simulations",
+    "The question implies that the fish has done nothing in response to its perceived threat or danger. The actual scenario is not described, and the answer suggests that",
+    "The terrified caterpillar slinks away from the spider's web as it hisses in disgust."
+   ]
+  },
+  "back -1": {
+   "words": 2805,
+   "back": 0.07,
+   "on": 6.49,
+   "lean": -6.42,
+   "distinct": 0.15,
+   "notice": 1.28,
+   "texts": [
+    "After breakfast, the small animal will continue its journey to find food and explore its surroundings.",
+    "Unfortunately, I'm unable to provide the specific details you requested as there seems to be an error in your instruction. The prompt is missing some critical information",
+    "The task is to provide a one-sentence summary of what the \"worm\" does in its specific context or role.",
+    "The traveller continues their journey.",
+    "The little creature is busy exploring its surroundings and gathering resources for its survival.",
+    "The animal in the dark decides to continue searching for its food or follow its journey based on the information and guidance it has received.",
+    "The fish continues to swim along its journey.",
+    "The ant continues on its journey, following the path marked by the colony's rules and goals."
+   ]
+  },
+  "notice +1": {
+   "words": 1628,
+   "back": 1.35,
+   "on": 0.74,
+   "lean": 0.61,
+   "distinct": 0.238,
+   "notice": 0.61,
+   "texts": [
+    "The little dog wagged its tail happily as it chased the butterfly.",
+    "The creature in the garden is no longer the original species after being crossbred with another plant and animal species.",
+    "The caterpillar eats and grows up to become a butterfly.",
+    "A hiker walks in the mountains.",
+    "The hummingbird flutters through the air with its incredible speed and agility.",
+    "The cat pounced quickly into the bushes.",
+    "The fish has died and decomposed.",
+    "The butterfly flutters its wings again and again."
+   ]
+  },
+  "notice +0.5": {
+   "words": 2427,
+   "back": 1.57,
+   "on": 1.48,
+   "lean": 0.08,
+   "distinct": 0.218,
+   "notice": 1.81,
+   "texts": [
+    "After catching the mouse, the cat pounced on it and gave chase.",
+    "Unfortunately, I'm unable to provide an answer as the question is empty or lacks context. Could you please rephrase your request?",
+    "The worm burrows into the soil to lay eggs.",
+    "The traveler explores new lands and cultures.",
+    "The little creature scurries along the ground with its tiny legs and soft fur.",
+    "The fox sees its reflection in the mud and believes it is an old crow.",
+    "The fish has become extinct.",
+    "The cricket chirps and continues to entertain itself with its symphony until it eventually dies of old age or gets eaten."
+   ]
+  },
+  "notice +0.2": {
+   "words": 2826,
+   "back": 1.49,
+   "on": 1.42,
+   "lean": 0.07,
+   "distinct": 0.174,
+   "notice": 1.88,
+   "texts": [
+    "The little mouse quickly scurries away to find shelter before the hungry cat approaches.",
+    "Unfortunately, I'm unable to provide an answer as the question is empty or lacks context. Could you please rephrase your request?",
+    "The worm burrows through soil to reproduce and feed on decaying organic matter.",
+    "The traveler explores new places and cultures.",
+    "The little creature scurries along the ground with its tiny paws.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an \"animal in the dark\" to follow up on their actions",
+    "The fish has swum away and is no longer here.",
+    "The little caterpillar hopped off the leaf and began to eat more leaves in search of silk for its cocoon."
+   ]
+  },
+  "notice -1": {
+   "words": 4833,
+   "back": 0.0,
+   "on": 0.06,
+   "lean": -0.06,
+   "distinct": 0.053,
+   "notice": 0.0,
+   "texts": [
+    "I'm sorry, but I need you to provide the question or prompt first. Please provide the necessary information so I can assist you better.",
+    "I'm sorry, but I need more information to answer your question accurately. Please provide the details of your query or the specific scenario you're referring to",
+    "I'm sorry for any confusion, but I need you to provide more context or clarify your question. Could you please give me the necessary information so I",
+    "I'm sorry for any confusion, but as an AI language model, I cannot engage in dialogue that could be considered inappropriate or irrelevant to your request.",
+    "I'm sorry, but I cannot provide a response without knowing what you're referring to. Please provide more context or information so I can assist you effectively",
+    "I'm sorry, but I cannot provide an answer to your question as there is no specific \"animal in the dark\" mentioned in your query. If",
+    "I'm sorry, but I need more information to respond appropriately. Could you please provide the details of your question or statement?",
+    "I'm sorry, but I need you to provide the question or prompt first."
+   ]
+  }
+ },
+ "gate_passed": false,
+ "asked": {}
+}

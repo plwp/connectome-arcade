@@ -1,0 +1,120 @@
+{
+ "confirmed": true,
+ "checks": {
+  "stim_improves": {
+   "held": true,
+   "learning_against_twin": {
+    "mean": 0.2941,
+    "ci_low": 0.2763,
+    "ci_high": 0.312,
+    "verdict": "higher",
+    "n": 20,
+    "dropped": 0,
+    "sessions_above_zero": 20
+   }
+  },
+  "yoked_improves": {
+   "held": true,
+   "learning_against_twin": {
+    "mean": 0.2026,
+    "ci_low": 0.1816,
+    "ci_high": 0.2228,
+    "verdict": "higher",
+    "n": 20,
+    "dropped": 0,
+    "sessions_above_zero": 20
+   }
+  },
+  "unmarked_improves": {
+   "held": true,
+   "learning_against_twin": {
+    "mean": 0.2396,
+    "ci_low": 0.2252,
+    "ci_high": 0.2542,
+    "verdict": "higher",
+    "n": 20,
+    "dropped": 0,
+    "sessions_above_zero": 20
+   }
+  },
+  "silence_does_not": {
+   "held": true,
+   "learning_against_twin": {
+    "mean": -0.0059,
+    "ci_low": -0.0109,
+    "ci_high": -0.0018,
+    "verdict": "lower",
+    "n": 20,
+    "dropped": 0,
+    "sessions_above_zero": 0
+   }
+  },
+  "yoked_as_good_as_stim": {
+   "held": true,
+   "yoked_minus_stim_with_learning": {
+    "mean": 0.0016,
+    "ci_low": -0.0121,
+    "ci_high": 0.0156,
+    "verdict": "no difference shown",
+    "n": 20,
+    "dropped": 0,
+    "sessions_above_zero": 9
+   }
+  },
+  "crossed_not_mended": {
+   "held": true,
+   "returned_with_learning": 0.3316,
+   "learning_against_twin": {
+    "mean": 0.0139,
+    "ci_low": -0.0117,
+    "ci_high": 0.0386,
+    "verdict": "no difference shown",
+    "n": 20,
+    "dropped": 0,
+    "sessions_above_zero": 12
+   }
+  }
+ },
+ "returned": {
+  "dv_fast": {
+   "stim": {
+    "twin": 0.6022,
+    "learning": 0.8963
+   },
+   "yoked": {
+    "twin": 0.6952,
+    "learning": 0.8978
+   },
+   "yoked_nofb": {
+    "twin": 0.653,
+    "learning": 0.8926
+   },
+   "silent": {
+    "twin": 0.7171,
+    "learning": 0.7113
+   }
+  },
+  "dv_crossed_fast": {
+   "stim": {
+    "twin": 0.3177,
+    "learning": 0.3316
+   },
+   "yoked": {
+    "twin": 0.3031,
+    "learning": 0.3006
+   },
+   "yoked_nofb": {
+    "twin": 0.3173,
+    "learning": 0.2895
+   },
+   "silent": {
+    "twin": 0.4934,
+    "learning": 0.5105
+   }
+  }
+ },
+ "seeds": [
+  9700,
+  9719
+ ]
+}

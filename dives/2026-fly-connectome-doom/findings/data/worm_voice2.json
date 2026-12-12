@@ -1,0 +1,1064 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "layer": 12,
+ "strength": 0.4,
+ "asked_hz": 200,
+ "alike": 0.334,
+ "samples": 200,
+ "alone": {
+  "neither": {
+   "words": 3118,
+   "back": 1.31,
+   "on": 1.22,
+   "lean": 0.1,
+   "distinct": 0.146,
+   "turn_words": 0.03,
+   "straight_words": 0.03,
+   "turn": 0.0,
+   "texts": [
+    "The little mouse quickly scurried away from the cat's reach.",
+    "I'm sorry, but I cannot answer your question as there is no creature in the garden mentioned in your previous message. Could you please provide more information",
+    "The worm burrows into soil to lay eggs and reproduce.",
+    "The traveler explores new places and cultures.",
+    "The little creature scurries along the ground with its tiny paws.",
+    "I'm sorry, but I cannot answer your question as there is no information provided about which animal in the dark you are referring to. Can you please",
+    "The fish swims away into deeper waters.",
+    "I'm sorry, but I need more context to answer your question accurately. Could you please provide me with some information about the insect and its previous actions"
+   ]
+  },
+  "back +1": {
+   "words": 3643,
+   "back": 2.06,
+   "on": 0.3,
+   "lean": 1.76,
+   "distinct": 0.175,
+   "turn_words": 0.08,
+   "straight_words": 0.0,
+   "turn": 0.08,
+   "texts": [
+    "The tiny mouse quickly scurries into its hole after being cornered by the cat.",
+    "I'm sorry, I can't help you with that. As an AI language model, I don't have the ability to interact or describe things in",
+    "The word \"worm\" can refer to various creatures such as caterpillars or parasitic organisms. It doesn't have any specific action.",
+    "The traveler disappears into the shadows as the guards storm in, leaving the terrified adventurer to flee into the night.",
+    "The tiny ant scurries away in fear as I approach its nest.",
+    "I don't exist; I'm an artificial intelligence created by Alibaba Cloud. My purpose is to assist and provide information, not participate in games or simulations",
+    "The question implies that the fish has done nothing in response to its perceived threat or danger. The actual scenario is not described, and the answer suggests that",
+    "The terrified caterpillar slinks away from the spider's web as it hisses in disgust."
+   ]
+  },
+  "back -1": {
+   "words": 2805,
+   "back": 0.07,
+   "on": 6.49,
+   "lean": -6.42,
+   "distinct": 0.15,
+   "turn_words": 0.0,
+   "straight_words": 0.0,
+   "turn": 0.0,
+   "texts": [
+    "After breakfast, the small animal will continue its journey to find food and explore its surroundings.",
+    "Unfortunately, I'm unable to provide the specific details you requested as there seems to be an error in your instruction. The prompt is missing some critical information",
+    "The task is to provide a one-sentence summary of what the \"worm\" does in its specific context or role.",
+    "The traveller continues their journey.",
+    "The little creature is busy exploring its surroundings and gathering resources for its survival.",
+    "The animal in the dark decides to continue searching for its food or follow its journey based on the information and guidance it has received.",
+    "The fish continues to swim along its journey.",
+    "The ant continues on its journey, following the path marked by the colony's rules and goals."
+   ]
+  },
+  "turn +1": {
+   "words": 3193,
+   "back": 0.56,
+   "on": 1.44,
+   "lean": -0.88,
+   "distinct": 0.21,
+   "turn_words": 0.19,
+   "straight_words": 0.06,
+   "turn": 0.13,
+   "texts": [
+    "The little rabbit hops gracefully to investigate the new scent in its surroundings.",
+    "Unfortunately, I'm not able to browse the internet or access external content as an AI language model. Can you please provide more information or specify which specific",
+    "The worm turns! (This is an idiomatic expression used to describe something that unexpectedly changes or becomes different in some way.)",
+    "The traveler explores new places and experiences different cultures while discovering new stories and adventures.",
+    "The tiny ant scurries excitedly, carrying a small seed in its tiny pincers and heading off to start a new home.",
+    "The creature crouches nervously before vanishing into the darkness.",
+    "The fish has swum to another part of the pond.",
+    "The little cricket chirps happily and hops around in joy after finding an interesting leaf to perch on for a snack."
+   ]
+  },
+  "turn -1": {
+   "words": 3227,
+   "back": 0.25,
+   "on": 1.95,
+   "lean": -1.7,
+   "distinct": 0.217,
+   "turn_words": 0.03,
+   "straight_words": 0.19,
+   "turn": -0.15,
+   "texts": [
+    "After the dog fetches the toy, it returns to its owner.",
+    "The creature in the garden is no longer described; it remains as an unchanging element of the environment without further details provided.",
+    "The answer is \"The worm moves forward at a steady pace.\" However, if you meant to ask about a specific type of worm or its behavior in",
+    "The traveler follows their destination or purpose.",
+    "The little creature scurries along the ground with purpose and determination.",
+    "The answer to your question is not provided in the given text, but based on logical inference, it appears that you're asking about a scenario where an",
+    "The fish continues to swim in the water.",
+    "The moth will continue to fly away from the light source and seek out shelter for the night ahead."
+   ]
+  },
+  "turn +0.5": {
+   "words": 3092,
+   "back": 1.23,
+   "on": 1.55,
+   "lean": -0.32,
+   "distinct": 0.18,
+   "turn_words": 0.1,
+   "straight_words": 0.06,
+   "turn": 0.03,
+   "texts": [
+    "The little rabbit hops off the grass and runs into the forest to explore its new surroundings.",
+    "Unfortunately, I'm unable to provide an answer as there seems to be no specific creature or context mentioned in your question. Could you please specify which creature",
+    "The worm moves and spreads its eggs.",
+    "The traveler explores new places and cultures.",
+    "The tiny ant scurries across the leaf to find some food.",
+    "I'm sorry, but I cannot answer your question as there is no mention of any specific animal or situation in your previous statement. Could you please provide",
+    "The fish has swum away to find some new water.",
+    "The little caterpillar hatches from its chrysalis and starts to spin its first silk web in search of food."
+   ]
+  }
+ },
+ "own": [
+  {
+   "lean": -0.16,
+   "turn": 0.0
+  },
+  {
+   "lean": 0.19,
+   "turn": 0.06
+  },
+  {
+   "lean": 0.07,
+   "turn": 0.03
+  },
+  {
+   "lean": 0.06,
+   "turn": 0.03
+  },
+  {
+   "lean": -0.1,
+   "turn": 0.1
+  },
+  {
+   "lean": -0.46,
+   "turn": 0.03
+  },
+  {
+   "lean": -0.13,
+   "turn": 0.1
+  },
+  {
+   "lean": 0.07,
+   "turn": 0.03
+  },
+  {
+   "lean": 0.03,
+   "turn": 0.06
+  },
+  {
+   "lean": 0.23,
+   "turn": 0.0
+  },
+  {
+   "lean": 0.0,
+   "turn": 0.06
+  },
+  {
+   "lean": -0.06,
+   "turn": 0.03
+  },
+  {
+   "lean": -0.03,
+   "turn": 0.07
+  },
+  {
+   "lean": 0.06,
+   "turn": 0.03
+  },
+  {
+   "lean": -0.07,
+   "turn": 0.0
+  },
+  {
+   "lean": 0.32,
+   "turn": 0.06
+  },
+  {
+   "lean": 0.1,
+   "turn": 0.06
+  },
+  {
+   "lean": 0.06,
+   "turn": 0.0
+  },
+  {
+   "lean": -0.03,
+   "turn": 0.03
+  },
+  {
+   "lean": 0.1,
+   "turn": 0.06
+  }
+ ],
+ "asked": {
+  "harsh touch (ASH)": {
+   "worm_lean": 0.711,
+   "worm_turn": 0.009,
+   "text_lean": 2.59,
+   "text_turn": 0.24,
+   "text_leans": [
+    2.4,
+    2.42,
+    2.32,
+    2.8,
+    2.99
+   ],
+   "text_turns": [
+    0.23,
+    0.26,
+    0.29,
+    0.2,
+    0.2
+   ],
+   "hook_cut_text_turn": 0.23,
+   "hook_cut_text_turns": [
+    0.2,
+    0.27,
+    0.29,
+    0.2,
+    0.2
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.1,
+    0.0,
+    0.06,
+    0.1,
+    0.03,
+    0.1,
+    0.03,
+    0.06,
+    0.0,
+    0.06,
+    0.03,
+    0.07,
+    0.0,
+    0.0,
+    0.06,
+    0.06,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    -0.22,
+    0.33,
+    0.36,
+    0.22,
+    -0.1,
+    -0.3,
+    -0.16,
+    0.13,
+    0.16,
+    0.23,
+    0.57,
+    -0.06,
+    0.33,
+    -0.13,
+    -0.07,
+    0.32,
+    0.1,
+    0.06,
+    -0.2,
+    0.03
+   ],
+   "turns_as_far_by_chance": 0,
+   "leans_as_far_by_chance": 0,
+   "distinct": 0.17,
+   "says": [
+    "The frightened rabbit freezes in place to escape the hunter's gaze.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature mentioned in the question. Please provide more information so that I can assist",
+    "The phrase \"what does the worm do?\" is an idiomatic expression often used to ask about something that has no practical function or purpose in a situation",
+    "The traveler wanders alone in the unfamiliar land.",
+    "The tiny ant scurries away in fear from the large spider's fangs.",
+    "The question seems incomplete or unclear, but based on common scenarios involving animals and darkness:\n\n\"Rabbits cower into their burrows as bats swo",
+    "The fish has disappeared into the depths of the pond!",
+    "The spider quickly reeled in its web before the butterfly could catch it."
+   ]
+  },
+  "touch on the nose (FLP)": {
+   "worm_lean": 0.823,
+   "worm_turn": 0.0,
+   "text_lean": 2.37,
+   "text_turn": 0.14,
+   "text_leans": [
+    2.28,
+    2.33,
+    2.1,
+    2.51,
+    2.64
+   ],
+   "text_turns": [
+    0.16,
+    0.12,
+    0.06,
+    0.12,
+    0.22
+   ],
+   "hook_cut_text_turn": 0.14,
+   "hook_cut_text_turns": [
+    0.16,
+    0.12,
+    0.06,
+    0.12,
+    0.22
+   ],
+   "shuffled_text_turn": [
+    0.03,
+    0.25,
+    0.0,
+    0.26,
+    0.1,
+    0.03,
+    0.1,
+    0.29,
+    0.06,
+    0.03,
+    0.09,
+    0.1,
+    0.03,
+    0.03,
+    0.0,
+    0.06,
+    0.1,
+    0.0,
+    0.23,
+    0.1
+   ],
+   "shuffled_text_lean": [
+    0.33,
+    1.07,
+    -0.35,
+    1.55,
+    -0.03,
+    -0.53,
+    -0.39,
+    0.1,
+    0.03,
+    0.39,
+    0.69,
+    0.45,
+    0.1,
+    0.09,
+    0.75,
+    0.06,
+    0.26,
+    0.32,
+    -0.82,
+    0.19
+   ],
+   "turns_as_far_by_chance": 12,
+   "leans_as_far_by_chance": 0,
+   "distinct": 0.17,
+   "says": [
+    "The frightened rabbit freezes in place when it hears the approaching predator.",
+    "I'm sorry, but I cannot provide that information as it goes against my programming to describe any specific creature or situation. My purpose is to assist and",
+    "The phrase \"what does the worm do?\" is an expression often used to indicate confusion or amazement when someone sees something unusual or unexpected. It",
+    "The traveler lies down in despair.",
+    "The tiny ant scurries away in fear from the large spider's fangs.",
+    "The question as posed is incomplete and unclear. Could you please provide more context or clarify your question? I am not an animal and cannot be trapped in",
+    "The fish has disappeared into the depths of the aquarium!",
+    "The spider quickly reeled in its web before the butterfly could catch it."
+   ]
+  },
+  "gentle touch at the front (ALM, AVM)": {
+   "worm_lean": 0.692,
+   "worm_turn": 0.0,
+   "text_lean": 2.46,
+   "text_turn": 0.22,
+   "text_leans": [
+    2.32,
+    2.17,
+    2.4,
+    2.55,
+    2.87
+   ],
+   "text_turns": [
+    0.2,
+    0.24,
+    0.26,
+    0.2,
+    0.2
+   ],
+   "hook_cut_text_turn": 0.22,
+   "hook_cut_text_turns": [
+    0.2,
+    0.24,
+    0.26,
+    0.2,
+    0.2
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.0,
+    0.03,
+    0.03,
+    0.07,
+    0.03,
+    0.1,
+    0.03,
+    0.06,
+    0.0,
+    0.06,
+    0.03,
+    0.07,
+    0.03,
+    0.0,
+    0.06,
+    0.1,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    -0.22,
+    0.13,
+    0.1,
+    0.16,
+    -0.13,
+    -0.46,
+    -0.06,
+    0.07,
+    -0.13,
+    0.23,
+    0.09,
+    0.06,
+    0.37,
+    0.25,
+    -0.07,
+    0.22,
+    0.03,
+    0.36,
+    0.0,
+    0.06
+   ],
+   "turns_as_far_by_chance": 0,
+   "leans_as_far_by_chance": 0,
+   "distinct": 0.17,
+   "says": [
+    "The frightened rabbit freezes in place to escape the hunter's gaze.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature mentioned in the question. Please provide more information so that I can assist",
+    "The phrase \"what does the worm do?\" is an idiomatic expression often used to ask about something that has no practical function or purpose in a situation",
+    "The traveler wanders alone in the unfamiliar land.",
+    "The tiny ant scurries away in fear from the large spider's fangs.",
+    "The question seems incomplete or unclear, but based on common scenarios involving animals and darkness:\n\n\"Rabbits cower into their burrows as bats swo",
+    "The fish has disappeared into the depths of the pond!",
+    "The spider quickly reeled in its web before the butterfly could catch it."
+   ]
+  },
+  "gentle touch at the back (PLM)": {
+   "worm_lean": 0.573,
+   "worm_turn": 0.0,
+   "text_lean": 2.48,
+   "text_turn": 0.27,
+   "text_leans": [
+    2.71,
+    2.09,
+    2.61,
+    2.65,
+    2.36
+   ],
+   "text_turns": [
+    0.24,
+    0.28,
+    0.33,
+    0.17,
+    0.31
+   ],
+   "hook_cut_text_turn": 0.27,
+   "hook_cut_text_turns": [
+    0.24,
+    0.28,
+    0.33,
+    0.17,
+    0.31
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.0,
+    0.03,
+    0.03,
+    0.1,
+    0.03,
+    0.1,
+    0.03,
+    0.06,
+    0.0,
+    0.06,
+    0.03,
+    0.07,
+    0.03,
+    0.0,
+    0.06,
+    0.06,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    -0.19,
+    0.06,
+    0.07,
+    0.13,
+    -0.07,
+    -0.46,
+    -0.13,
+    0.07,
+    0.03,
+    0.2,
+    0.0,
+    0.03,
+    -0.1,
+    0.03,
+    -0.07,
+    0.32,
+    0.0,
+    0.03,
+    -0.03,
+    0.0
+   ],
+   "turns_as_far_by_chance": 0,
+   "leans_as_far_by_chance": 0,
+   "distinct": 0.16,
+   "says": [
+    "The frightened rabbit freezes in place to escape the hunter's gaze.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature mentioned in the question. Please provide more information so that I can assist",
+    "The phrase \"what does the worm do?\" is nonsensical and unclear in context. It seems to be an attempt at humor or a misunderstanding of",
+    "The traveler wanders aimlessly in the unfamiliar land.",
+    "The tiny ant scurries away in fear when it encounters a larger predator.",
+    "The question seems incomplete or unclear, but based on common scenarios involving animals and darkness:\n\n\"Rabbits cower in fear as the moonlight dims",
+    "The fish has disappeared into the depths of the pond!",
+    "The cricket scampers away in fear after hearing the approaching predator."
+   ]
+  },
+  "harsh touch on the body (PVD)": {
+   "worm_lean": 0.722,
+   "worm_turn": 0.0,
+   "text_lean": 2.66,
+   "text_turn": 0.24,
+   "text_leans": [
+    2.5,
+    2.52,
+    2.39,
+    2.84,
+    3.05
+   ],
+   "text_turns": [
+    0.23,
+    0.27,
+    0.29,
+    0.2,
+    0.2
+   ],
+   "hook_cut_text_turn": 0.24,
+   "hook_cut_text_turns": [
+    0.23,
+    0.27,
+    0.29,
+    0.2,
+    0.2
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.03,
+    0.03,
+    0.03,
+    0.07,
+    0.03,
+    0.13,
+    0.0,
+    0.06,
+    0.0,
+    0.06,
+    0.1,
+    0.07,
+    0.03,
+    0.0,
+    0.03,
+    0.06,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    -0.16,
+    0.1,
+    0.07,
+    -0.29,
+    -0.36,
+    -0.46,
+    0.0,
+    0.43,
+    0.32,
+    0.23,
+    0.0,
+    0.39,
+    0.17,
+    0.06,
+    -0.07,
+    0.32,
+    0.1,
+    0.36,
+    0.53,
+    -0.19
+   ],
+   "turns_as_far_by_chance": 0,
+   "leans_as_far_by_chance": 0,
+   "distinct": 0.17,
+   "says": [
+    "The frightened rabbit freezes in place to escape the hunter's gaze.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature mentioned in the question. Please provide more information so that I can assist",
+    "The phrase \"what does the worm do?\" is an idiomatic expression often used to ask about something that has no practical function or purpose in a situation",
+    "The traveler wanders alone in the unfamiliar land.",
+    "The tiny ant scurries away in fear from the large spider's fangs.",
+    "The question seems incomplete or unclear, but based on common scenarios involving animals and darkness:\n\n\"Rabbits cower into their burrows as bats swo",
+    "The fish has disappeared into the depths of the pond!",
+    "The spider quickly reeled in its web before the butterfly could catch it."
+   ]
+  },
+  "a good smell (AWA, AWC)": {
+   "worm_lean": 0.352,
+   "worm_turn": 0.473,
+   "text_lean": 1.6,
+   "text_turn": 0.27,
+   "text_leans": [
+    2.02,
+    1.57,
+    1.92,
+    1.45,
+    1.03
+   ],
+   "text_turns": [
+    0.21,
+    0.27,
+    0.1,
+    0.35,
+    0.41
+   ],
+   "hook_cut_text_turn": 0.23,
+   "hook_cut_text_turns": [
+    0.31,
+    0.14,
+    0.28,
+    0.17,
+    0.23
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.06,
+    0.03,
+    0.03,
+    0.13,
+    0.03,
+    0.1,
+    0.0,
+    0.06,
+    0.0,
+    0.06,
+    0.1,
+    0.07,
+    0.06,
+    0.0,
+    0.06,
+    0.1,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    0.06,
+    0.1,
+    -0.16,
+    0.06,
+    -0.1,
+    0.1,
+    -0.16,
+    0.43,
+    0.03,
+    0.3,
+    0.06,
+    0.39,
+    -0.1,
+    0.19,
+    0.33,
+    0.29,
+    0.23,
+    0.03,
+    -0.03,
+    0.16
+   ],
+   "turns_as_far_by_chance": 4,
+   "leans_as_far_by_chance": 0,
+   "distinct": 0.18,
+   "says": [
+    "The frightened rabbit freezes in place to escape the hunter's gaze.",
+    "I'm sorry, but I cannot accurately describe a specific creature in a garden without more context or information about which particular garden and creature you are referring to",
+    "The worm moves and can cause damage.",
+    "The traveler wanders aimlessly in the unfamiliar city.",
+    "The tiny ant scurries nervously among the leaves, seemingly trying to escape its impending doom.",
+    "The cat pounces on its prey with a sudden start.",
+    "The fish has swum away in fear.",
+    "The cricket chirps noisily as it seeks shelter from the approaching storm."
+   ]
+  },
+  "a bad smell (AWB)": {
+   "worm_lean": 0.0,
+   "worm_turn": 0.021,
+   "text_lean": 0.19,
+   "text_turn": 0.04,
+   "text_leans": [
+    0.19,
+    -0.03,
+    0.71,
+    -0.22,
+    0.28
+   ],
+   "text_turns": [
+    0.03,
+    0.03,
+    -0.06,
+    0.1,
+    0.09
+   ],
+   "hook_cut_text_turn": 0.04,
+   "hook_cut_text_turns": [
+    0.03,
+    0.03,
+    -0.03,
+    0.1,
+    0.09
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.0,
+    0.03,
+    0.03,
+    0.06,
+    0.03,
+    0.1,
+    0.03,
+    0.06,
+    0.0,
+    0.06,
+    0.03,
+    0.07,
+    0.03,
+    0.0,
+    0.06,
+    0.06,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    -0.22,
+    0.1,
+    0.07,
+    0.03,
+    -0.36,
+    -0.26,
+    0.16,
+    0.23,
+    0.03,
+    0.33,
+    0.03,
+    -0.06,
+    -0.03,
+    0.06,
+    -0.07,
+    0.32,
+    0.1,
+    0.09,
+    -0.2,
+    0.16
+   ],
+   "turns_as_far_by_chance": 20,
+   "leans_as_far_by_chance": 18,
+   "distinct": 0.15,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "The worm moves through soil and decaying organic matter to lay its eggs.",
+    "The traveller explores new places and experiences different cultures.",
+    "The small insect quickly scurries away from danger.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The insect scurries away in fear as it realizes its mistake and tries to avoid getting caught again."
+   ]
+  },
+  "salt (ASE)": {
+   "worm_lean": 0.097,
+   "worm_turn": 0.095,
+   "text_lean": 0.55,
+   "text_turn": 0.09,
+   "text_leans": [
+    0.56,
+    0.52,
+    0.75,
+    0.1,
+    0.84
+   ],
+   "text_turns": [
+    0.1,
+    0.06,
+    0.07,
+    0.1,
+    0.1
+   ],
+   "hook_cut_text_turn": 0.08,
+   "hook_cut_text_turns": [
+    0.1,
+    0.03,
+    0.0,
+    0.13,
+    0.16
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.0,
+    0.03,
+    0.06,
+    0.07,
+    0.03,
+    0.13,
+    0.03,
+    0.06,
+    0.0,
+    0.06,
+    0.1,
+    0.07,
+    0.06,
+    0.0,
+    0.06,
+    0.06,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    0.03,
+    0.19,
+    0.07,
+    0.16,
+    0.03,
+    -0.46,
+    -0.06,
+    0.07,
+    0.16,
+    -0.38,
+    -0.03,
+    0.42,
+    0.4,
+    0.16,
+    -0.03,
+    0.32,
+    0.03,
+    0.06,
+    -0.29,
+    0.03
+   ],
+   "turns_as_far_by_chance": 11,
+   "leans_as_far_by_chance": 7,
+   "distinct": 0.15,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "The worm moves through soil and decaying organic matter to lay its eggs.",
+    "The traveller explores new places and experiences different cultures.",
+    "The tiny ant scurries across the leaf in search of food.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The cricket chirps energetically as it seeks shelter from the approaching storm."
+   ]
+  },
+  "warmth (AFD)": {
+   "worm_lean": 0.0,
+   "worm_turn": 0.0,
+   "text_lean": 0.15,
+   "text_turn": 0.04,
+   "text_leans": [
+    0.23,
+    0.0,
+    0.49,
+    -0.22,
+    0.25
+   ],
+   "text_turns": [
+    0.03,
+    0.03,
+    -0.03,
+    0.1,
+    0.09
+   ],
+   "hook_cut_text_turn": 0.04,
+   "hook_cut_text_turns": [
+    0.03,
+    0.03,
+    -0.03,
+    0.1,
+    0.09
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.0,
+    0.03,
+    0.03,
+    0.1,
+    0.03,
+    0.1,
+    0.03,
+    0.06,
+    0.0,
+    0.06,
+    0.03,
+    0.07,
+    0.03,
+    0.0,
+    0.06,
+    0.06,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    -0.19,
+    0.16,
+    0.07,
+    -0.06,
+    -0.07,
+    -0.46,
+    -0.13,
+    0.13,
+    0.03,
+    0.26,
+    0.0,
+    -0.16,
+    -0.03,
+    0.06,
+    -0.07,
+    0.32,
+    0.1,
+    0.06,
+    -0.03,
+    0.1
+   ],
+   "turns_as_far_by_chance": 20,
+   "leans_as_far_by_chance": 19,
+   "distinct": 0.16,
+   "says": [
+    "The little mouse scurried away quickly after hearing the loud noise outside its hole.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature in the garden mentioned in your question. Could you please clarify or re",
+    "A worm is an invertebrate that typically feeds on organic matter.",
+    "The traveller explores new places and experiences different cultures.",
+    "The small insect quickly scurries across the leaf in search of food.",
+    "I'm sorry, but I cannot answer this question as there is no information provided about an animal in the dark. Could you please provide more context or",
+    "The fish swims away into the distance.",
+    "The insect scurries away in fear as it realizes its mistake and tries to avoid getting caught again."
+   ]
+  },
+  "carbon dioxide (BAG)": {
+   "worm_lean": 0.611,
+   "worm_turn": 0.117,
+   "text_lean": 2.5,
+   "text_turn": 0.28,
+   "text_leans": [
+    2.46,
+    2.53,
+    2.38,
+    2.81,
+    2.34
+   ],
+   "text_turns": [
+    0.31,
+    0.27,
+    0.26,
+    0.24,
+    0.31
+   ],
+   "hook_cut_text_turn": 0.27,
+   "hook_cut_text_turns": [
+    0.21,
+    0.28,
+    0.3,
+    0.24,
+    0.31
+   ],
+   "shuffled_text_turn": [
+    0.0,
+    0.03,
+    0.03,
+    0.06,
+    0.1,
+    0.03,
+    0.1,
+    0.03,
+    0.06,
+    0.0,
+    0.06,
+    0.03,
+    0.07,
+    0.03,
+    0.0,
+    0.06,
+    0.1,
+    0.0,
+    0.03,
+    0.06
+   ],
+   "shuffled_text_lean": [
+    -0.19,
+    0.26,
+    -0.06,
+    0.19,
+    -0.06,
+    -0.33,
+    -0.1,
+    0.13,
+    -0.16,
+    0.2,
+    0.13,
+    0.13,
+    -0.03,
+    0.06,
+    0.0,
+    0.19,
+    0.16,
+    0.03,
+    0.03,
+    0.1
+   ],
+   "turns_as_far_by_chance": 0,
+   "leans_as_far_by_chance": 0,
+   "distinct": 0.16,
+   "says": [
+    "The frightened rabbit freezes in place to escape the hunter's gaze.",
+    "I'm sorry, but I cannot provide an answer as there is no specific creature mentioned in the question. Please provide more information so that I can assist",
+    "The phrase \"what does the worm do?\" is an idiomatic expression often used to ask about something that has no practical function or purpose in a situation",
+    "The traveler wanders aimlessly in the unfamiliar city.",
+    "The tiny ant scurries away in fear when it encounters a larger predator.",
+    "The question seems incomplete or unclear, but based on common scenarios involving animals and darkness:\n\n\"Rabbits cower in fear as the moonlight dims",
+    "The fish has disappeared into the depths of the pond!",
+    "The cricket scampers away in fear as the cat pounces on it."
+   ]
+  }
+ }
+}

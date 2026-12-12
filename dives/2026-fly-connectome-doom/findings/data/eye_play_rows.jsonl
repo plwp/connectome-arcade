@@ -1,0 +1,820 @@
+{"arm": "random", "seed": 241, "survived": 245, "left": 76, "stay": 91, "right": 78}
+{"arm": "random", "seed": 242, "survived": 139, "left": 48, "stay": 43, "right": 48}
+{"arm": "random", "seed": 243, "survived": 191, "left": 55, "stay": 58, "right": 78}
+{"arm": "random", "seed": 244, "survived": 166, "left": 59, "stay": 57, "right": 50}
+{"arm": "random", "seed": 245, "survived": 110, "left": 40, "stay": 40, "right": 30}
+{"arm": "random", "seed": 246, "survived": 123, "left": 47, "stay": 37, "right": 39}
+{"arm": "random", "seed": 247, "survived": 159, "left": 49, "stay": 56, "right": 54}
+{"arm": "random", "seed": 248, "survived": 237, "left": 90, "stay": 76, "right": 71}
+{"arm": "random", "seed": 249, "survived": 122, "left": 41, "stay": 41, "right": 40}
+{"arm": "random", "seed": 250, "survived": 292, "left": 98, "stay": 84, "right": 110}
+{"arm": "still", "seed": 201, "survived": 291, "left": 0, "stay": 291, "right": 0}
+{"arm": "still", "seed": 202, "survived": 152, "left": 0, "stay": 152, "right": 0}
+{"arm": "still", "seed": 203, "survived": 156, "left": 0, "stay": 156, "right": 0}
+{"arm": "still", "seed": 204, "survived": 125, "left": 0, "stay": 125, "right": 0}
+{"arm": "still", "seed": 205, "survived": 177, "left": 0, "stay": 177, "right": 0}
+{"arm": "still", "seed": 206, "survived": 121, "left": 0, "stay": 121, "right": 0}
+{"arm": "still", "seed": 207, "survived": 243, "left": 0, "stay": 243, "right": 0}
+{"arm": "still", "seed": 208, "survived": 231, "left": 0, "stay": 231, "right": 0}
+{"arm": "still", "seed": 209, "survived": 109, "left": 0, "stay": 109, "right": 0}
+{"arm": "still", "seed": 210, "survived": 252, "left": 0, "stay": 252, "right": 0}
+{"arm": "random", "seed": 211, "survived": 174, "left": 53, "stay": 63, "right": 58}
+{"arm": "random", "seed": 212, "survived": 130, "left": 46, "stay": 42, "right": 42}
+{"arm": "random", "seed": 213, "survived": 223, "left": 74, "stay": 66, "right": 83}
+{"arm": "random", "seed": 214, "survived": 163, "left": 58, "stay": 50, "right": 55}
+{"arm": "random", "seed": 215, "survived": 143, "left": 48, "stay": 50, "right": 45}
+{"arm": "random", "seed": 216, "survived": 126, "left": 47, "stay": 40, "right": 39}
+{"arm": "random", "seed": 217, "survived": 569, "left": 184, "stay": 187, "right": 198}
+{"arm": "random", "seed": 218, "survived": 123, "left": 37, "stay": 48, "right": 38}
+{"arm": "random", "seed": 219, "survived": 214, "left": 76, "stay": 69, "right": 69}
+{"arm": "random", "seed": 220, "survived": 160, "left": 53, "stay": 47, "right": 60}
+{"arm": "random", "seed": 231, "survived": 239, "left": 71, "stay": 85, "right": 83}
+{"arm": "random", "seed": 232, "survived": 114, "left": 36, "stay": 46, "right": 32}
+{"arm": "random", "seed": 233, "survived": 105, "left": 38, "stay": 29, "right": 38}
+{"arm": "random", "seed": 234, "survived": 127, "left": 42, "stay": 39, "right": 46}
+{"arm": "random", "seed": 235, "survived": 132, "left": 48, "stay": 42, "right": 42}
+{"arm": "random", "seed": 236, "survived": 403, "left": 137, "stay": 129, "right": 137}
+{"arm": "random", "seed": 237, "survived": 122, "left": 40, "stay": 39, "right": 43}
+{"arm": "random", "seed": 238, "survived": 416, "left": 134, "stay": 133, "right": 149}
+{"arm": "random", "seed": 239, "survived": 176, "left": 61, "stay": 66, "right": 49}
+{"arm": "random", "seed": 240, "survived": 91, "left": 31, "stay": 28, "right": 32}
+{"arm": "random", "seed": 221, "survived": 176, "left": 64, "stay": 57, "right": 55}
+{"arm": "random", "seed": 222, "survived": 218, "left": 69, "stay": 75, "right": 74}
+{"arm": "random", "seed": 223, "survived": 289, "left": 109, "stay": 94, "right": 86}
+{"arm": "random", "seed": 224, "survived": 237, "left": 76, "stay": 89, "right": 72}
+{"arm": "random", "seed": 225, "survived": 113, "left": 40, "stay": 40, "right": 33}
+{"arm": "random", "seed": 226, "survived": 192, "left": 60, "stay": 64, "right": 68}
+{"arm": "random", "seed": 227, "survived": 162, "left": 57, "stay": 52, "right": 53}
+{"arm": "random", "seed": 228, "survived": 169, "left": 52, "stay": 61, "right": 56}
+{"arm": "random", "seed": 229, "survived": 210, "left": 65, "stay": 66, "right": 79}
+{"arm": "random", "seed": 230, "survived": 225, "left": 88, "stay": 60, "right": 77}
+{"arm": "random", "seed": 201, "survived": 374, "left": 117, "stay": 127, "right": 130}
+{"arm": "random", "seed": 202, "survived": 364, "left": 131, "stay": 122, "right": 111}
+{"arm": "random", "seed": 203, "survived": 156, "left": 52, "stay": 47, "right": 57}
+{"arm": "random", "seed": 204, "survived": 125, "left": 34, "stay": 49, "right": 42}
+{"arm": "random", "seed": 205, "survived": 177, "left": 56, "stay": 65, "right": 56}
+{"arm": "random", "seed": 206, "survived": 227, "left": 69, "stay": 74, "right": 84}
+{"arm": "random", "seed": 207, "survived": 296, "left": 93, "stay": 103, "right": 100}
+{"arm": "random", "seed": 208, "survived": 369, "left": 120, "stay": 105, "right": 144}
+{"arm": "random", "seed": 209, "survived": 201, "left": 55, "stay": 65, "right": 81}
+{"arm": "random", "seed": 210, "survived": 217, "left": 74, "stay": 66, "right": 77}
+{"arm": "still", "seed": 241, "survived": 150, "left": 0, "stay": 150, "right": 0}
+{"arm": "still", "seed": 242, "survived": 137, "left": 0, "stay": 137, "right": 0}
+{"arm": "still", "seed": 243, "survived": 113, "left": 0, "stay": 113, "right": 0}
+{"arm": "still", "seed": 244, "survived": 167, "left": 0, "stay": 167, "right": 0}
+{"arm": "still", "seed": 245, "survived": 112, "left": 0, "stay": 112, "right": 0}
+{"arm": "still", "seed": 246, "survived": 122, "left": 0, "stay": 122, "right": 0}
+{"arm": "still", "seed": 247, "survived": 161, "left": 0, "stay": 161, "right": 0}
+{"arm": "still", "seed": 248, "survived": 113, "left": 0, "stay": 113, "right": 0}
+{"arm": "still", "seed": 249, "survived": 120, "left": 0, "stay": 120, "right": 0}
+{"arm": "still", "seed": 250, "survived": 127, "left": 0, "stay": 127, "right": 0}
+{"arm": "still", "seed": 231, "survived": 185, "left": 0, "stay": 185, "right": 0}
+{"arm": "still", "seed": 232, "survived": 113, "left": 0, "stay": 113, "right": 0}
+{"arm": "still", "seed": 233, "survived": 105, "left": 0, "stay": 105, "right": 0}
+{"arm": "still", "seed": 234, "survived": 129, "left": 0, "stay": 129, "right": 0}
+{"arm": "still", "seed": 235, "survived": 129, "left": 0, "stay": 129, "right": 0}
+{"arm": "still", "seed": 236, "survived": 249, "left": 0, "stay": 249, "right": 0}
+{"arm": "still", "seed": 237, "survived": 122, "left": 0, "stay": 122, "right": 0}
+{"arm": "still", "seed": 238, "survived": 232, "left": 0, "stay": 232, "right": 0}
+{"arm": "still", "seed": 239, "survived": 92, "left": 0, "stay": 92, "right": 0}
+{"arm": "still", "seed": 240, "survived": 92, "left": 0, "stay": 92, "right": 0}
+{"arm": "still", "seed": 211, "survived": 175, "left": 0, "stay": 175, "right": 0}
+{"arm": "still", "seed": 212, "survived": 131, "left": 0, "stay": 131, "right": 0}
+{"arm": "still", "seed": 213, "survived": 204, "left": 0, "stay": 204, "right": 0}
+{"arm": "still", "seed": 214, "survived": 161, "left": 0, "stay": 161, "right": 0}
+{"arm": "still", "seed": 215, "survived": 138, "left": 0, "stay": 138, "right": 0}
+{"arm": "still", "seed": 216, "survived": 125, "left": 0, "stay": 125, "right": 0}
+{"arm": "still", "seed": 217, "survived": 104, "left": 0, "stay": 104, "right": 0}
+{"arm": "still", "seed": 218, "survived": 126, "left": 0, "stay": 126, "right": 0}
+{"arm": "still", "seed": 219, "survived": 216, "left": 0, "stay": 216, "right": 0}
+{"arm": "still", "seed": 220, "survived": 161, "left": 0, "stay": 161, "right": 0}
+{"arm": "still", "seed": 221, "survived": 105, "left": 0, "stay": 105, "right": 0}
+{"arm": "still", "seed": 222, "survived": 285, "left": 0, "stay": 285, "right": 0}
+{"arm": "still", "seed": 223, "survived": 179, "left": 0, "stay": 179, "right": 0}
+{"arm": "still", "seed": 224, "survived": 138, "left": 0, "stay": 138, "right": 0}
+{"arm": "still", "seed": 225, "survived": 112, "left": 0, "stay": 112, "right": 0}
+{"arm": "still", "seed": 226, "survived": 189, "left": 0, "stay": 189, "right": 0}
+{"arm": "still", "seed": 227, "survived": 100, "left": 0, "stay": 100, "right": 0}
+{"arm": "still", "seed": 228, "survived": 135, "left": 0, "stay": 135, "right": 0}
+{"arm": "still", "seed": 229, "survived": 119, "left": 0, "stay": 119, "right": 0}
+{"arm": "still", "seed": 230, "survived": 112, "left": 0, "stay": 112, "right": 0}
+{"arm": "reflex", "seed": 211, "survived": 651, "left": 119, "stay": 447, "right": 85}
+{"arm": "reflex", "seed": 212, "survived": 516, "left": 137, "stay": 280, "right": 99}
+{"arm": "reflex", "seed": 213, "survived": 448, "left": 102, "stay": 288, "right": 58}
+{"arm": "reflex", "seed": 214, "survived": 337, "left": 63, "stay": 236, "right": 38}
+{"arm": "reflex", "seed": 215, "survived": 212, "left": 23, "stay": 178, "right": 11}
+{"arm": "reflex", "seed": 216, "survived": 279, "left": 62, "stay": 194, "right": 23}
+{"arm": "reflex", "seed": 217, "survived": 104, "left": 4, "stay": 88, "right": 12}
+{"arm": "reflex", "seed": 218, "survived": 474, "left": 132, "stay": 246, "right": 96}
+{"arm": "reflex", "seed": 219, "survived": 329, "left": 101, "stay": 161, "right": 67}
+{"arm": "reflex", "seed": 220, "survived": 297, "left": 40, "stay": 251, "right": 6}
+{"arm": "reflex", "seed": 201, "survived": 368, "left": 48, "stay": 230, "right": 90}
+{"arm": "reflex", "seed": 202, "survived": 317, "left": 84, "stay": 184, "right": 49}
+{"arm": "reflex", "seed": 203, "survived": 331, "left": 40, "stay": 285, "right": 6}
+{"arm": "reflex", "seed": 204, "survived": 347, "left": 69, "stay": 250, "right": 28}
+{"arm": "reflex", "seed": 205, "survived": 345, "left": 67, "stay": 177, "right": 101}
+{"arm": "reflex", "seed": 206, "survived": 499, "left": 96, "stay": 348, "right": 55}
+{"arm": "reflex", "seed": 207, "survived": 570, "left": 124, "stay": 368, "right": 78}
+{"arm": "reflex", "seed": 208, "survived": 427, "left": 81, "stay": 245, "right": 101}
+{"arm": "reflex", "seed": 209, "survived": 231, "left": 66, "stay": 139, "right": 26}
+{"arm": "reflex", "seed": 210, "survived": 772, "left": 137, "stay": 529, "right": 106}
+{"arm": "reflex", "seed": 241, "survived": 345, "left": 66, "stay": 258, "right": 21}
+{"arm": "reflex", "seed": 242, "survived": 304, "left": 71, "stay": 196, "right": 37}
+{"arm": "reflex", "seed": 243, "survived": 235, "left": 45, "stay": 184, "right": 6}
+{"arm": "reflex", "seed": 244, "survived": 279, "left": 14, "stay": 214, "right": 51}
+{"arm": "reflex", "seed": 245, "survived": 426, "left": 106, "stay": 250, "right": 70}
+{"arm": "reflex", "seed": 246, "survived": 260, "left": 53, "stay": 189, "right": 18}
+{"arm": "reflex", "seed": 247, "survived": 268, "left": 29, "stay": 232, "right": 7}
+{"arm": "reflex", "seed": 248, "survived": 245, "left": 41, "stay": 197, "right": 7}
+{"arm": "reflex", "seed": 249, "survived": 126, "left": 11, "stay": 109, "right": 6}
+{"arm": "reflex", "seed": 250, "survived": 379, "left": 66, "stay": 231, "right": 82}
+{"arm": "reflex", "seed": 231, "survived": 353, "left": 48, "stay": 224, "right": 81}
+{"arm": "reflex", "seed": 232, "survived": 241, "left": 63, "stay": 153, "right": 25}
+{"arm": "reflex", "seed": 233, "survived": 281, "left": 41, "stay": 204, "right": 36}
+{"arm": "reflex", "seed": 234, "survived": 486, "left": 115, "stay": 295, "right": 76}
+{"arm": "reflex", "seed": 235, "survived": 269, "left": 55, "stay": 187, "right": 27}
+{"arm": "reflex", "seed": 236, "survived": 447, "left": 72, "stay": 325, "right": 50}
+{"arm": "reflex", "seed": 237, "survived": 260, "left": 49, "stay": 206, "right": 5}
+{"arm": "reflex", "seed": 238, "survived": 561, "left": 123, "stay": 351, "right": 87}
+{"arm": "reflex", "seed": 239, "survived": 355, "left": 113, "stay": 183, "right": 59}
+{"arm": "reflex", "seed": 240, "survived": 535, "left": 151, "stay": 271, "right": 113}
+{"arm": "reflex", "seed": 221, "survived": 391, "left": 56, "stay": 255, "right": 80}
+{"arm": "reflex", "seed": 222, "survived": 601, "left": 170, "stay": 286, "right": 145}
+{"arm": "reflex", "seed": 223, "survived": 480, "left": 77, "stay": 295, "right": 108}
+{"arm": "reflex", "seed": 224, "survived": 491, "left": 93, "stay": 259, "right": 139}
+{"arm": "reflex", "seed": 225, "survived": 475, "left": 105, "stay": 301, "right": 69}
+{"arm": "reflex", "seed": 226, "survived": 891, "left": 208, "stay": 522, "right": 161}
+{"arm": "reflex", "seed": 227, "survived": 648, "left": 167, "stay": 356, "right": 125}
+{"arm": "reflex", "seed": 228, "survived": 359, "left": 55, "stay": 291, "right": 13}
+{"arm": "reflex", "seed": 229, "survived": 252, "left": 56, "stay": 177, "right": 19}
+{"arm": "reflex", "seed": 230, "survived": 547, "left": 138, "stay": 306, "right": 103}
+{"arm": "fly", "seed": 241, "survived": 240, "left": 26, "stay": 206, "right": 8, "pulses": 136, "spikes_left": 14, "spikes_right": 3}
+{"arm": "fly", "seed": 242, "survived": 213, "left": 25, "stay": 183, "right": 5, "pulses": 105, "spikes_left": 15, "spikes_right": 2}
+{"arm": "fly", "seed": 243, "survived": 113, "left": 3, "stay": 110, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 244, "survived": 167, "left": 0, "stay": 163, "right": 4, "pulses": 23, "spikes_left": 0, "spikes_right": 2}
+{"arm": "fly", "seed": 245, "survived": 266, "left": 3, "stay": 223, "right": 40, "pulses": 93, "spikes_left": 1, "spikes_right": 16}
+{"arm": "fly", "seed": 246, "survived": 122, "left": 3, "stay": 119, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 247, "survived": 161, "left": 6, "stay": 155, "right": 0, "pulses": 29, "spikes_left": 6, "spikes_right": 0}
+{"arm": "fly", "seed": 248, "survived": 113, "left": 3, "stay": 110, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 249, "survived": 125, "left": 8, "stay": 117, "right": 0, "pulses": 25, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 250, "survived": 296, "left": 8, "stay": 247, "right": 41, "pulses": 72, "spikes_left": 3, "spikes_right": 14}
+{"arm": "fly", "seed": 231, "survived": 333, "left": 7, "stay": 262, "right": 64, "pulses": 174, "spikes_left": 2, "spikes_right": 27}
+{"arm": "fly", "seed": 232, "survived": 113, "left": 3, "stay": 110, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 233, "survived": 174, "left": 10, "stay": 164, "right": 0, "pulses": 24, "spikes_left": 4, "spikes_right": 0}
+{"arm": "fly", "seed": 234, "survived": 208, "left": 12, "stay": 190, "right": 6, "pulses": 48, "spikes_left": 5, "spikes_right": 2}
+{"arm": "fly", "seed": 235, "survived": 212, "left": 18, "stay": 194, "right": 0, "pulses": 58, "spikes_left": 8, "spikes_right": 0}
+{"arm": "fly", "seed": 236, "survived": 315, "left": 26, "stay": 289, "right": 0, "pulses": 107, "spikes_left": 14, "spikes_right": 0}
+{"arm": "fly", "seed": 237, "survived": 122, "left": 3, "stay": 119, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 238, "survived": 362, "left": 0, "stay": 296, "right": 66, "pulses": 181, "spikes_left": 0, "spikes_right": 22}
+{"arm": "fly", "seed": 239, "survived": 92, "left": 3, "stay": 89, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 240, "survived": 92, "left": 3, "stay": 89, "right": 0, "pulses": 21, "spikes_left": 2, "spikes_right": 0}
+{"arm": "fly", "seed": 211, "survived": 244, "left": 14, "stay": 230, "right": 0, "pulses": 49, "spikes_left": 6, "spikes_right": 0}
+{"arm": "fly", "seed": 212, "survived": 340, "left": 42, "stay": 277, "right": 21, "pulses": 197, "spikes_left": 19, "spikes_right": 9}
+{"arm": "fly", "seed": 213, "survived": 387, "left": 0, "stay": 328, "right": 59, "pulses": 132, "spikes_left": 0, "spikes_right": 21}
+{"arm": "fly", "seed": 214, "survived": 237, "left": 37, "stay": 200, "right": 0, "pulses": 119, "spikes_left": 22, "spikes_right": 0}
+{"arm": "fly", "seed": 215, "survived": 214, "left": 15, "stay": 199, "right": 0, "pulses": 56, "spikes_left": 9, "spikes_right": 0}
+{"arm": "fly", "seed": 216, "survived": 125, "left": 4, "stay": 121, "right": 0, "pulses": 24, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 217, "survived": 104, "left": 0, "stay": 104, "right": 0, "pulses": 80, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly", "seed": 218, "survived": 181, "left": 32, "stay": 149, "right": 0, "pulses": 121, "spikes_left": 18, "spikes_right": 0}
+{"arm": "fly", "seed": 219, "survived": 314, "left": 51, "stay": 255, "right": 8, "pulses": 161, "spikes_left": 26, "spikes_right": 2}
+{"arm": "fly", "seed": 220, "survived": 161, "left": 3, "stay": 158, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 221, "survived": 176, "left": 13, "stay": 163, "right": 0, "pulses": 55, "spikes_left": 9, "spikes_right": 0}
+{"arm": "fly", "seed": 222, "survived": 380, "left": 20, "stay": 293, "right": 67, "pulses": 206, "spikes_left": 8, "spikes_right": 23}
+{"arm": "fly", "seed": 223, "survived": 458, "left": 29, "stay": 353, "right": 76, "pulses": 233, "spikes_left": 13, "spikes_right": 26}
+{"arm": "fly", "seed": 224, "survived": 237, "left": 36, "stay": 201, "right": 0, "pulses": 135, "spikes_left": 17, "spikes_right": 0}
+{"arm": "fly", "seed": 225, "survived": 230, "left": 4, "stay": 195, "right": 31, "pulses": 53, "spikes_left": 4, "spikes_right": 12}
+{"arm": "fly", "seed": 226, "survived": 249, "left": 7, "stay": 237, "right": 5, "pulses": 57, "spikes_left": 3, "spikes_right": 2}
+{"arm": "fly", "seed": 227, "survived": 328, "left": 0, "stay": 276, "right": 52, "pulses": 119, "spikes_left": 0, "spikes_right": 22}
+{"arm": "fly", "seed": 228, "survived": 286, "left": 13, "stay": 273, "right": 0, "pulses": 47, "spikes_left": 8, "spikes_right": 0}
+{"arm": "fly", "seed": 229, "survived": 119, "left": 3, "stay": 116, "right": 0, "pulses": 22, "spikes_left": 3, "spikes_right": 0}
+{"arm": "fly", "seed": 230, "survived": 308, "left": 6, "stay": 253, "right": 49, "pulses": 121, "spikes_left": 2, "spikes_right": 15}
+{"arm": "fly", "seed": 201, "survived": 362, "left": 10, "stay": 300, "right": 52, "pulses": 152, "spikes_left": 5, "spikes_right": 19}
+{"arm": "fly", "seed": 202, "survived": 245, "left": 45, "stay": 196, "right": 4, "pulses": 121, "spikes_left": 26, "spikes_right": 1}
+{"arm": "fly", "seed": 203, "survived": 322, "left": 19, "stay": 303, "right": 0, "pulses": 56, "spikes_left": 8, "spikes_right": 0}
+{"arm": "fly", "seed": 204, "survived": 125, "left": 2, "stay": 123, "right": 0, "pulses": 24, "spikes_left": 2, "spikes_right": 0}
+{"arm": "fly", "seed": 205, "survived": 592, "left": 55, "stay": 437, "right": 100, "pulses": 345, "spikes_left": 23, "spikes_right": 29}
+{"arm": "fly", "seed": 206, "survived": 228, "left": 2, "stay": 209, "right": 17, "pulses": 52, "spikes_left": 2, "spikes_right": 7}
+{"arm": "fly", "seed": 207, "survived": 429, "left": 16, "stay": 351, "right": 62, "pulses": 204, "spikes_left": 6, "spikes_right": 20}
+{"arm": "fly", "seed": 208, "survived": 331, "left": 12, "stay": 272, "right": 47, "pulses": 101, "spikes_left": 4, "spikes_right": 19}
+{"arm": "fly", "seed": 209, "survived": 294, "left": 4, "stay": 243, "right": 47, "pulses": 75, "spikes_left": 1, "spikes_right": 18}
+{"arm": "fly", "seed": 210, "survived": 406, "left": 15, "stay": 391, "right": 0, "pulses": 39, "spikes_left": 6, "spikes_right": 0}
+{"arm": "fly_steer4", "seed": 241, "survived": 234, "left": 55, "stay": 166, "right": 13, "pulses": 86, "spikes_left": 73, "spikes_right": 27}
+{"arm": "fly_steer4", "seed": 242, "survived": 349, "left": 72, "stay": 201, "right": 76, "pulses": 123, "spikes_left": 84, "spikes_right": 98}
+{"arm": "fly_steer4", "seed": 243, "survived": 113, "left": 5, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 244, "survived": 167, "left": 0, "stay": 161, "right": 6, "pulses": 17, "spikes_left": 4, "spikes_right": 15}
+{"arm": "fly_steer4", "seed": 245, "survived": 427, "left": 96, "stay": 270, "right": 61, "pulses": 146, "spikes_left": 94, "spikes_right": 102}
+{"arm": "fly_steer4", "seed": 246, "survived": 122, "left": 5, "stay": 117, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 247, "survived": 270, "left": 34, "stay": 232, "right": 4, "pulses": 58, "spikes_left": 42, "spikes_right": 19}
+{"arm": "fly_steer4", "seed": 248, "survived": 113, "left": 5, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 249, "survived": 292, "left": 57, "stay": 220, "right": 15, "pulses": 78, "spikes_left": 59, "spikes_right": 28}
+{"arm": "fly_steer4", "seed": 250, "survived": 270, "left": 32, "stay": 197, "right": 41, "pulses": 48, "spikes_left": 33, "spikes_right": 51}
+{"arm": "fly_steer4", "seed": 201, "survived": 416, "left": 38, "stay": 256, "right": 122, "pulses": 196, "spikes_left": 66, "spikes_right": 211}
+{"arm": "fly_steer4", "seed": 202, "survived": 561, "left": 131, "stay": 262, "right": 168, "pulses": 274, "spikes_left": 178, "spikes_right": 216}
+{"arm": "fly_steer4", "seed": 203, "survived": 245, "left": 23, "stay": 222, "right": 0, "pulses": 12, "spikes_left": 16, "spikes_right": 2}
+{"arm": "fly_steer4", "seed": 204, "survived": 125, "left": 6, "stay": 119, "right": 0, "pulses": 23, "spikes_left": 11, "spikes_right": 5}
+{"arm": "fly_steer4", "seed": 205, "survived": 389, "left": 43, "stay": 208, "right": 138, "pulses": 358, "spikes_left": 123, "spikes_right": 242}
+{"arm": "fly_steer4", "seed": 206, "survived": 225, "left": 5, "stay": 193, "right": 27, "pulses": 47, "spikes_left": 15, "spikes_right": 36}
+{"arm": "fly_steer4", "seed": 207, "survived": 568, "left": 129, "stay": 350, "right": 89, "pulses": 224, "spikes_left": 157, "spikes_right": 140}
+{"arm": "fly_steer4", "seed": 208, "survived": 381, "left": 60, "stay": 224, "right": 97, "pulses": 155, "spikes_left": 86, "spikes_right": 148}
+{"arm": "fly_steer4", "seed": 209, "survived": 353, "left": 56, "stay": 206, "right": 91, "pulses": 113, "spikes_left": 59, "spikes_right": 122}
+{"arm": "fly_steer4", "seed": 210, "survived": 753, "left": 127, "stay": 470, "right": 156, "pulses": 252, "spikes_left": 131, "spikes_right": 197}
+{"arm": "fly_steer4", "seed": 231, "survived": 552, "left": 134, "stay": 325, "right": 93, "pulses": 200, "spikes_left": 132, "spikes_right": 135}
+{"arm": "fly_steer4", "seed": 232, "survived": 113, "left": 5, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 233, "survived": 313, "left": 80, "stay": 187, "right": 46, "pulses": 114, "spikes_left": 78, "spikes_right": 72}
+{"arm": "fly_steer4", "seed": 234, "survived": 378, "left": 46, "stay": 321, "right": 11, "pulses": 42, "spikes_left": 35, "spikes_right": 16}
+{"arm": "fly_steer4", "seed": 235, "survived": 358, "left": 78, "stay": 248, "right": 32, "pulses": 78, "spikes_left": 66, "spikes_right": 44}
+{"arm": "fly_steer4", "seed": 236, "survived": 374, "left": 69, "stay": 279, "right": 26, "pulses": 118, "spikes_left": 100, "spikes_right": 57}
+{"arm": "fly_steer4", "seed": 237, "survived": 122, "left": 5, "stay": 117, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 238, "survived": 434, "left": 56, "stay": 254, "right": 124, "pulses": 224, "spikes_left": 84, "spikes_right": 182}
+{"arm": "fly_steer4", "seed": 239, "survived": 92, "left": 5, "stay": 87, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 240, "survived": 92, "left": 5, "stay": 87, "right": 0, "pulses": 21, "spikes_left": 11, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 211, "survived": 748, "left": 151, "stay": 468, "right": 129, "pulses": 176, "spikes_left": 131, "spikes_right": 149}
+{"arm": "fly_steer4", "seed": 212, "survived": 518, "left": 122, "stay": 323, "right": 73, "pulses": 253, "spikes_left": 153, "spikes_right": 131}
+{"arm": "fly_steer4", "seed": 213, "survived": 296, "left": 35, "stay": 189, "right": 72, "pulses": 98, "spikes_left": 50, "spikes_right": 105}
+{"arm": "fly_steer4", "seed": 214, "survived": 336, "left": 83, "stay": 206, "right": 47, "pulses": 165, "spikes_left": 127, "spikes_right": 96}
+{"arm": "fly_steer4", "seed": 215, "survived": 295, "left": 39, "stay": 251, "right": 5, "pulses": 35, "spikes_left": 35, "spikes_right": 14}
+{"arm": "fly_steer4", "seed": 216, "survived": 125, "left": 6, "stay": 119, "right": 0, "pulses": 23, "spikes_left": 17, "spikes_right": 6}
+{"arm": "fly_steer4", "seed": 217, "survived": 104, "left": 2, "stay": 95, "right": 7, "pulses": 72, "spikes_left": 9, "spikes_right": 13}
+{"arm": "fly_steer4", "seed": 218, "survived": 473, "left": 121, "stay": 266, "right": 86, "pulses": 164, "spikes_left": 124, "spikes_right": 117}
+{"arm": "fly_steer4", "seed": 219, "survived": 249, "left": 71, "stay": 154, "right": 24, "pulses": 129, "spikes_left": 109, "spikes_right": 53}
+{"arm": "fly_steer4", "seed": 220, "survived": 161, "left": 5, "stay": 156, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_escape", "seed": 231, "survived": 355, "left": 55, "stay": 184, "right": 116, "pulses": 249, "spikes_left": 342, "spikes_right": 728}
+{"arm": "fly_escape", "seed": 232, "survived": 113, "left": 5, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 71, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 233, "survived": 236, "left": 50, "stay": 169, "right": 17, "pulses": 49, "spikes_left": 160, "spikes_right": 45}
+{"arm": "fly_escape", "seed": 234, "survived": 379, "left": 49, "stay": 318, "right": 12, "pulses": 44, "spikes_left": 159, "spikes_right": 15}
+{"arm": "fly_escape", "seed": 235, "survived": 360, "left": 92, "stay": 227, "right": 41, "pulses": 116, "spikes_left": 346, "spikes_right": 110}
+{"arm": "fly_escape", "seed": 236, "survived": 318, "left": 47, "stay": 257, "right": 14, "pulses": 83, "spikes_left": 308, "spikes_right": 23}
+{"arm": "fly_escape", "seed": 237, "survived": 122, "left": 5, "stay": 117, "right": 0, "pulses": 22, "spikes_left": 71, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 238, "survived": 362, "left": 29, "stay": 249, "right": 84, "pulses": 176, "spikes_left": 164, "spikes_right": 635}
+{"arm": "fly_escape", "seed": 239, "survived": 92, "left": 5, "stay": 87, "right": 0, "pulses": 22, "spikes_left": 71, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 240, "survived": 92, "left": 5, "stay": 87, "right": 0, "pulses": 21, "spikes_left": 67, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 241, "survived": 234, "left": 50, "stay": 173, "right": 11, "pulses": 86, "spikes_left": 308, "spikes_right": 25}
+{"arm": "fly_escape", "seed": 242, "survived": 464, "left": 95, "stay": 233, "right": 136, "pulses": 185, "spikes_left": 367, "spikes_right": 444}
+{"arm": "fly_escape", "seed": 243, "survived": 113, "left": 5, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 71, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 244, "survived": 167, "left": 0, "stay": 161, "right": 6, "pulses": 17, "spikes_left": 0, "spikes_right": 64}
+{"arm": "fly_escape", "seed": 245, "survived": 382, "left": 78, "stay": 244, "right": 60, "pulses": 142, "spikes_left": 311, "spikes_right": 290}
+{"arm": "fly_escape", "seed": 246, "survived": 122, "left": 5, "stay": 117, "right": 0, "pulses": 22, "spikes_left": 71, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 247, "survived": 270, "left": 34, "stay": 232, "right": 4, "pulses": 58, "spikes_left": 153, "spikes_right": 52}
+{"arm": "fly_escape", "seed": 248, "survived": 113, "left": 5, "stay": 108, "right": 0, "pulses": 22, "spikes_left": 71, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 249, "survived": 292, "left": 60, "stay": 208, "right": 24, "pulses": 57, "spikes_left": 193, "spikes_right": 44}
+{"arm": "fly_escape", "seed": 250, "survived": 316, "left": 25, "stay": 221, "right": 70, "pulses": 122, "spikes_left": 128, "spikes_right": 434}
+{"arm": "fly_steer4", "seed": 221, "survived": 571, "left": 133, "stay": 331, "right": 107, "pulses": 123, "spikes_left": 82, "spikes_right": 139}
+{"arm": "fly_steer4", "seed": 222, "survived": 559, "left": 92, "stay": 323, "right": 144, "pulses": 319, "spikes_left": 115, "spikes_right": 224}
+{"arm": "fly_steer4", "seed": 223, "survived": 524, "left": 99, "stay": 282, "right": 143, "pulses": 161, "spikes_left": 109, "spikes_right": 175}
+{"arm": "fly_steer4", "seed": 224, "survived": 237, "left": 56, "stay": 165, "right": 16, "pulses": 107, "spikes_left": 77, "spikes_right": 40}
+{"arm": "fly_steer4", "seed": 225, "survived": 339, "left": 51, "stay": 243, "right": 45, "pulses": 59, "spikes_left": 36, "spikes_right": 55}
+{"arm": "fly_steer4", "seed": 226, "survived": 471, "left": 65, "stay": 299, "right": 107, "pulses": 199, "spikes_left": 76, "spikes_right": 158}
+{"arm": "fly_steer4", "seed": 227, "survived": 571, "left": 125, "stay": 353, "right": 93, "pulses": 177, "spikes_left": 108, "spikes_right": 143}
+{"arm": "fly_steer4", "seed": 228, "survived": 793, "left": 151, "stay": 520, "right": 122, "pulses": 235, "spikes_left": 144, "spikes_right": 165}
+{"arm": "fly_steer4", "seed": 229, "survived": 119, "left": 5, "stay": 114, "right": 0, "pulses": 22, "spikes_left": 12, "spikes_right": 4}
+{"arm": "fly_steer4", "seed": 230, "survived": 392, "left": 90, "stay": 245, "right": 57, "pulses": 104, "spikes_left": 78, "spikes_right": 76}
+{"arm": "fly_escape", "seed": 211, "survived": 789, "left": 168, "stay": 485, "right": 136, "pulses": 293, "spikes_left": 776, "spikes_right": 467}
+{"arm": "fly_escape", "seed": 212, "survived": 401, "left": 83, "stay": 266, "right": 52, "pulses": 114, "spikes_left": 314, "spikes_right": 180}
+{"arm": "fly_escape", "seed": 213, "survived": 325, "left": 29, "stay": 222, "right": 74, "pulses": 122, "spikes_left": 157, "spikes_right": 396}
+{"arm": "fly_escape", "seed": 214, "survived": 241, "left": 61, "stay": 165, "right": 15, "pulses": 91, "spikes_left": 328, "spikes_right": 35}
+{"arm": "fly_escape", "seed": 215, "survived": 294, "left": 48, "stay": 231, "right": 15, "pulses": 41, "spikes_left": 144, "spikes_right": 25}
+{"arm": "fly_escape", "seed": 216, "survived": 125, "left": 6, "stay": 119, "right": 0, "pulses": 23, "spikes_left": 74, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 217, "survived": 294, "left": 43, "stay": 159, "right": 92, "pulses": 278, "spikes_left": 345, "spikes_right": 882}
+{"arm": "fly_escape", "seed": 218, "survived": 180, "left": 49, "stay": 120, "right": 11, "pulses": 92, "spikes_left": 327, "spikes_right": 25}
+{"arm": "fly_escape", "seed": 219, "survived": 249, "left": 68, "stay": 154, "right": 27, "pulses": 131, "spikes_left": 416, "spikes_right": 96}
+{"arm": "fly_escape", "seed": 220, "survived": 161, "left": 5, "stay": 156, "right": 0, "pulses": 22, "spikes_left": 71, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 201, "survived": 681, "left": 160, "stay": 406, "right": 115, "pulses": 272, "spikes_left": 675, "spikes_right": 489}
+{"arm": "fly_escape", "seed": 202, "survived": 270, "left": 68, "stay": 170, "right": 32, "pulses": 118, "spikes_left": 399, "spikes_right": 84}
+{"arm": "fly_escape", "seed": 203, "survived": 247, "left": 25, "stay": 222, "right": 0, "pulses": 13, "spikes_left": 52, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 204, "survived": 125, "left": 6, "stay": 119, "right": 0, "pulses": 23, "spikes_left": 75, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 205, "survived": 473, "left": 102, "stay": 203, "right": 168, "pulses": 456, "spikes_left": 743, "spikes_right": 1227}
+{"arm": "fly_escape", "seed": 206, "survived": 224, "left": 5, "stay": 189, "right": 30, "pulses": 43, "spikes_left": 56, "spikes_right": 125}
+{"arm": "fly_escape", "seed": 207, "survived": 644, "left": 170, "stay": 343, "right": 131, "pulses": 306, "spikes_left": 762, "spikes_right": 532}
+{"arm": "fly_escape", "seed": 208, "survived": 367, "left": 45, "stay": 231, "right": 91, "pulses": 147, "spikes_left": 197, "spikes_right": 474}
+{"arm": "fly_escape", "seed": 209, "survived": 290, "left": 36, "stay": 179, "right": 75, "pulses": 84, "spikes_left": 111, "spikes_right": 251}
+{"arm": "fly_escape", "seed": 210, "survived": 834, "left": 127, "stay": 531, "right": 176, "pulses": 254, "spikes_left": 505, "spikes_right": 591}
+{"arm": "fly_escape_swapped", "seed": 211, "survived": 196, "left": 22, "stay": 156, "right": 18, "pulses": 154, "spikes_left": 436, "spikes_right": 223}
+{"arm": "fly_escape_swapped", "seed": 212, "survived": 133, "left": 12, "stay": 104, "right": 17, "pulses": 100, "spikes_left": 134, "spikes_right": 267}
+{"arm": "fly_escape_swapped", "seed": 213, "survived": 257, "left": 27, "stay": 180, "right": 50, "pulses": 123, "spikes_left": 176, "spikes_right": 334}
+{"arm": "fly_escape_swapped", "seed": 214, "survived": 234, "left": 43, "stay": 164, "right": 27, "pulses": 228, "spikes_left": 480, "spikes_right": 453}
+{"arm": "fly_escape_swapped", "seed": 215, "survived": 138, "left": 0, "stay": 129, "right": 9, "pulses": 26, "spikes_left": 0, "spikes_right": 87}
+{"arm": "fly_escape_swapped", "seed": 216, "survived": 125, "left": 0, "stay": 119, "right": 6, "pulses": 25, "spikes_left": 2, "spikes_right": 72}
+{"arm": "fly_escape_swapped", "seed": 217, "survived": 108, "left": 11, "stay": 93, "right": 4, "pulses": 85, "spikes_left": 172, "spikes_right": 164}
+{"arm": "fly_escape_swapped", "seed": 218, "survived": 224, "left": 76, "stay": 126, "right": 22, "pulses": 278, "spikes_left": 742, "spikes_right": 444}
+{"arm": "fly_escape_swapped", "seed": 219, "survived": 246, "left": 54, "stay": 156, "right": 36, "pulses": 226, "spikes_left": 511, "spikes_right": 434}
+{"arm": "fly_escape_swapped", "seed": 220, "survived": 161, "left": 0, "stay": 156, "right": 5, "pulses": 26, "spikes_left": 0, "spikes_right": 71}
+{"arm": "fly_escape_swapped", "seed": 221, "survived": 105, "left": 0, "stay": 95, "right": 10, "pulses": 22, "spikes_left": 0, "spikes_right": 68}
+{"arm": "fly_escape_swapped", "seed": 222, "survived": 319, "left": 111, "stay": 173, "right": 35, "pulses": 351, "spikes_left": 1158, "spikes_right": 378}
+{"arm": "fly_escape_swapped", "seed": 223, "survived": 238, "left": 81, "stay": 134, "right": 23, "pulses": 188, "spikes_left": 619, "spikes_right": 207}
+{"arm": "fly_escape_swapped", "seed": 224, "survived": 238, "left": 70, "stay": 150, "right": 18, "pulses": 265, "spikes_left": 676, "spikes_right": 458}
+{"arm": "fly_escape_swapped", "seed": 225, "survived": 112, "left": 8, "stay": 104, "right": 0, "pulses": 18, "spikes_left": 68, "spikes_right": 0}
+{"arm": "fly_escape_swapped", "seed": 226, "survived": 333, "left": 79, "stay": 232, "right": 22, "pulses": 225, "spikes_left": 701, "spikes_right": 272}
+{"arm": "fly_escape_swapped", "seed": 227, "survived": 100, "left": 8, "stay": 92, "right": 0, "pulses": 22, "spikes_left": 90, "spikes_right": 0}
+{"arm": "fly_escape_swapped", "seed": 228, "survived": 135, "left": 0, "stay": 126, "right": 9, "pulses": 27, "spikes_left": 0, "spikes_right": 91}
+{"arm": "fly_escape_swapped", "seed": 229, "survived": 119, "left": 0, "stay": 114, "right": 5, "pulses": 26, "spikes_left": 0, "spikes_right": 71}
+{"arm": "fly_escape_swapped", "seed": 230, "survived": 112, "left": 8, "stay": 104, "right": 0, "pulses": 23, "spikes_left": 75, "spikes_right": 0}
+{"arm": "fly_escape_swapped", "seed": 201, "survived": 317, "left": 21, "stay": 216, "right": 80, "pulses": 203, "spikes_left": 250, "spikes_right": 556}
+{"arm": "fly_escape_swapped", "seed": 202, "survived": 244, "left": 51, "stay": 160, "right": 33, "pulses": 231, "spikes_left": 513, "spikes_right": 441}
+{"arm": "fly_escape_swapped", "seed": 203, "survived": 156, "left": 0, "stay": 146, "right": 10, "pulses": 24, "spikes_left": 0, "spikes_right": 74}
+{"arm": "fly_escape_swapped", "seed": 204, "survived": 125, "left": 0, "stay": 119, "right": 6, "pulses": 24, "spikes_left": 2, "spikes_right": 66}
+{"arm": "fly_escape_swapped", "seed": 205, "survived": 184, "left": 11, "stay": 161, "right": 12, "pulses": 97, "spikes_left": 133, "spikes_right": 227}
+{"arm": "fly_escape_swapped", "seed": 206, "survived": 121, "left": 8, "stay": 113, "right": 0, "pulses": 22, "spikes_left": 90, "spikes_right": 0}
+{"arm": "fly_escape_swapped", "seed": 207, "survived": 342, "left": 45, "stay": 224, "right": 73, "pulses": 216, "spikes_left": 317, "spikes_right": 555}
+{"arm": "fly_escape_swapped", "seed": 208, "survived": 340, "left": 64, "stay": 194, "right": 82, "pulses": 239, "spikes_left": 363, "spikes_right": 634}
+{"arm": "fly_escape_swapped", "seed": 209, "survived": 109, "left": 8, "stay": 101, "right": 0, "pulses": 17, "spikes_left": 64, "spikes_right": 0}
+{"arm": "fly_escape_swapped", "seed": 210, "survived": 336, "left": 73, "stay": 245, "right": 18, "pulses": 208, "spikes_left": 626, "spikes_right": 268}
+{"arm": "fly_escape_swapped", "seed": 231, "survived": 279, "left": 28, "stay": 198, "right": 53, "pulses": 167, "spikes_left": 225, "spikes_right": 455}
+{"arm": "fly_escape_swapped", "seed": 232, "survived": 113, "left": 0, "stay": 108, "right": 5, "pulses": 26, "spikes_left": 0, "spikes_right": 71}
+{"arm": "fly_escape_swapped", "seed": 233, "survived": 105, "left": 0, "stay": 95, "right": 10, "pulses": 15, "spikes_left": 0, "spikes_right": 52}
+{"arm": "fly_escape_swapped", "seed": 234, "survived": 129, "left": 0, "stay": 119, "right": 10, "pulses": 20, "spikes_left": 0, "spikes_right": 63}
+{"arm": "fly_escape_swapped", "seed": 235, "survived": 129, "left": 0, "stay": 119, "right": 10, "pulses": 17, "spikes_left": 0, "spikes_right": 55}
+{"arm": "fly_escape_swapped", "seed": 236, "survived": 377, "left": 74, "stay": 284, "right": 19, "pulses": 243, "spikes_left": 712, "spikes_right": 339}
+{"arm": "fly_escape_swapped", "seed": 237, "survived": 122, "left": 0, "stay": 117, "right": 5, "pulses": 26, "spikes_left": 0, "spikes_right": 71}
+{"arm": "fly_escape_swapped", "seed": 238, "survived": 327, "left": 28, "stay": 204, "right": 95, "pulses": 197, "spikes_left": 237, "spikes_right": 553}
+{"arm": "fly_escape_swapped", "seed": 239, "survived": 92, "left": 0, "stay": 87, "right": 5, "pulses": 26, "spikes_left": 0, "spikes_right": 71}
+{"arm": "fly_escape_swapped", "seed": 240, "survived": 92, "left": 0, "stay": 87, "right": 5, "pulses": 25, "spikes_left": 0, "spikes_right": 67}
+{"arm": "fly_escape_swapped", "seed": 241, "survived": 235, "left": 73, "stay": 147, "right": 15, "pulses": 217, "spikes_left": 657, "spikes_right": 276}
+{"arm": "fly_escape_swapped", "seed": 242, "survived": 253, "left": 77, "stay": 160, "right": 16, "pulses": 265, "spikes_left": 690, "spikes_right": 423}
+{"arm": "fly_escape_swapped", "seed": 243, "survived": 113, "left": 0, "stay": 108, "right": 5, "pulses": 26, "spikes_left": 0, "spikes_right": 71}
+{"arm": "fly_escape_swapped", "seed": 244, "survived": 167, "left": 6, "stay": 161, "right": 0, "pulses": 19, "spikes_left": 74, "spikes_right": 0}
+{"arm": "fly_escape_swapped", "seed": 245, "survived": 112, "left": 8, "stay": 104, "right": 0, "pulses": 20, "spikes_left": 67, "spikes_right": 0}
+{"arm": "fly_escape_swapped", "seed": 246, "survived": 122, "left": 0, "stay": 117, "right": 5, "pulses": 26, "spikes_left": 0, "spikes_right": 71}
+{"arm": "fly_escape_swapped", "seed": 247, "survived": 256, "left": 35, "stay": 170, "right": 51, "pulses": 97, "spikes_left": 166, "spikes_right": 229}
+{"arm": "fly_escape_swapped", "seed": 248, "survived": 113, "left": 0, "stay": 108, "right": 5, "pulses": 26, "spikes_left": 0, "spikes_right": 71}
+{"arm": "fly_escape_swapped", "seed": 249, "survived": 120, "left": 0, "stay": 110, "right": 10, "pulses": 26, "spikes_left": 0, "spikes_right": 83}
+{"arm": "fly_escape_swapped", "seed": 250, "survived": 235, "left": 20, "stay": 165, "right": 50, "pulses": 157, "spikes_left": 210, "spikes_right": 433}
+{"arm": "fly_shuffled_escape", "seed": 201, "survived": 291, "left": 0, "stay": 291, "right": 0, "pulses": 163, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 202, "survived": 152, "left": 0, "stay": 152, "right": 0, "pulses": 168, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 203, "survived": 156, "left": 0, "stay": 156, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 204, "survived": 125, "left": 0, "stay": 125, "right": 0, "pulses": 24, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 205, "survived": 177, "left": 0, "stay": 177, "right": 0, "pulses": 70, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 206, "survived": 121, "left": 0, "stay": 121, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 207, "survived": 243, "left": 0, "stay": 243, "right": 0, "pulses": 138, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 208, "survived": 231, "left": 0, "stay": 231, "right": 0, "pulses": 139, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 209, "survived": 109, "left": 0, "stay": 109, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 210, "survived": 252, "left": 0, "stay": 252, "right": 0, "pulses": 70, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 221, "survived": 356, "left": 50, "stay": 248, "right": 58, "pulses": 96, "spikes_left": 161, "spikes_right": 232}
+{"arm": "fly_escape", "seed": 222, "survived": 653, "left": 154, "stay": 317, "right": 182, "pulses": 545, "spikes_left": 1145, "spikes_right": 1188}
+{"arm": "fly_escape", "seed": 223, "survived": 296, "left": 56, "stay": 209, "right": 31, "pulses": 134, "spikes_left": 307, "spikes_right": 214}
+{"arm": "fly_escape", "seed": 224, "survived": 397, "left": 109, "stay": 225, "right": 63, "pulses": 205, "spikes_left": 575, "spikes_right": 271}
+{"arm": "fly_escape", "seed": 225, "survived": 230, "left": 9, "stay": 186, "right": 35, "pulses": 44, "spikes_left": 71, "spikes_right": 110}
+{"arm": "fly_escape", "seed": 226, "survived": 465, "left": 64, "stay": 308, "right": 93, "pulses": 113, "spikes_left": 180, "spikes_right": 317}
+{"arm": "fly_escape", "seed": 227, "survived": 194, "left": 0, "stay": 170, "right": 24, "pulses": 26, "spikes_left": 5, "spikes_right": 122}
+{"arm": "fly_escape", "seed": 228, "survived": 878, "left": 184, "stay": 541, "right": 153, "pulses": 330, "spikes_left": 805, "spikes_right": 595}
+{"arm": "fly_escape", "seed": 229, "survived": 119, "left": 5, "stay": 114, "right": 0, "pulses": 22, "spikes_left": 71, "spikes_right": 0}
+{"arm": "fly_escape", "seed": 230, "survived": 396, "left": 95, "stay": 242, "right": 59, "pulses": 110, "spikes_left": 245, "spikes_right": 225}
+{"arm": "fly_shuffled_escape", "seed": 231, "survived": 185, "left": 0, "stay": 185, "right": 0, "pulses": 159, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 232, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 233, "survived": 105, "left": 0, "stay": 105, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 234, "survived": 129, "left": 0, "stay": 129, "right": 0, "pulses": 31, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 235, "survived": 129, "left": 0, "stay": 129, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 236, "survived": 249, "left": 0, "stay": 249, "right": 0, "pulses": 135, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 237, "survived": 122, "left": 0, "stay": 122, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 238, "survived": 232, "left": 0, "stay": 232, "right": 0, "pulses": 136, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 239, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 240, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 21, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 221, "survived": 105, "left": 0, "stay": 105, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 222, "survived": 285, "left": 0, "stay": 285, "right": 0, "pulses": 286, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 223, "survived": 179, "left": 0, "stay": 179, "right": 0, "pulses": 118, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 224, "survived": 138, "left": 0, "stay": 138, "right": 0, "pulses": 140, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 225, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 226, "survived": 189, "left": 0, "stay": 189, "right": 0, "pulses": 130, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 227, "survived": 100, "left": 0, "stay": 100, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 228, "survived": 135, "left": 0, "stay": 135, "right": 0, "pulses": 31, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 229, "survived": 119, "left": 0, "stay": 119, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 230, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 211, "survived": 175, "left": 0, "stay": 175, "right": 0, "pulses": 64, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 212, "survived": 131, "left": 0, "stay": 131, "right": 0, "pulses": 120, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 213, "survived": 204, "left": 0, "stay": 204, "right": 0, "pulses": 136, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 214, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 153, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 215, "survived": 138, "left": 0, "stay": 138, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 216, "survived": 125, "left": 0, "stay": 125, "right": 0, "pulses": 24, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 217, "survived": 104, "left": 0, "stay": 104, "right": 0, "pulses": 80, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 218, "survived": 126, "left": 0, "stay": 126, "right": 0, "pulses": 145, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 219, "survived": 216, "left": 0, "stay": 216, "right": 0, "pulses": 163, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 220, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 241, "survived": 150, "left": 0, "stay": 150, "right": 0, "pulses": 138, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 242, "survived": 137, "left": 0, "stay": 137, "right": 0, "pulses": 133, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 243, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 244, "survived": 167, "left": 0, "stay": 167, "right": 0, "pulses": 23, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 245, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 26, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 246, "survived": 122, "left": 0, "stay": 122, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 247, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 29, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 248, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 22, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 249, "survived": 120, "left": 0, "stay": 120, "right": 0, "pulses": 30, "spikes_left": 0, "spikes_right": 0}
+{"arm": "fly_shuffled_escape", "seed": 250, "survived": 127, "left": 0, "stay": 127, "right": 0, "pulses": 130, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes", "seed": 201, "survived": 380, "left": 0, "stay": 273, "right": 107, "pulses": 65134, "spikes_left": 186, "spikes_right": 0}
+{"arm": "eyes", "seed": 202, "survived": 244, "left": 32, "stay": 212, "right": 0, "pulses": 30522, "spikes_left": 0, "spikes_right": 28}
+{"arm": "eyes", "seed": 203, "survived": 408, "left": 67, "stay": 341, "right": 0, "pulses": 67756, "spikes_left": 0, "spikes_right": 86}
+{"arm": "eyes", "seed": 204, "survived": 290, "left": 56, "stay": 234, "right": 0, "pulses": 71745, "spikes_left": 0, "spikes_right": 77}
+{"arm": "eyes", "seed": 205, "survived": 355, "left": 0, "stay": 249, "right": 106, "pulses": 78371, "spikes_left": 228, "spikes_right": 0}
+{"arm": "eyes", "seed": 206, "survived": 225, "left": 3, "stay": 197, "right": 25, "pulses": 18496, "spikes_left": 41, "spikes_right": 3}
+{"arm": "eyes", "seed": 207, "survived": 584, "left": 97, "stay": 460, "right": 27, "pulses": 121657, "spikes_left": 40, "spikes_right": 127}
+{"arm": "eyes", "seed": 208, "survived": 341, "left": 0, "stay": 246, "right": 95, "pulses": 59813, "spikes_left": 184, "spikes_right": 0}
+{"arm": "eyes", "seed": 209, "survived": 295, "left": 0, "stay": 203, "right": 92, "pulses": 70456, "spikes_left": 197, "spikes_right": 0}
+{"arm": "eyes", "seed": 210, "survived": 494, "left": 77, "stay": 417, "right": 0, "pulses": 67296, "spikes_left": 0, "spikes_right": 77}
+{"arm": "eyes", "seed": 211, "survived": 376, "left": 82, "stay": 294, "right": 0, "pulses": 77330, "spikes_left": 0, "spikes_right": 102}
+{"arm": "eyes", "seed": 212, "survived": 279, "left": 0, "stay": 220, "right": 59, "pulses": 43237, "spikes_left": 106, "spikes_right": 0}
+{"arm": "eyes", "seed": 213, "survived": 324, "left": 0, "stay": 213, "right": 111, "pulses": 84962, "spikes_left": 219, "spikes_right": 0}
+{"arm": "eyes", "seed": 214, "survived": 383, "left": 91, "stay": 292, "right": 0, "pulses": 97659, "spikes_left": 0, "spikes_right": 110}
+{"arm": "eyes", "seed": 215, "survived": 212, "left": 25, "stay": 187, "right": 0, "pulses": 18252, "spikes_left": 0, "spikes_right": 16}
+{"arm": "eyes", "seed": 216, "survived": 244, "left": 39, "stay": 205, "right": 0, "pulses": 55599, "spikes_left": 0, "spikes_right": 57}
+{"arm": "eyes", "seed": 217, "survived": 239, "left": 0, "stay": 165, "right": 74, "pulses": 77591, "spikes_left": 176, "spikes_right": 1}
+{"arm": "eyes", "seed": 218, "survived": 251, "left": 66, "stay": 185, "right": 0, "pulses": 45954, "spikes_left": 0, "spikes_right": 47}
+{"arm": "eyes", "seed": 219, "survived": 318, "left": 89, "stay": 229, "right": 0, "pulses": 81767, "spikes_left": 0, "spikes_right": 108}
+{"arm": "eyes", "seed": 220, "survived": 161, "left": 1, "stay": 160, "right": 0, "pulses": 3009, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes", "seed": 221, "survived": 294, "left": 62, "stay": 232, "right": 0, "pulses": 51335, "spikes_left": 0, "spikes_right": 51}
+{"arm": "eyes", "seed": 222, "survived": 329, "left": 65, "stay": 264, "right": 0, "pulses": 77947, "spikes_left": 0, "spikes_right": 80}
+{"arm": "eyes", "seed": 223, "survived": 303, "left": 63, "stay": 240, "right": 0, "pulses": 62449, "spikes_left": 0, "spikes_right": 72}
+{"arm": "eyes", "seed": 224, "survived": 238, "left": 25, "stay": 212, "right": 1, "pulses": 30193, "spikes_left": 3, "spikes_right": 23}
+{"arm": "eyes", "seed": 225, "survived": 229, "left": 0, "stay": 184, "right": 45, "pulses": 27108, "spikes_left": 61, "spikes_right": 0}
+{"arm": "eyes", "seed": 226, "survived": 334, "left": 57, "stay": 277, "right": 0, "pulses": 47379, "spikes_left": 0, "spikes_right": 45}
+{"arm": "eyes", "seed": 227, "survived": 237, "left": 0, "stay": 174, "right": 63, "pulses": 40138, "spikes_left": 107, "spikes_right": 0}
+{"arm": "eyes", "seed": 228, "survived": 378, "left": 63, "stay": 315, "right": 0, "pulses": 65458, "spikes_left": 0, "spikes_right": 72}
+{"arm": "eyes", "seed": 229, "survived": 119, "left": 2, "stay": 117, "right": 0, "pulses": 4962, "spikes_left": 0, "spikes_right": 2}
+{"arm": "eyes", "seed": 230, "survived": 209, "left": 0, "stay": 172, "right": 37, "pulses": 33734, "spikes_left": 78, "spikes_right": 0}
+{"arm": "eyes", "seed": 231, "survived": 306, "left": 0, "stay": 215, "right": 91, "pulses": 69710, "spikes_left": 188, "spikes_right": 0}
+{"arm": "eyes", "seed": 232, "survived": 113, "left": 1, "stay": 112, "right": 0, "pulses": 2977, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes", "seed": 233, "survived": 271, "left": 65, "stay": 206, "right": 0, "pulses": 51525, "spikes_left": 0, "spikes_right": 52}
+{"arm": "eyes", "seed": 234, "survived": 206, "left": 20, "stay": 186, "right": 0, "pulses": 17970, "spikes_left": 0, "spikes_right": 15}
+{"arm": "eyes", "seed": 235, "survived": 363, "left": 75, "stay": 288, "right": 0, "pulses": 59104, "spikes_left": 0, "spikes_right": 65}
+{"arm": "eyes", "seed": 236, "survived": 454, "left": 83, "stay": 371, "right": 0, "pulses": 65169, "spikes_left": 0, "spikes_right": 70}
+{"arm": "eyes", "seed": 237, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2976, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes", "seed": 238, "survived": 329, "left": 0, "stay": 251, "right": 78, "pulses": 74953, "spikes_left": 192, "spikes_right": 0}
+{"arm": "eyes", "seed": 239, "survived": 92, "left": 1, "stay": 91, "right": 0, "pulses": 3016, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes", "seed": 240, "survived": 92, "left": 1, "stay": 91, "right": 0, "pulses": 3196, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes", "seed": 241, "survived": 235, "left": 25, "stay": 209, "right": 1, "pulses": 25455, "spikes_left": 2, "spikes_right": 18}
+{"arm": "eyes", "seed": 242, "survived": 337, "left": 63, "stay": 274, "right": 0, "pulses": 85358, "spikes_left": 0, "spikes_right": 75}
+{"arm": "eyes", "seed": 243, "survived": 113, "left": 1, "stay": 112, "right": 0, "pulses": 3000, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes", "seed": 244, "survived": 167, "left": 0, "stay": 163, "right": 4, "pulses": 5109, "spikes_left": 10, "spikes_right": 0}
+{"arm": "eyes", "seed": 245, "survived": 266, "left": 0, "stay": 204, "right": 62, "pulses": 49620, "spikes_left": 131, "spikes_right": 0}
+{"arm": "eyes", "seed": 246, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2968, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes", "seed": 247, "survived": 358, "left": 55, "stay": 303, "right": 0, "pulses": 70031, "spikes_left": 0, "spikes_right": 68}
+{"arm": "eyes", "seed": 248, "survived": 113, "left": 1, "stay": 112, "right": 0, "pulses": 2996, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes", "seed": 249, "survived": 296, "left": 64, "stay": 232, "right": 0, "pulses": 60541, "spikes_left": 0, "spikes_right": 66}
+{"arm": "eyes", "seed": 250, "survived": 293, "left": 0, "stay": 204, "right": 89, "pulses": 61487, "spikes_left": 166, "spikes_right": 0}
+{"arm": "eyes_swapped", "seed": 201, "survived": 287, "left": 37, "stay": 223, "right": 27, "pulses": 81257, "spikes_left": 106, "spikes_right": 70}
+{"arm": "eyes_swapped", "seed": 202, "survived": 162, "left": 17, "stay": 127, "right": 18, "pulses": 45188, "spikes_left": 73, "spikes_right": 11}
+{"arm": "eyes_swapped", "seed": 203, "survived": 237, "left": 20, "stay": 196, "right": 21, "pulses": 42415, "spikes_left": 58, "spikes_right": 16}
+{"arm": "eyes_swapped", "seed": 204, "survived": 125, "left": 1, "stay": 117, "right": 7, "pulses": 10173, "spikes_left": 6, "spikes_right": 5}
+{"arm": "eyes_swapped", "seed": 205, "survived": 255, "left": 16, "stay": 206, "right": 33, "pulses": 78070, "spikes_left": 15, "spikes_right": 96}
+{"arm": "eyes_swapped", "seed": 206, "survived": 288, "left": 36, "stay": 199, "right": 53, "pulses": 93621, "spikes_left": 86, "spikes_right": 84}
+{"arm": "eyes_swapped", "seed": 207, "survived": 310, "left": 49, "stay": 227, "right": 34, "pulses": 94200, "spikes_left": 130, "spikes_right": 59}
+{"arm": "eyes_swapped", "seed": 208, "survived": 255, "left": 26, "stay": 203, "right": 26, "pulses": 50924, "spikes_left": 33, "spikes_right": 48}
+{"arm": "eyes_swapped", "seed": 209, "survived": 200, "left": 35, "stay": 127, "right": 38, "pulses": 120666, "spikes_left": 129, "spikes_right": 100}
+{"arm": "eyes_swapped", "seed": 210, "survived": 318, "left": 28, "stay": 248, "right": 42, "pulses": 75335, "spikes_left": 73, "spikes_right": 59}
+{"arm": "eyes_swapped", "seed": 211, "survived": 257, "left": 39, "stay": 178, "right": 40, "pulses": 108227, "spikes_left": 143, "spikes_right": 68}
+{"arm": "eyes_swapped", "seed": 212, "survived": 131, "left": 10, "stay": 110, "right": 11, "pulses": 24920, "spikes_left": 11, "spikes_right": 12}
+{"arm": "eyes_swapped", "seed": 213, "survived": 302, "left": 75, "stay": 174, "right": 53, "pulses": 344431, "spikes_left": 292, "spikes_right": 213}
+{"arm": "eyes_swapped", "seed": 214, "survived": 178, "left": 10, "stay": 145, "right": 23, "pulses": 60742, "spikes_left": 9, "spikes_right": 67}
+{"arm": "eyes_swapped", "seed": 215, "survived": 216, "left": 20, "stay": 176, "right": 20, "pulses": 45099, "spikes_left": 56, "spikes_right": 17}
+{"arm": "eyes_swapped", "seed": 216, "survived": 125, "left": 1, "stay": 117, "right": 7, "pulses": 10203, "spikes_left": 4, "spikes_right": 5}
+{"arm": "eyes_swapped", "seed": 217, "survived": 107, "left": 8, "stay": 91, "right": 8, "pulses": 26622, "spikes_left": 4, "spikes_right": 22}
+{"arm": "eyes_swapped", "seed": 218, "survived": 164, "left": 20, "stay": 121, "right": 23, "pulses": 126053, "spikes_left": 76, "spikes_right": 74}
+{"arm": "eyes_swapped", "seed": 219, "survived": 217, "left": 7, "stay": 204, "right": 6, "pulses": 16818, "spikes_left": 8, "spikes_right": 6}
+{"arm": "eyes_swapped", "seed": 220, "survived": 161, "left": 0, "stay": 160, "right": 1, "pulses": 3009, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 221, "survived": 116, "left": 13, "stay": 92, "right": 11, "pulses": 34473, "spikes_left": 69, "spikes_right": 5}
+{"arm": "eyes_swapped", "seed": 222, "survived": 215, "left": 30, "stay": 150, "right": 35, "pulses": 73730, "spikes_left": 60, "spikes_right": 49}
+{"arm": "eyes_swapped", "seed": 223, "survived": 179, "left": 19, "stay": 148, "right": 12, "pulses": 31107, "spikes_left": 49, "spikes_right": 11}
+{"arm": "eyes_swapped", "seed": 224, "survived": 247, "left": 32, "stay": 183, "right": 32, "pulses": 154076, "spikes_left": 147, "spikes_right": 75}
+{"arm": "eyes_swapped", "seed": 225, "survived": 283, "left": 59, "stay": 169, "right": 55, "pulses": 138230, "spikes_left": 153, "spikes_right": 114}
+{"arm": "eyes_swapped", "seed": 226, "survived": 307, "left": 54, "stay": 190, "right": 63, "pulses": 177418, "spikes_left": 171, "spikes_right": 137}
+{"arm": "eyes_swapped", "seed": 227, "survived": 161, "left": 20, "stay": 121, "right": 20, "pulses": 41354, "spikes_left": 30, "spikes_right": 46}
+{"arm": "eyes_swapped", "seed": 228, "survived": 284, "left": 30, "stay": 225, "right": 29, "pulses": 59770, "spikes_left": 77, "spikes_right": 39}
+{"arm": "eyes_swapped", "seed": 229, "survived": 119, "left": 0, "stay": 117, "right": 2, "pulses": 4412, "spikes_left": 0, "spikes_right": 2}
+{"arm": "eyes_swapped", "seed": 230, "survived": 112, "left": 8, "stay": 101, "right": 3, "pulses": 7646, "spikes_left": 2, "spikes_right": 3}
+{"arm": "eyes_swapped", "seed": 231, "survived": 242, "left": 35, "stay": 173, "right": 34, "pulses": 142673, "spikes_left": 106, "spikes_right": 137}
+{"arm": "eyes_swapped", "seed": 232, "survived": 113, "left": 0, "stay": 112, "right": 1, "pulses": 2977, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 233, "survived": 166, "left": 23, "stay": 109, "right": 34, "pulses": 57528, "spikes_left": 62, "spikes_right": 45}
+{"arm": "eyes_swapped", "seed": 234, "survived": 161, "left": 19, "stay": 122, "right": 20, "pulses": 42488, "spikes_left": 63, "spikes_right": 17}
+{"arm": "eyes_swapped", "seed": 235, "survived": 145, "left": 18, "stay": 116, "right": 11, "pulses": 37598, "spikes_left": 96, "spikes_right": 6}
+{"arm": "eyes_swapped", "seed": 236, "survived": 249, "left": 4, "stay": 240, "right": 5, "pulses": 9844, "spikes_left": 1, "spikes_right": 2}
+{"arm": "eyes_swapped", "seed": 237, "survived": 122, "left": 0, "stay": 121, "right": 1, "pulses": 2976, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 238, "survived": 288, "left": 25, "stay": 235, "right": 28, "pulses": 55225, "spikes_left": 26, "spikes_right": 54}
+{"arm": "eyes_swapped", "seed": 239, "survived": 92, "left": 0, "stay": 91, "right": 1, "pulses": 3016, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 240, "survived": 92, "left": 0, "stay": 91, "right": 1, "pulses": 3196, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 241, "survived": 225, "left": 20, "stay": 173, "right": 32, "pulses": 219109, "spikes_left": 97, "spikes_right": 112}
+{"arm": "eyes_swapped", "seed": 242, "survived": 137, "left": 7, "stay": 118, "right": 12, "pulses": 17768, "spikes_left": 7, "spikes_right": 6}
+{"arm": "eyes_swapped", "seed": 243, "survived": 113, "left": 0, "stay": 112, "right": 1, "pulses": 3000, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 244, "survived": 167, "left": 4, "stay": 163, "right": 0, "pulses": 3485, "spikes_left": 5, "spikes_right": 0}
+{"arm": "eyes_swapped", "seed": 245, "survived": 122, "left": 8, "stay": 103, "right": 11, "pulses": 34586, "spikes_left": 2, "spikes_right": 39}
+{"arm": "eyes_swapped", "seed": 246, "survived": 122, "left": 0, "stay": 121, "right": 1, "pulses": 2968, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 247, "survived": 161, "left": 1, "stay": 156, "right": 4, "pulses": 6291, "spikes_left": 4, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 248, "survived": 113, "left": 0, "stay": 112, "right": 1, "pulses": 2996, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_swapped", "seed": 249, "survived": 133, "left": 15, "stay": 107, "right": 11, "pulses": 37914, "spikes_left": 65, "spikes_right": 6}
+{"arm": "eyes_swapped", "seed": 250, "survived": 216, "left": 50, "stay": 133, "right": 33, "pulses": 96183, "spikes_left": 123, "spikes_right": 76}
+{"arm": "eyes_shuffled", "seed": 201, "survived": 291, "left": 0, "stay": 291, "right": 0, "pulses": 45926, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 202, "survived": 152, "left": 0, "stay": 152, "right": 0, "pulses": 23384, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 203, "survived": 156, "left": 0, "stay": 156, "right": 0, "pulses": 10978, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 204, "survived": 125, "left": 0, "stay": 125, "right": 0, "pulses": 8670, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 205, "survived": 177, "left": 0, "stay": 177, "right": 0, "pulses": 19388, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 206, "survived": 121, "left": 0, "stay": 121, "right": 0, "pulses": 7266, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 207, "survived": 241, "left": 4, "stay": 237, "right": 0, "pulses": 24053, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_shuffled", "seed": 208, "survived": 231, "left": 0, "stay": 231, "right": 0, "pulses": 23187, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 209, "survived": 109, "left": 0, "stay": 109, "right": 0, "pulses": 8095, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 210, "survived": 252, "left": 0, "stay": 252, "right": 0, "pulses": 42529, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 211, "survived": 175, "left": 0, "stay": 175, "right": 0, "pulses": 22299, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 212, "survived": 131, "left": 0, "stay": 131, "right": 0, "pulses": 20293, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 213, "survived": 204, "left": 0, "stay": 204, "right": 0, "pulses": 30155, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 214, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 18019, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 215, "survived": 138, "left": 0, "stay": 138, "right": 0, "pulses": 11001, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 216, "survived": 125, "left": 0, "stay": 125, "right": 0, "pulses": 8654, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 217, "survived": 104, "left": 0, "stay": 101, "right": 3, "pulses": 26208, "spikes_left": 1, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 218, "survived": 126, "left": 0, "stay": 126, "right": 0, "pulses": 11949, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 219, "survived": 216, "left": 0, "stay": 216, "right": 0, "pulses": 18531, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 220, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 3009, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 221, "survived": 105, "left": 0, "stay": 105, "right": 0, "pulses": 11493, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 222, "survived": 217, "left": 0, "stay": 210, "right": 7, "pulses": 76580, "spikes_left": 2, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 223, "survived": 179, "left": 0, "stay": 179, "right": 0, "pulses": 27333, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 224, "survived": 138, "left": 0, "stay": 138, "right": 0, "pulses": 14076, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 225, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 7174, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 226, "survived": 189, "left": 0, "stay": 189, "right": 0, "pulses": 28523, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 227, "survived": 100, "left": 0, "stay": 100, "right": 0, "pulses": 7232, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 228, "survived": 135, "left": 0, "stay": 135, "right": 0, "pulses": 10923, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 229, "survived": 119, "left": 0, "stay": 119, "right": 0, "pulses": 4686, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 230, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 7895, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 231, "survived": 175, "left": 4, "stay": 171, "right": 0, "pulses": 25598, "spikes_left": 0, "spikes_right": 1}
+{"arm": "eyes_shuffled", "seed": 232, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 2977, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 233, "survived": 105, "left": 0, "stay": 105, "right": 0, "pulses": 10999, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 234, "survived": 129, "left": 0, "stay": 129, "right": 0, "pulses": 10981, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 235, "survived": 129, "left": 0, "stay": 129, "right": 0, "pulses": 11429, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 236, "survived": 249, "left": 0, "stay": 249, "right": 0, "pulses": 14169, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 237, "survived": 122, "left": 0, "stay": 122, "right": 0, "pulses": 2976, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 238, "survived": 232, "left": 0, "stay": 232, "right": 0, "pulses": 24039, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 239, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 3016, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 240, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 3196, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 241, "survived": 150, "left": 0, "stay": 150, "right": 0, "pulses": 14745, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 242, "survived": 137, "left": 0, "stay": 137, "right": 0, "pulses": 15292, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 243, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 3000, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 244, "survived": 167, "left": 0, "stay": 167, "right": 0, "pulses": 4032, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 245, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 7889, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 246, "survived": 122, "left": 0, "stay": 122, "right": 0, "pulses": 2968, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 247, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 9366, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 248, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 2996, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 249, "survived": 120, "left": 0, "stay": 120, "right": 0, "pulses": 12215, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes_shuffled", "seed": 250, "survived": 127, "left": 0, "stay": 127, "right": 0, "pulses": 25914, "spikes_left": 0, "spikes_right": 0}
+{"arm": "eyes", "seed": 6001, "survived": 375, "left": 61, "stay": 314, "right": 0, "pulses": 56939, "spikes_left": 0, "spikes_right": 63, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [234, 1], [269, 1], [304, 1], [339, 1], [374, -1]]}
+{"arm": "eyes", "seed": 6002, "survived": 249, "left": 76, "stay": 173, "right": 0, "pulses": 68962, "spikes_left": 0, "spikes_right": 80, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [103, -1], [138, 1], [173, 1], [208, 1], [243, 1], [248, -1]]}
+{"arm": "eyes", "seed": 6003, "survived": 379, "left": 73, "stay": 306, "right": 0, "pulses": 70337, "spikes_left": 0, "spikes_right": 84, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [235, -1], [270, 1], [305, 1], [340, 1], [375, 1], [378, -1]]}
+{"arm": "eyes", "seed": 6004, "survived": 283, "left": 0, "stay": 205, "right": 78, "pulses": 68865, "spikes_left": 194, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [180, -1], [215, 1], [250, 1], [282, -1]]}
+{"arm": "eyes", "seed": 6005, "survived": 394, "left": 47, "stay": 347, "right": 0, "pulses": 36436, "spikes_left": 0, "spikes_right": 32, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [234, 1], [269, 1], [304, 1], [339, 1], [374, 1], [393, -1]]}
+{"arm": "eyes", "seed": 6006, "survived": 395, "left": 58, "stay": 337, "right": 0, "pulses": 57143, "spikes_left": 0, "spikes_right": 59, "hits": 3, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [175, -1], [210, 1], [245, 1], [280, 1], [315, 1], [321, -1], [356, 1], [391, 1], [394, -1]]}
+{"arm": "eyes", "seed": 6007, "survived": 306, "left": 0, "stay": 230, "right": 76, "pulses": 53352, "spikes_left": 119, "spikes_right": 0, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [305, -1]]}
+{"arm": "eyes", "seed": 6008, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2981, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]]}
+{"arm": "eyes", "seed": 6009, "survived": 316, "left": 19, "stay": 294, "right": 3, "pulses": 27868, "spikes_left": 10, "spikes_right": 17, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [130, -1], [165, 1], [200, 1], [235, 1], [270, 1], [305, 1], [315, -1]]}
+{"arm": "eyes", "seed": 6010, "survived": 370, "left": 66, "stay": 304, "right": 0, "pulses": 57970, "spikes_left": 0, "spikes_right": 64, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [280, -1], [315, 1], [350, 1], [369, -1]]}
+{"arm": "eyes", "seed": 6011, "survived": 313, "left": 57, "stay": 256, "right": 0, "pulses": 60757, "spikes_left": 0, "spikes_right": 75, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [312, -1]]}
+{"arm": "eyes", "seed": 6012, "survived": 381, "left": 90, "stay": 291, "right": 0, "pulses": 75584, "spikes_left": 0, "spikes_right": 77, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [342, -1], [377, 1], [380, -1]]}
+{"arm": "eyes", "seed": 6013, "survived": 315, "left": 0, "stay": 204, "right": 111, "pulses": 81118, "spikes_left": 233, "spikes_right": 0, "hits": 3, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, -1], [292, -1], [314, -1]]}
+{"arm": "eyes", "seed": 6014, "survived": 322, "left": 52, "stay": 270, "right": 0, "pulses": 52789, "spikes_left": 0, "spikes_right": 52, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [109, -1], [144, 1], [179, 1], [214, 1], [249, 1], [284, 1], [319, 1], [321, -1]]}
+{"arm": "eyes", "seed": 6015, "survived": 313, "left": 0, "stay": 229, "right": 84, "pulses": 52458, "spikes_left": 134, "spikes_right": 0, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [312, -1]]}
+{"arm": "eyes", "seed": 6016, "survived": 419, "left": 84, "stay": 335, "right": 0, "pulses": 93060, "spikes_left": 0, "spikes_right": 143, "hits": 2, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [349, 1], [355, -1], [390, 1], [418, -1]]}
+{"arm": "eyes", "seed": 6017, "survived": 258, "left": 0, "stay": 193, "right": 65, "pulses": 58154, "spikes_left": 160, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [252, -1], [257, -1]]}
+{"arm": "eyes", "seed": 6018, "survived": 276, "left": 0, "stay": 212, "right": 64, "pulses": 44670, "spikes_left": 105, "spikes_right": 0, "hits": 1, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [275, -1]]}
+{"arm": "eyes", "seed": 6019, "survived": 187, "left": 22, "stay": 165, "right": 0, "pulses": 25268, "spikes_left": 0, "spikes_right": 18, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [106, -1], [141, 1], [176, 1], [186, -1]]}
+{"arm": "eyes", "seed": 6020, "survived": 263, "left": 0, "stay": 196, "right": 67, "pulses": 63840, "spikes_left": 144, "spikes_right": 0, "hits": 1, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [262, -1]]}
+{"arm": "eyes", "seed": 6021, "survived": 128, "left": 1, "stay": 127, "right": 0, "pulses": 2967, "spikes_left": 0, "spikes_right": 2, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [127, -1]]}
+{"arm": "eyes", "seed": 6022, "survived": 406, "left": 64, "stay": 342, "right": 0, "pulses": 74788, "spikes_left": 0, "spikes_right": 75, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [339, -1], [374, 1], [405, -1]]}
+{"arm": "eyes", "seed": 6023, "survived": 185, "left": 1, "stay": 184, "right": 0, "pulses": 3008, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [184, -1]]}
+{"arm": "eyes", "seed": 6024, "survived": 337, "left": 79, "stay": 258, "right": 0, "pulses": 71583, "spikes_left": 0, "spikes_right": 81, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [118, -1], [153, 1], [188, 1], [223, 1], [258, 1], [293, 1], [328, 1], [336, -1]]}
+{"arm": "eyes", "seed": 6025, "survived": 446, "left": 53, "stay": 393, "right": 0, "pulses": 54846, "spikes_left": 0, "spikes_right": 63, "hits": 1, "goods": 12, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [349, 1], [384, 1], [419, 1], [445, -1]]}
+{"arm": "eyes", "seed": 6026, "survived": 305, "left": 55, "stay": 250, "right": 0, "pulses": 49523, "spikes_left": 0, "spikes_right": 51, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [142, -1], [177, 1], [212, 1], [247, 1], [282, 1], [304, -1]]}
+{"arm": "eyes", "seed": 6027, "survived": 230, "left": 0, "stay": 181, "right": 49, "pulses": 29795, "spikes_left": 67, "spikes_right": 0, "hits": 1, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [229, -1]]}
+{"arm": "eyes", "seed": 6028, "survived": 214, "left": 20, "stay": 193, "right": 1, "pulses": 14372, "spikes_left": 1, "spikes_right": 11, "hits": 1, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [213, -1]]}
+{"arm": "eyes", "seed": 6029, "survived": 422, "left": 62, "stay": 360, "right": 0, "pulses": 64115, "spikes_left": 0, "spikes_right": 63, "hits": 3, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [151, -1], [186, 1], [221, 1], [256, 1], [291, 1], [315, -1], [350, 1], [385, 1], [420, 1], [421, -1]]}
+{"arm": "eyes", "seed": 6030, "survived": 282, "left": 0, "stay": 220, "right": 62, "pulses": 54439, "spikes_left": 120, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [262, -1], [281, -1]]}
+{"arm": "eyes_rstdp", "seed": 6001, "survived": 375, "left": 62, "stay": 313, "right": 0, "pulses": 57114, "spikes_left": 0, "spikes_right": 69, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [234, 1], [269, 1], [304, 1], [339, 1], [374, -1]], "phase": "train", "game": 0}
+{"arm": "eyes_rstdp", "seed": 6002, "survived": 249, "left": 76, "stay": 173, "right": 0, "pulses": 72567, "spikes_left": 0, "spikes_right": 78, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [103, -1], [138, 1], [173, 1], [208, 1], [243, 1], [248, -1]], "phase": "train", "game": 1}
+{"arm": "eyes_rstdp", "seed": 6003, "survived": 379, "left": 70, "stay": 309, "right": 0, "pulses": 79569, "spikes_left": 0, "spikes_right": 76, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [235, -1], [270, 1], [305, 1], [340, 1], [375, 1], [378, -1]], "phase": "train", "game": 2}
+{"arm": "eyes_rstdp", "seed": 6004, "survived": 283, "left": 0, "stay": 207, "right": 76, "pulses": 68410, "spikes_left": 185, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [180, -1], [215, 1], [250, 1], [282, -1]], "phase": "train", "game": 3}
+{"arm": "eyes_rstdp", "seed": 6005, "survived": 230, "left": 1, "stay": 229, "right": 0, "pulses": 18350, "spikes_left": 0, "spikes_right": 1, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [229, -1]], "phase": "train", "game": 4}
+{"arm": "eyes_rstdp", "seed": 6006, "survived": 395, "left": 53, "stay": 342, "right": 0, "pulses": 72184, "spikes_left": 0, "spikes_right": 47, "hits": 3, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [175, -1], [210, 1], [245, 1], [280, 1], [315, 1], [321, -1], [356, 1], [391, 1], [394, -1]], "phase": "train", "game": 5}
+{"arm": "eyes_rstdp", "seed": 6007, "survived": 308, "left": 0, "stay": 231, "right": 77, "pulses": 61660, "spikes_left": 133, "spikes_right": 0, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [307, -1]], "phase": "train", "game": 6}
+{"arm": "eyes_rstdp", "seed": 6008, "survived": 122, "left": 0, "stay": 122, "right": 0, "pulses": 2981, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "train", "game": 7}
+{"arm": "eyes_rstdp", "seed": 6009, "survived": 183, "left": 1, "stay": 182, "right": 0, "pulses": 15263, "spikes_left": 0, "spikes_right": 2, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [130, -1], [165, 1], [182, -1]], "phase": "train", "game": 8}
+{"arm": "eyes_rstdp", "seed": 6010, "survived": 283, "left": 22, "stay": 261, "right": 0, "pulses": 38113, "spikes_left": 0, "spikes_right": 19, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [234, 1], [269, 1], [282, -1]], "phase": "train", "game": 9}
+{"arm": "eyes_rstdp", "seed": 6011, "survived": 120, "left": 2, "stay": 118, "right": 0, "pulses": 12693, "spikes_left": 0, "spikes_right": 3, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [119, -1]], "phase": "train", "game": 10}
+{"arm": "eyes_rstdp", "seed": 6012, "survived": 344, "left": 45, "stay": 299, "right": 0, "pulses": 87541, "spikes_left": 0, "spikes_right": 42, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [128, -1], [163, 1], [198, 1], [233, 1], [268, 1], [303, 1], [338, 1], [343, -1]], "phase": "train", "game": 11}
+{"arm": "eyes_rstdp", "seed": 6013, "survived": 315, "left": 0, "stay": 215, "right": 100, "pulses": 107512, "spikes_left": 235, "spikes_right": 0, "hits": 3, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [280, -1], [290, -1], [314, -1]], "phase": "train", "game": 12}
+{"arm": "eyes_rstdp", "seed": 6014, "survived": 170, "left": 0, "stay": 170, "right": 0, "pulses": 16939, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [109, -1], [144, 1], [169, -1]], "phase": "train", "game": 13}
+{"arm": "eyes_rstdp", "seed": 6015, "survived": 205, "left": 0, "stay": 202, "right": 3, "pulses": 8200, "spikes_left": 3, "spikes_right": 0, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [204, -1]], "phase": "train", "game": 14}
+{"arm": "eyes_rstdp", "seed": 6016, "survived": 422, "left": 57, "stay": 365, "right": 0, "pulses": 72878, "spikes_left": 0, "spikes_right": 58, "hits": 2, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [116, -1], [151, 1], [186, 1], [221, 1], [256, 1], [291, 1], [326, 1], [361, 1], [396, 1], [421, -1]], "phase": "train", "game": 15}
+{"arm": "eyes_rstdp", "seed": 6017, "survived": 325, "left": 0, "stay": 268, "right": 57, "pulses": 73910, "spikes_left": 30, "spikes_right": 0, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [135, -1], [170, 1], [205, 1], [240, 1], [275, 1], [310, 1], [324, -1]], "phase": "train", "game": 16}
+{"arm": "eyes_rstdp", "seed": 6018, "survived": 133, "left": 0, "stay": 133, "right": 0, "pulses": 7483, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [132, -1]], "phase": "train", "game": 17}
+{"arm": "eyes_rstdp", "seed": 6019, "survived": 156, "left": 0, "stay": 156, "right": 0, "pulses": 18190, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [106, -1], [141, 1], [155, -1]], "phase": "train", "game": 18}
+{"arm": "eyes_rstdp", "seed": 6020, "survived": 121, "left": 0, "stay": 121, "right": 0, "pulses": 7212, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [120, -1]], "phase": "train", "game": 19}
+{"arm": "eyes_rstdp", "seed": 6021, "survived": 128, "left": 0, "stay": 128, "right": 0, "pulses": 2967, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [127, -1]], "phase": "train", "game": 20}
+{"arm": "eyes_rstdp", "seed": 6022, "survived": 204, "left": 11, "stay": 193, "right": 0, "pulses": 44182, "spikes_left": 0, "spikes_right": 7, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [125, -1], [160, 1], [195, 1], [203, -1]], "phase": "train", "game": 21}
+{"arm": "eyes_rstdp", "seed": 6023, "survived": 185, "left": 0, "stay": 185, "right": 0, "pulses": 3008, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [184, -1]], "phase": "train", "game": 22}
+{"arm": "eyes_rstdp", "seed": 6024, "survived": 170, "left": 0, "stay": 170, "right": 0, "pulses": 20954, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [118, -1], [153, 1], [169, -1]], "phase": "train", "game": 23}
+{"arm": "eyes_rstdp", "seed": 6025, "survived": 111, "left": 0, "stay": 111, "right": 0, "pulses": 10903, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [110, -1]], "phase": "train", "game": 24}
+{"arm": "eyes_rstdp", "seed": 6026, "survived": 179, "left": 0, "stay": 179, "right": 0, "pulses": 16022, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [142, -1], [177, 1], [178, -1]], "phase": "train", "game": 25}
+{"arm": "eyes_rstdp", "seed": 6027, "survived": 100, "left": 0, "stay": 100, "right": 0, "pulses": 7656, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [99, -1]], "phase": "train", "game": 26}
+{"arm": "eyes_rstdp", "seed": 6028, "survived": 117, "left": 0, "stay": 117, "right": 0, "pulses": 10916, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [116, -1]], "phase": "train", "game": 27}
+{"arm": "eyes_rstdp", "seed": 6029, "survived": 203, "left": 0, "stay": 203, "right": 0, "pulses": 26112, "spikes_left": 0, "spikes_right": 0, "hits": 3, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [151, -1], [186, 1], [197, -1], [202, -1]], "phase": "train", "game": 28}
+{"arm": "eyes_rstdp", "seed": 6030, "survived": 157, "left": 0, "stay": 156, "right": 1, "pulses": 26067, "spikes_left": 2, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [120, -1], [155, 1], [156, -1]], "phase": "train", "game": 29}
+{"arm": "eyes_rstdp", "seed": 201, "survived": 292, "left": 0, "stay": 282, "right": 10, "pulses": 47945, "spikes_left": 13, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [159, -1], [194, 1], [229, 1], [264, 1], [291, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 202, "survived": 152, "left": 0, "stay": 152, "right": 0, "pulses": 23384, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [109, -1], [144, 1], [151, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 203, "survived": 156, "left": 0, "stay": 156, "right": 0, "pulses": 10978, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [155, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 204, "survived": 125, "left": 0, "stay": 125, "right": 0, "pulses": 8670, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [124, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 205, "survived": 177, "left": 0, "stay": 176, "right": 1, "pulses": 19388, "spikes_left": 1, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [168, -1], [176, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 206, "survived": 121, "left": 0, "stay": 121, "right": 0, "pulses": 7266, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [120, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 207, "survived": 429, "left": 0, "stay": 387, "right": 42, "pulses": 87114, "spikes_left": 48, "spikes_right": 0, "hits": 2, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [198, -1], [233, 1], [268, 1], [303, 1], [338, 1], [373, 1], [408, 1], [428, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 208, "survived": 231, "left": 0, "stay": 231, "right": 0, "pulses": 23187, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [108, -1], [143, 1], [178, 1], [213, 1], [230, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 209, "survived": 109, "left": 0, "stay": 109, "right": 0, "pulses": 8095, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [108, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 210, "survived": 324, "left": 12, "stay": 312, "right": 0, "pulses": 49032, "spikes_left": 0, "spikes_right": 10, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [179, -1], [214, 1], [249, 1], [284, 1], [319, 1], [323, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 211, "survived": 175, "left": 0, "stay": 175, "right": 0, "pulses": 22299, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [164, -1], [174, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 212, "survived": 131, "left": 0, "stay": 131, "right": 0, "pulses": 20293, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [111, -1], [130, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 213, "survived": 376, "left": 0, "stay": 326, "right": 50, "pulses": 100998, "spikes_left": 41, "spikes_right": 0, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [153, -1], [188, 1], [223, 1], [258, 1], [293, 1], [328, 1], [363, 1], [375, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 214, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 18019, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 3, "events": [[34, 1], [69, 1], [91, -1], [126, 1], [160, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 215, "survived": 138, "left": 0, "stay": 138, "right": 0, "pulses": 11001, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [137, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 216, "survived": 125, "left": 0, "stay": 125, "right": 0, "pulses": 8654, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [124, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 217, "survived": 104, "left": 0, "stay": 104, "right": 0, "pulses": 25699, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 2, "events": [[34, 1], [69, 1], [99, -1], [103, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 218, "survived": 126, "left": 0, "stay": 126, "right": 0, "pulses": 11949, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 2, "events": [[34, 1], [69, 1], [91, -1], [125, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 219, "survived": 216, "left": 0, "stay": 216, "right": 0, "pulses": 18531, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [148, -1], [183, 1], [215, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 220, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 3009, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [160, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 221, "survived": 105, "left": 0, "stay": 105, "right": 0, "pulses": 11493, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [104, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 222, "survived": 285, "left": 22, "stay": 263, "right": 0, "pulses": 70333, "spikes_left": 0, "spikes_right": 12, "hits": 3, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [134, -1], [169, 1], [174, -1], [209, 1], [244, 1], [279, 1], [284, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 223, "survived": 179, "left": 0, "stay": 179, "right": 0, "pulses": 27333, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [101, -1], [136, 1], [171, 1], [178, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 224, "survived": 138, "left": 0, "stay": 138, "right": 0, "pulses": 14076, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [115, -1], [137, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 225, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 7174, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [111, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 226, "survived": 189, "left": 0, "stay": 189, "right": 0, "pulses": 28523, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [158, -1], [188, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 227, "survived": 100, "left": 0, "stay": 100, "right": 0, "pulses": 7232, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [99, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 228, "survived": 135, "left": 0, "stay": 135, "right": 0, "pulses": 10923, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [134, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 229, "survived": 119, "left": 0, "stay": 119, "right": 0, "pulses": 4686, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [118, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 230, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 7895, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [111, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 231, "survived": 384, "left": 0, "stay": 307, "right": 77, "pulses": 130550, "spikes_left": 71, "spikes_right": 0, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [144, -1], [179, 1], [214, 1], [249, 1], [284, 1], [319, 1], [354, 1], [383, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 232, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 2977, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 233, "survived": 105, "left": 0, "stay": 105, "right": 0, "pulses": 10999, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [104, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 234, "survived": 129, "left": 0, "stay": 129, "right": 0, "pulses": 10981, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [128, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 235, "survived": 129, "left": 0, "stay": 129, "right": 0, "pulses": 11429, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [128, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 236, "survived": 249, "left": 0, "stay": 249, "right": 0, "pulses": 14169, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [223, -1], [248, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 237, "survived": 122, "left": 0, "stay": 122, "right": 0, "pulses": 2976, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 238, "survived": 232, "left": 0, "stay": 232, "right": 0, "pulses": 24039, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [162, -1], [197, 1], [231, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 239, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 3016, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [91, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 240, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 3196, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [91, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 241, "survived": 150, "left": 0, "stay": 150, "right": 0, "pulses": 14745, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 3, "events": [[34, 1], [69, 1], [100, -1], [135, 1], [149, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 242, "survived": 137, "left": 0, "stay": 137, "right": 0, "pulses": 15292, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1], [136, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 243, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 3000, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 244, "survived": 167, "left": 0, "stay": 167, "right": 0, "pulses": 4032, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [166, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 245, "survived": 112, "left": 0, "stay": 112, "right": 0, "pulses": 7889, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [111, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 246, "survived": 122, "left": 0, "stay": 122, "right": 0, "pulses": 2968, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 247, "survived": 161, "left": 0, "stay": 161, "right": 0, "pulses": 9366, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [160, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 248, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 2996, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 249, "survived": 120, "left": 0, "stay": 120, "right": 0, "pulses": 12215, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [119, -1]], "phase": "test"}
+{"arm": "eyes_rstdp", "seed": 250, "survived": 127, "left": 0, "stay": 126, "right": 1, "pulses": 25914, "spikes_left": 1, "spikes_right": 0, "hits": 2, "goods": 2, "events": [[34, 1], [69, 1], [96, -1], [126, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 6001, "survived": 375, "left": 60, "stay": 315, "right": 0, "pulses": 58343, "spikes_left": 0, "spikes_right": 59, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [234, 1], [269, 1], [304, 1], [339, 1], [374, -1]], "phase": "train", "game": 0}
+{"arm": "eyes_rstdp_sham", "seed": 6002, "survived": 266, "left": 90, "stay": 176, "right": 0, "pulses": 96088, "spikes_left": 0, "spikes_right": 104, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [103, -1], [138, 1], [173, 1], [208, 1], [243, 1], [265, -1]], "phase": "train", "game": 1}
+{"arm": "eyes_rstdp_sham", "seed": 6003, "survived": 379, "left": 63, "stay": 316, "right": 0, "pulses": 87361, "spikes_left": 0, "spikes_right": 89, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [235, -1], [270, 1], [305, 1], [340, 1], [375, 1], [378, -1]], "phase": "train", "game": 2}
+{"arm": "eyes_rstdp_sham", "seed": 6004, "survived": 282, "left": 0, "stay": 205, "right": 77, "pulses": 78327, "spikes_left": 202, "spikes_right": 0, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [281, -1]], "phase": "train", "game": 3}
+{"arm": "eyes_rstdp_sham", "seed": 6005, "survived": 393, "left": 32, "stay": 361, "right": 0, "pulses": 41796, "spikes_left": 0, "spikes_right": 18, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [234, 1], [269, 1], [304, 1], [339, 1], [374, 1], [392, -1]], "phase": "train", "game": 4}
+{"arm": "eyes_rstdp_sham", "seed": 6006, "survived": 395, "left": 51, "stay": 344, "right": 0, "pulses": 70390, "spikes_left": 0, "spikes_right": 52, "hits": 3, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [175, -1], [210, 1], [245, 1], [280, 1], [315, 1], [320, -1], [355, 1], [390, 1], [394, -1]], "phase": "train", "game": 5}
+{"arm": "eyes_rstdp_sham", "seed": 6007, "survived": 340, "left": 0, "stay": 269, "right": 71, "pulses": 69548, "spikes_left": 85, "spikes_right": 0, "hits": 1, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [339, -1]], "phase": "train", "game": 6}
+{"arm": "eyes_rstdp_sham", "seed": 6008, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2981, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "train", "game": 7}
+{"arm": "eyes_rstdp_sham", "seed": 6009, "survived": 316, "left": 17, "stay": 296, "right": 3, "pulses": 27629, "spikes_left": 7, "spikes_right": 13, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [130, -1], [165, 1], [200, 1], [235, 1], [270, 1], [305, 1], [315, -1]], "phase": "train", "game": 8}
+{"arm": "eyes_rstdp_sham", "seed": 6010, "survived": 373, "left": 56, "stay": 317, "right": 0, "pulses": 67352, "spikes_left": 0, "spikes_right": 46, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [280, -1], [315, 1], [350, 1], [372, -1]], "phase": "train", "game": 9}
+{"arm": "eyes_rstdp_sham", "seed": 6011, "survived": 205, "left": 27, "stay": 178, "right": 0, "pulses": 49950, "spikes_left": 0, "spikes_right": 39, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [204, -1]], "phase": "train", "game": 10}
+{"arm": "eyes_rstdp_sham", "seed": 6012, "survived": 380, "left": 72, "stay": 308, "right": 0, "pulses": 114455, "spikes_left": 0, "spikes_right": 82, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [343, -1], [378, 1], [379, -1]], "phase": "train", "game": 11}
+{"arm": "eyes_rstdp_sham", "seed": 6013, "survived": 415, "left": 0, "stay": 348, "right": 67, "pulses": 117650, "spikes_left": 93, "spikes_right": 0, "hits": 3, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [228, -1], [263, 1], [298, 1], [333, 1], [368, 1], [378, -1], [413, 1], [414, -1]], "phase": "train", "game": 12}
+{"arm": "eyes_rstdp_sham", "seed": 6014, "survived": 251, "left": 23, "stay": 228, "right": 0, "pulses": 44549, "spikes_left": 0, "spikes_right": 14, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [109, -1], [144, 1], [179, 1], [214, 1], [249, 1], [250, -1]], "phase": "train", "game": 13}
+{"arm": "eyes_rstdp_sham", "seed": 6015, "survived": 205, "left": 0, "stay": 201, "right": 4, "pulses": 8187, "spikes_left": 9, "spikes_right": 0, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [204, -1]], "phase": "train", "game": 14}
+{"arm": "eyes_rstdp_sham", "seed": 6016, "survived": 313, "left": 36, "stay": 277, "right": 0, "pulses": 71421, "spikes_left": 0, "spikes_right": 52, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [225, -1], [260, 1], [295, 1], [312, -1]], "phase": "train", "game": 15}
+{"arm": "eyes_rstdp_sham", "seed": 6017, "survived": 394, "left": 0, "stay": 328, "right": 66, "pulses": 121477, "spikes_left": 66, "spikes_right": 0, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [135, -1], [170, 1], [205, 1], [240, 1], [275, 1], [310, 1], [345, 1], [380, 1], [393, -1]], "phase": "train", "game": 16}
+{"arm": "eyes_rstdp_sham", "seed": 6018, "survived": 133, "left": 0, "stay": 131, "right": 2, "pulses": 7425, "spikes_left": 5, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [132, -1]], "phase": "train", "game": 17}
+{"arm": "eyes_rstdp_sham", "seed": 6019, "survived": 188, "left": 12, "stay": 175, "right": 1, "pulses": 25280, "spikes_left": 1, "spikes_right": 8, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [106, -1], [141, 1], [176, 1], [187, -1]], "phase": "train", "game": 18}
+{"arm": "eyes_rstdp_sham", "seed": 6020, "survived": 121, "left": 0, "stay": 119, "right": 2, "pulses": 7165, "spikes_left": 4, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [120, -1]], "phase": "train", "game": 19}
+{"arm": "eyes_rstdp_sham", "seed": 6021, "survived": 128, "left": 1, "stay": 127, "right": 0, "pulses": 2967, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [127, -1]], "phase": "train", "game": 20}
+{"arm": "eyes_rstdp_sham", "seed": 6022, "survived": 204, "left": 16, "stay": 188, "right": 0, "pulses": 36675, "spikes_left": 0, "spikes_right": 17, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [125, -1], [160, 1], [195, 1], [203, -1]], "phase": "train", "game": 21}
+{"arm": "eyes_rstdp_sham", "seed": 6023, "survived": 185, "left": 1, "stay": 184, "right": 0, "pulses": 3008, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [184, -1]], "phase": "train", "game": 22}
+{"arm": "eyes_rstdp_sham", "seed": 6024, "survived": 330, "left": 34, "stay": 296, "right": 0, "pulses": 85599, "spikes_left": 0, "spikes_right": 25, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [118, -1], [153, 1], [188, 1], [223, 1], [258, 1], [293, 1], [328, 1], [329, -1]], "phase": "train", "game": 23}
+{"arm": "eyes_rstdp_sham", "seed": 6025, "survived": 111, "left": 3, "stay": 108, "right": 0, "pulses": 10479, "spikes_left": 0, "spikes_right": 4, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [110, -1]], "phase": "train", "game": 24}
+{"arm": "eyes_rstdp_sham", "seed": 6026, "survived": 242, "left": 17, "stay": 225, "right": 0, "pulses": 41097, "spikes_left": 0, "spikes_right": 9, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [142, -1], [177, 1], [212, 1], [241, -1]], "phase": "train", "game": 25}
+{"arm": "eyes_rstdp_sham", "seed": 6027, "survived": 100, "left": 0, "stay": 97, "right": 3, "pulses": 7856, "spikes_left": 5, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [99, -1]], "phase": "train", "game": 26}
+{"arm": "eyes_rstdp_sham", "seed": 6028, "survived": 119, "left": 7, "stay": 112, "right": 0, "pulses": 14325, "spikes_left": 0, "spikes_right": 8, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [118, -1]], "phase": "train", "game": 27}
+{"arm": "eyes_rstdp_sham", "seed": 6029, "survived": 405, "left": 18, "stay": 376, "right": 11, "pulses": 71741, "spikes_left": 25, "spikes_right": 7, "hits": 3, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [151, -1], [186, 1], [221, 1], [256, 1], [291, 1], [316, -1], [351, 1], [386, 1], [404, -1]], "phase": "train", "game": 28}
+{"arm": "eyes_rstdp_sham", "seed": 6030, "survived": 345, "left": 0, "stay": 303, "right": 42, "pulses": 102109, "spikes_left": 51, "spikes_right": 0, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [120, -1], [155, 1], [190, 1], [225, 1], [260, 1], [295, 1], [330, 1], [344, -1]], "phase": "train", "game": 29}
+{"arm": "eyes_rstdp_sham", "seed": 201, "survived": 292, "left": 0, "stay": 274, "right": 18, "pulses": 32316, "spikes_left": 24, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [159, -1], [194, 1], [229, 1], [264, 1], [291, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 202, "survived": 242, "left": 12, "stay": 230, "right": 0, "pulses": 31017, "spikes_left": 0, "spikes_right": 4, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [109, -1], [144, 1], [179, 1], [214, 1], [241, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 203, "survived": 156, "left": 3, "stay": 153, "right": 0, "pulses": 10508, "spikes_left": 0, "spikes_right": 3, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [155, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 204, "survived": 125, "left": 1, "stay": 124, "right": 0, "pulses": 8670, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [124, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 205, "survived": 258, "left": 0, "stay": 237, "right": 21, "pulses": 46390, "spikes_left": 47, "spikes_right": 0, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [168, -1], [203, 1], [238, 1], [257, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 206, "survived": 121, "left": 0, "stay": 117, "right": 4, "pulses": 7425, "spikes_left": 10, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [120, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 207, "survived": 427, "left": 0, "stay": 390, "right": 37, "pulses": 84504, "spikes_left": 51, "spikes_right": 0, "hits": 2, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [198, -1], [233, 1], [268, 1], [303, 1], [338, 1], [373, 1], [408, 1], [426, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 208, "survived": 232, "left": 0, "stay": 220, "right": 12, "pulses": 24034, "spikes_left": 23, "spikes_right": 0, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [108, -1], [143, 1], [178, 1], [213, 1], [231, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 209, "survived": 109, "left": 0, "stay": 106, "right": 3, "pulses": 8303, "spikes_left": 6, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [108, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 210, "survived": 323, "left": 12, "stay": 311, "right": 0, "pulses": 42379, "spikes_left": 0, "spikes_right": 16, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [179, -1], [214, 1], [249, 1], [284, 1], [319, 1], [322, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 211, "survived": 446, "left": 45, "stay": 401, "right": 0, "pulses": 112085, "spikes_left": 0, "spikes_right": 54, "hits": 2, "goods": 12, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [164, -1], [199, 1], [234, 1], [269, 1], [304, 1], [339, 1], [374, 1], [409, 1], [444, 1], [445, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 212, "survived": 219, "left": 2, "stay": 200, "right": 17, "pulses": 50782, "spikes_left": 27, "spikes_right": 2, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [111, -1], [146, 1], [181, 1], [216, 1], [218, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 213, "survived": 230, "left": 0, "stay": 219, "right": 11, "pulses": 28415, "spikes_left": 20, "spikes_right": 0, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [153, -1], [188, 1], [223, 1], [229, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 214, "survived": 160, "left": 11, "stay": 149, "right": 0, "pulses": 23717, "spikes_left": 0, "spikes_right": 6, "hits": 2, "goods": 3, "events": [[34, 1], [69, 1], [91, -1], [126, 1], [159, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 215, "survived": 138, "left": 2, "stay": 136, "right": 0, "pulses": 10827, "spikes_left": 0, "spikes_right": 5, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [137, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 216, "survived": 125, "left": 2, "stay": 123, "right": 0, "pulses": 8816, "spikes_left": 0, "spikes_right": 3, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [124, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 217, "survived": 295, "left": 0, "stay": 250, "right": 45, "pulses": 105167, "spikes_left": 63, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [99, -1], [134, 1], [169, 1], [204, 1], [239, 1], [274, 1], [294, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 218, "survived": 251, "left": 30, "stay": 221, "right": 0, "pulses": 74753, "spikes_left": 0, "spikes_right": 20, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [91, -1], [126, 1], [161, 1], [196, 1], [231, 1], [250, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 219, "survived": 214, "left": 11, "stay": 203, "right": 0, "pulses": 21580, "spikes_left": 0, "spikes_right": 4, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [148, -1], [183, 1], [213, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 220, "survived": 161, "left": 1, "stay": 160, "right": 0, "pulses": 3009, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [160, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 221, "survived": 107, "left": 7, "stay": 100, "right": 0, "pulses": 15021, "spikes_left": 0, "spikes_right": 9, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [106, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 222, "survived": 217, "left": 12, "stay": 205, "right": 0, "pulses": 40795, "spikes_left": 0, "spikes_right": 12, "hits": 3, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [134, -1], [169, 1], [203, -1], [216, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 223, "survived": 178, "left": 8, "stay": 167, "right": 3, "pulses": 26560, "spikes_left": 6, "spikes_right": 9, "hits": 2, "goods": 4, "events": [[34, 1], [69, 1], [101, -1], [136, 1], [171, 1], [177, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 224, "survived": 138, "left": 0, "stay": 138, "right": 0, "pulses": 14076, "spikes_left": 0, "spikes_right": 0, "hits": 2, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [115, -1], [137, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 225, "survived": 112, "left": 0, "stay": 108, "right": 4, "pulses": 7304, "spikes_left": 8, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [111, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 226, "survived": 252, "left": 9, "stay": 240, "right": 3, "pulses": 42068, "spikes_left": 5, "spikes_right": 9, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [158, -1], [193, 1], [228, 1], [251, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 227, "survived": 100, "left": 0, "stay": 96, "right": 4, "pulses": 7424, "spikes_left": 10, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [99, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 228, "survived": 135, "left": 3, "stay": 132, "right": 0, "pulses": 10485, "spikes_left": 0, "spikes_right": 3, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [134, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 229, "survived": 119, "left": 1, "stay": 118, "right": 0, "pulses": 4686, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [118, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 230, "survived": 112, "left": 0, "stay": 108, "right": 4, "pulses": 7998, "spikes_left": 10, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [111, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 231, "survived": 306, "left": 0, "stay": 268, "right": 38, "pulses": 76887, "spikes_left": 56, "spikes_right": 0, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [144, -1], [179, 1], [214, 1], [249, 1], [284, 1], [305, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 232, "survived": 113, "left": 1, "stay": 112, "right": 0, "pulses": 2977, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 233, "survived": 105, "left": 2, "stay": 103, "right": 0, "pulses": 10811, "spikes_left": 0, "spikes_right": 3, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [104, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 234, "survived": 129, "left": 3, "stay": 126, "right": 0, "pulses": 10525, "spikes_left": 0, "spikes_right": 5, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [128, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 235, "survived": 129, "left": 3, "stay": 126, "right": 0, "pulses": 10850, "spikes_left": 0, "spikes_right": 5, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [128, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 236, "survived": 308, "left": 13, "stay": 295, "right": 0, "pulses": 39724, "spikes_left": 0, "spikes_right": 7, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [223, -1], [258, 1], [293, 1], [307, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 237, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2976, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 238, "survived": 229, "left": 0, "stay": 219, "right": 10, "pulses": 18298, "spikes_left": 18, "spikes_right": 0, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [162, -1], [197, 1], [228, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 239, "survived": 92, "left": 1, "stay": 91, "right": 0, "pulses": 3016, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [91, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 240, "survived": 92, "left": 0, "stay": 92, "right": 0, "pulses": 3196, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [91, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 241, "survived": 235, "left": 17, "stay": 218, "right": 0, "pulses": 37803, "spikes_left": 0, "spikes_right": 12, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [100, -1], [135, 1], [170, 1], [205, 1], [234, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 242, "survived": 404, "left": 45, "stay": 359, "right": 0, "pulses": 118089, "spikes_left": 0, "spikes_right": 43, "hits": 2, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [112, -1], [147, 1], [182, 1], [217, 1], [252, 1], [287, 1], [322, 1], [357, 1], [392, 1], [403, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 243, "survived": 113, "left": 1, "stay": 112, "right": 0, "pulses": 3000, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 244, "survived": 167, "left": 0, "stay": 165, "right": 2, "pulses": 4304, "spikes_left": 3, "spikes_right": 0, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [166, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 245, "survived": 112, "left": 0, "stay": 109, "right": 3, "pulses": 8058, "spikes_left": 9, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [111, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 246, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2968, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 247, "survived": 161, "left": 2, "stay": 159, "right": 0, "pulses": 9621, "spikes_left": 0, "spikes_right": 3, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [160, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 248, "survived": 113, "left": 0, "stay": 113, "right": 0, "pulses": 2996, "spikes_left": 0, "spikes_right": 0, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 249, "survived": 120, "left": 2, "stay": 118, "right": 0, "pulses": 11988, "spikes_left": 0, "spikes_right": 3, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [119, -1]], "phase": "test"}
+{"arm": "eyes_rstdp_sham", "seed": 250, "survived": 391, "left": 0, "stay": 342, "right": 49, "pulses": 125747, "spikes_left": 81, "spikes_right": 0, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [96, -1], [131, 1], [166, 1], [201, 1], [236, 1], [271, 1], [306, 1], [341, 1], [376, 1], [390, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 6001, "survived": 375, "left": 56, "stay": 319, "right": 0, "pulses": 57084, "spikes_left": 0, "spikes_right": 61, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [234, 1], [269, 1], [304, 1], [339, 1], [374, -1]], "phase": "train", "game": 0}
+{"arm": "eyes_stdp", "seed": 6002, "survived": 249, "left": 77, "stay": 172, "right": 0, "pulses": 68535, "spikes_left": 0, "spikes_right": 79, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [103, -1], [138, 1], [173, 1], [208, 1], [243, 1], [248, -1]], "phase": "train", "game": 1}
+{"arm": "eyes_stdp", "seed": 6003, "survived": 379, "left": 71, "stay": 308, "right": 0, "pulses": 69209, "spikes_left": 0, "spikes_right": 84, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [235, -1], [270, 1], [305, 1], [340, 1], [375, 1], [378, -1]], "phase": "train", "game": 2}
+{"arm": "eyes_stdp", "seed": 6004, "survived": 283, "left": 0, "stay": 207, "right": 76, "pulses": 68410, "spikes_left": 196, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [180, -1], [215, 1], [250, 1], [282, -1]], "phase": "train", "game": 3}
+{"arm": "eyes_stdp", "seed": 6005, "survived": 394, "left": 46, "stay": 348, "right": 0, "pulses": 36294, "spikes_left": 0, "spikes_right": 31, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [199, -1], [234, 1], [269, 1], [304, 1], [339, 1], [374, 1], [393, -1]], "phase": "train", "game": 4}
+{"arm": "eyes_stdp", "seed": 6006, "survived": 395, "left": 56, "stay": 339, "right": 0, "pulses": 46680, "spikes_left": 0, "spikes_right": 45, "hits": 3, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [175, -1], [210, 1], [245, 1], [280, 1], [315, 1], [321, -1], [356, 1], [391, 1], [394, -1]], "phase": "train", "game": 5}
+{"arm": "eyes_stdp", "seed": 6007, "survived": 306, "left": 0, "stay": 230, "right": 76, "pulses": 54392, "spikes_left": 121, "spikes_right": 0, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [305, -1]], "phase": "train", "game": 6}
+{"arm": "eyes_stdp", "seed": 6008, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2981, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "train", "game": 7}
+{"arm": "eyes_stdp", "seed": 6009, "survived": 316, "left": 19, "stay": 293, "right": 4, "pulses": 28384, "spikes_left": 13, "spikes_right": 18, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [130, -1], [165, 1], [200, 1], [235, 1], [270, 1], [305, 1], [315, -1]], "phase": "train", "game": 8}
+{"arm": "eyes_stdp", "seed": 6010, "survived": 370, "left": 65, "stay": 305, "right": 0, "pulses": 55947, "spikes_left": 0, "spikes_right": 60, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [280, -1], [315, 1], [350, 1], [369, -1]], "phase": "train", "game": 9}
+{"arm": "eyes_stdp", "seed": 6011, "survived": 313, "left": 58, "stay": 255, "right": 0, "pulses": 62280, "spikes_left": 0, "spikes_right": 75, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [312, -1]], "phase": "train", "game": 10}
+{"arm": "eyes_stdp", "seed": 6012, "survived": 381, "left": 89, "stay": 292, "right": 0, "pulses": 76161, "spikes_left": 0, "spikes_right": 81, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [342, -1], [377, 1], [380, -1]], "phase": "train", "game": 11}
+{"arm": "eyes_stdp", "seed": 6013, "survived": 315, "left": 0, "stay": 202, "right": 113, "pulses": 82656, "spikes_left": 228, "spikes_right": 0, "hits": 3, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, -1], [292, -1], [314, -1]], "phase": "train", "game": 12}
+{"arm": "eyes_stdp", "seed": 6014, "survived": 335, "left": 67, "stay": 268, "right": 0, "pulses": 69232, "spikes_left": 0, "spikes_right": 81, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [109, -1], [144, 1], [179, 1], [214, 1], [249, 1], [284, 1], [319, 1], [334, -1]], "phase": "train", "game": 13}
+{"arm": "eyes_stdp", "seed": 6015, "survived": 313, "left": 0, "stay": 225, "right": 88, "pulses": 55100, "spikes_left": 145, "spikes_right": 0, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [312, -1]], "phase": "train", "game": 14}
+{"arm": "eyes_stdp", "seed": 6016, "survived": 316, "left": 43, "stay": 273, "right": 0, "pulses": 43103, "spikes_left": 0, "spikes_right": 42, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [231, -1], [266, 1], [301, 1], [315, -1]], "phase": "train", "game": 15}
+{"arm": "eyes_stdp", "seed": 6017, "survived": 324, "left": 0, "stay": 226, "right": 98, "pulses": 83826, "spikes_left": 265, "spikes_right": 0, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [258, -1], [293, 1], [323, -1]], "phase": "train", "game": 16}
+{"arm": "eyes_stdp", "seed": 6018, "survived": 276, "left": 0, "stay": 211, "right": 65, "pulses": 41139, "spikes_left": 98, "spikes_right": 0, "hits": 1, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [275, -1]], "phase": "train", "game": 17}
+{"arm": "eyes_stdp", "seed": 6019, "survived": 187, "left": 23, "stay": 164, "right": 0, "pulses": 26484, "spikes_left": 0, "spikes_right": 21, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [106, -1], [141, 1], [176, 1], [186, -1]], "phase": "train", "game": 18}
+{"arm": "eyes_stdp", "seed": 6020, "survived": 256, "left": 0, "stay": 197, "right": 59, "pulses": 36092, "spikes_left": 88, "spikes_right": 0, "hits": 1, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [255, -1]], "phase": "train", "game": 19}
+{"arm": "eyes_stdp", "seed": 6021, "survived": 128, "left": 1, "stay": 127, "right": 0, "pulses": 2967, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [127, -1]], "phase": "train", "game": 20}
+{"arm": "eyes_stdp", "seed": 6022, "survived": 406, "left": 65, "stay": 341, "right": 0, "pulses": 64018, "spikes_left": 0, "spikes_right": 72, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [339, -1], [374, 1], [405, -1]], "phase": "train", "game": 21}
+{"arm": "eyes_stdp", "seed": 6023, "survived": 185, "left": 1, "stay": 184, "right": 0, "pulses": 3008, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [184, -1]], "phase": "train", "game": 22}
+{"arm": "eyes_stdp", "seed": 6024, "survived": 337, "left": 67, "stay": 270, "right": 0, "pulses": 61004, "spikes_left": 0, "spikes_right": 59, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [118, -1], [153, 1], [188, 1], [223, 1], [258, 1], [293, 1], [328, 1], [336, -1]], "phase": "train", "game": 23}
+{"arm": "eyes_stdp", "seed": 6025, "survived": 198, "left": 25, "stay": 173, "right": 0, "pulses": 24497, "spikes_left": 0, "spikes_right": 30, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [197, -1]], "phase": "train", "game": 24}
+{"arm": "eyes_stdp", "seed": 6026, "survived": 305, "left": 56, "stay": 249, "right": 0, "pulses": 46051, "spikes_left": 0, "spikes_right": 50, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [142, -1], [177, 1], [212, 1], [247, 1], [282, 1], [304, -1]], "phase": "train", "game": 25}
+{"arm": "eyes_stdp", "seed": 6027, "survived": 230, "left": 0, "stay": 184, "right": 46, "pulses": 30723, "spikes_left": 71, "spikes_right": 0, "hits": 1, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [229, -1]], "phase": "train", "game": 26}
+{"arm": "eyes_stdp", "seed": 6028, "survived": 214, "left": 19, "stay": 194, "right": 1, "pulses": 16126, "spikes_left": 1, "spikes_right": 13, "hits": 1, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [213, -1]], "phase": "train", "game": 27}
+{"arm": "eyes_stdp", "seed": 6029, "survived": 422, "left": 65, "stay": 357, "right": 0, "pulses": 65348, "spikes_left": 0, "spikes_right": 65, "hits": 3, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [151, -1], [186, 1], [221, 1], [256, 1], [291, 1], [315, -1], [350, 1], [385, 1], [420, 1], [421, -1]], "phase": "train", "game": 28}
+{"arm": "eyes_stdp", "seed": 6030, "survived": 282, "left": 0, "stay": 219, "right": 63, "pulses": 47996, "spikes_left": 102, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [262, -1], [281, -1]], "phase": "train", "game": 29}
+{"arm": "eyes_stdp", "seed": 201, "survived": 380, "left": 0, "stay": 269, "right": 111, "pulses": 64579, "spikes_left": 203, "spikes_right": 0, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [349, 1], [365, -1], [379, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 202, "survived": 245, "left": 36, "stay": 209, "right": 0, "pulses": 34444, "spikes_left": 0, "spikes_right": 32, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [109, -1], [144, 1], [179, 1], [214, 1], [244, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 203, "survived": 407, "left": 66, "stay": 341, "right": 0, "pulses": 57109, "spikes_left": 0, "spikes_right": 72, "hits": 1, "goods": 11, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [349, 1], [384, 1], [406, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 204, "survived": 290, "left": 57, "stay": 233, "right": 0, "pulses": 69834, "spikes_left": 0, "spikes_right": 80, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [289, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 205, "survived": 355, "left": 0, "stay": 254, "right": 101, "pulses": 73905, "spikes_left": 207, "spikes_right": 0, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [322, -1], [354, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 206, "survived": 225, "left": 4, "stay": 196, "right": 25, "pulses": 18592, "spikes_left": 43, "spikes_right": 5, "hits": 1, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [224, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 207, "survived": 577, "left": 92, "stay": 459, "right": 26, "pulses": 117469, "spikes_left": 45, "spikes_right": 112, "hits": 2, "goods": 16, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [289, -1], [324, 1], [359, 1], [394, 1], [429, 1], [464, 1], [499, 1], [534, 1], [569, 1], [576, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 208, "survived": 341, "left": 0, "stay": 253, "right": 88, "pulses": 60153, "spikes_left": 189, "spikes_right": 0, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [337, -1], [340, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 209, "survived": 295, "left": 0, "stay": 206, "right": 89, "pulses": 74938, "spikes_left": 220, "spikes_right": 0, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [294, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 210, "survived": 526, "left": 72, "stay": 454, "right": 0, "pulses": 73989, "spikes_left": 0, "spikes_right": 63, "hits": 2, "goods": 14, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [349, 1], [384, 1], [419, 1], [454, 1], [489, 1], [496, -1], [525, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 211, "survived": 376, "left": 81, "stay": 295, "right": 0, "pulses": 78173, "spikes_left": 0, "spikes_right": 99, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [252, -1], [287, 1], [322, 1], [357, 1], [375, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 212, "survived": 279, "left": 0, "stay": 220, "right": 59, "pulses": 41621, "spikes_left": 103, "spikes_right": 0, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [212, -1], [247, 1], [278, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 213, "survived": 324, "left": 0, "stay": 219, "right": 105, "pulses": 73473, "spikes_left": 202, "spikes_right": 0, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [297, -1], [323, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 214, "survived": 383, "left": 86, "stay": 297, "right": 0, "pulses": 88204, "spikes_left": 0, "spikes_right": 96, "hits": 2, "goods": 10, "events": [[34, 1], [69, 1], [91, -1], [126, 1], [161, 1], [196, 1], [231, 1], [266, 1], [301, 1], [336, 1], [371, 1], [382, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 215, "survived": 212, "left": 26, "stay": 186, "right": 0, "pulses": 17659, "spikes_left": 0, "spikes_right": 14, "hits": 1, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [211, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 216, "survived": 324, "left": 58, "stay": 266, "right": 0, "pulses": 80303, "spikes_left": 0, "spikes_right": 88, "hits": 1, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [323, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 217, "survived": 239, "left": 0, "stay": 165, "right": 74, "pulses": 77694, "spikes_left": 185, "spikes_right": 0, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [223, -1], [238, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 218, "survived": 251, "left": 61, "stay": 190, "right": 0, "pulses": 46823, "spikes_left": 0, "spikes_right": 47, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [91, -1], [126, 1], [161, 1], [196, 1], [231, 1], [250, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 219, "survived": 318, "left": 98, "stay": 220, "right": 0, "pulses": 80129, "spikes_left": 0, "spikes_right": 100, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [148, -1], [183, 1], [218, 1], [253, 1], [288, 1], [317, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 220, "survived": 161, "left": 1, "stay": 160, "right": 0, "pulses": 3009, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [160, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 221, "survived": 294, "left": 61, "stay": 233, "right": 0, "pulses": 53373, "spikes_left": 0, "spikes_right": 57, "hits": 1, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [293, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 222, "survived": 329, "left": 65, "stay": 264, "right": 0, "pulses": 56790, "spikes_left": 0, "spikes_right": 53, "hits": 3, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [286, -1], [318, -1], [328, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 223, "survived": 303, "left": 65, "stay": 238, "right": 0, "pulses": 58878, "spikes_left": 0, "spikes_right": 66, "hits": 2, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [172, -1], [207, 1], [242, 1], [277, 1], [302, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 224, "survived": 238, "left": 25, "stay": 212, "right": 1, "pulses": 30193, "spikes_left": 2, "spikes_right": 21, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [115, -1], [150, 1], [185, 1], [220, 1], [237, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 225, "survived": 229, "left": 0, "stay": 185, "right": 44, "pulses": 24683, "spikes_left": 50, "spikes_right": 0, "hits": 1, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [228, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 226, "survived": 335, "left": 58, "stay": 277, "right": 0, "pulses": 53097, "spikes_left": 0, "spikes_right": 57, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [247, -1], [282, 1], [317, 1], [334, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 227, "survived": 250, "left": 0, "stay": 172, "right": 78, "pulses": 52964, "spikes_left": 152, "spikes_right": 0, "hits": 1, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [249, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 228, "survived": 378, "left": 63, "stay": 315, "right": 0, "pulses": 51124, "spikes_left": 0, "spikes_right": 50, "hits": 1, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [349, 1], [377, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 229, "survived": 119, "left": 2, "stay": 117, "right": 0, "pulses": 4962, "spikes_left": 0, "spikes_right": 3, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [118, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 230, "survived": 209, "left": 0, "stay": 172, "right": 37, "pulses": 33182, "spikes_left": 82, "spikes_right": 0, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [208, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 231, "survived": 304, "left": 0, "stay": 208, "right": 96, "pulses": 66004, "spikes_left": 182, "spikes_right": 0, "hits": 2, "goods": 8, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [247, -1], [282, 1], [303, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 232, "survived": 113, "left": 2, "stay": 111, "right": 0, "pulses": 3201, "spikes_left": 0, "spikes_right": 2, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 233, "survived": 319, "left": 82, "stay": 237, "right": 0, "pulses": 77951, "spikes_left": 0, "spikes_right": 81, "hits": 1, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [318, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 234, "survived": 206, "left": 21, "stay": 185, "right": 0, "pulses": 19073, "spikes_left": 0, "spikes_right": 17, "hits": 1, "goods": 5, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [205, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 235, "survived": 363, "left": 74, "stay": 289, "right": 0, "pulses": 58829, "spikes_left": 0, "spikes_right": 65, "hits": 1, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [349, 1], [362, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 236, "survived": 454, "left": 95, "stay": 359, "right": 0, "pulses": 70396, "spikes_left": 0, "spikes_right": 74, "hits": 2, "goods": 12, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [223, -1], [258, 1], [293, 1], [328, 1], [363, 1], [398, 1], [433, 1], [453, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 237, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2976, "spikes_left": 0, "spikes_right": 2, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 238, "survived": 329, "left": 0, "stay": 251, "right": 78, "pulses": 74112, "spikes_left": 180, "spikes_right": 0, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [327, -1], [328, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 239, "survived": 92, "left": 1, "stay": 91, "right": 0, "pulses": 3016, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [91, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 240, "survived": 92, "left": 2, "stay": 90, "right": 0, "pulses": 3441, "spikes_left": 0, "spikes_right": 2, "hits": 1, "goods": 2, "events": [[34, 1], [69, 1], [91, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 241, "survived": 235, "left": 26, "stay": 208, "right": 1, "pulses": 24966, "spikes_left": 2, "spikes_right": 17, "hits": 2, "goods": 5, "events": [[34, 1], [69, 1], [100, -1], [135, 1], [170, 1], [205, 1], [234, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 242, "survived": 337, "left": 68, "stay": 269, "right": 0, "pulses": 72161, "spikes_left": 0, "spikes_right": 70, "hits": 2, "goods": 9, "events": [[34, 1], [69, 1], [104, 1], [112, -1], [147, 1], [182, 1], [217, 1], [252, 1], [287, 1], [322, 1], [336, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 243, "survived": 113, "left": 1, "stay": 112, "right": 0, "pulses": 3000, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 244, "survived": 167, "left": 0, "stay": 162, "right": 5, "pulses": 5320, "spikes_left": 13, "spikes_right": 0, "hits": 1, "goods": 4, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [166, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 245, "survived": 266, "left": 0, "stay": 199, "right": 67, "pulses": 46592, "spikes_left": 126, "spikes_right": 0, "hits": 1, "goods": 7, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [265, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 246, "survived": 122, "left": 1, "stay": 121, "right": 0, "pulses": 2968, "spikes_left": 0, "spikes_right": 2, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [121, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 247, "survived": 358, "left": 53, "stay": 305, "right": 0, "pulses": 65175, "spikes_left": 0, "spikes_right": 61, "hits": 1, "goods": 10, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [244, 1], [279, 1], [314, 1], [349, 1], [357, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 248, "survived": 113, "left": 1, "stay": 112, "right": 0, "pulses": 2996, "spikes_left": 0, "spikes_right": 1, "hits": 1, "goods": 3, "events": [[34, 1], [69, 1], [104, 1], [112, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 249, "survived": 217, "left": 35, "stay": 182, "right": 0, "pulses": 32218, "spikes_left": 0, "spikes_right": 34, "hits": 1, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [216, -1]], "phase": "test"}
+{"arm": "eyes_stdp", "seed": 250, "survived": 275, "left": 0, "stay": 188, "right": 87, "pulses": 57180, "spikes_left": 160, "spikes_right": 0, "hits": 2, "goods": 6, "events": [[34, 1], [69, 1], [104, 1], [139, 1], [174, 1], [209, 1], [241, -1], [274, -1]], "phase": "test"}
